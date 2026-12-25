@@ -1,0 +1,14 @@
+{
+  "TITLE": "3D Question Answering with Scene Graph Reasoning",
+  "VENUE": "ACMMM24",
+  "DATE": "2024/10/28",
+  "AUTHOR": "Zizhao Wu, Haohan Li, Gongyi Chen, Zhou Yu, Xiaoling Gu, Yigang Wang",
+  "ABSTRACT": "3DQA has gained considerable attention due to its enhanced spatial understanding capabilities compared to image-based VQA. However, existing 3DQA methods have explicitly focused on integrating text and color-coded point cloud features, thereby overlooking the rich high-level semantic relationships among objects. In this paper, we propose a novel graph-based 3DQA method termed 3DGraphQA, which leverages scene graph reasoning to enhance the ability to handle complex reasoning tasks in 3DQA and offers stronger interpretability. Specifically, our method first adaptively constructs dynamic scene graphs for the 3DQA task. Then we inject both the situation and the question inputs into the scene graph, forming the situation-graph and the question-graph, respectively. Based on the constructed graphs, we finally perform intra- and inter-graph feature propagation for efficient graph inference: intra-graph feature propagation is performed based on Graph Transformer in each graph to realize single-modal contextual interaction and high-order contextual interaction; inter-graph feature propagation is performed among graphs based on bilinear graph networks to realize the interaction between different contexts of situations and questions. Drawing on these intra- and inter-graph feature propagation, our approach is poised to better grasp the intricate semantic and spatial relationship issues among objects within the scene and their relations to the questions, thereby facilitating reasoning complex and compositional questions. We validate the effectiveness of our approach on SQA3D and ScanQA datasets, and expand the SQA3D dataset to SQA3D Pro with multi-view information, making it more suitable for our approach. Experimental results demonstrate that our 3DGraphQA outperforms existing methods.",
+  "ARXIV": "https://doi.org/10.1145/3664647.3681517",
+  "FIRSTINSTITUTE": "Hangzhou Dianzi University",
+  "KEYWORD": "Application, SUN, Indoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{wu2024graphqa,\n  title = {3D Question Answering with Scene Graph Reasoning},\n  author = {Wu, Zizhao and Li, Haohan and Chen, Gongyi and Yu, Zhou and Gu, Xiaoling and Wang, Yigang},\n  booktitle = {ACM Intl. Conf. on Multimedia (ACM MM)},\n  year = {2024}\n}"
+}
