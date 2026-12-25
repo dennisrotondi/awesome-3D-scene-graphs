@@ -32,6 +32,16 @@ def arxiv_id(url: str) -> str | None:
     return match.group(1) if match else None
 
 
+def semantic_scholar_id(url: str) -> str | None:
+    """Id for the batch endpoint: 'arXiv:2402.12259', 'DOI:10.1109/...', or None if the link has neither."""
+    aid = arxiv_id(url)
+    if aid:
+        return f"arXiv:{aid}"
+    # Publisher pages often carry the DOI too, e.g. dl.acm.org/doi/10.1145/...
+    match = re.search(r"/(10\.\d{4,9}/[^\s?#]+)", url)
+    return f"DOI:{match.group(1)}" if match else None
+
+
 def request_json(request: urllib.request.Request):
     for attempt in range(MAX_RETRIES):
         try:
@@ -50,14 +60,14 @@ def request_json(request: urllib.request.Request):
 
 
 def fetch_batch(ids: list[str]) -> list[dict | None]:
-    body = json.dumps({"ids": [f"arXiv:{i}" for i in ids]}).encode()
+    body = json.dumps({"ids": ids}).encode()
     return request_json(
         urllib.request.Request(BATCH_URL, data=body, headers={"Content-Type": "application/json"})
     )
 
 
 def fetch_by_title(title: str) -> int | None:
-    """Fallback for papers whose link is not an arXiv URL (CVF, IEEE, Springer, ...)."""
+    """Fallback for papers whose link has neither an arXiv id nor a DOI (CVF, OpenReview, ...)."""
     # Commas break OpenAlex filter syntax; they are not needed for the search
     query = urllib.parse.quote(title.replace(",", " "))
     result = request_json(urllib.request.Request(MATCH_URL + query))
@@ -73,23 +83,26 @@ def fetch_by_title(title: str) -> int | None:
 def main() -> None:
     # Keys in the output: bare arXiv id when the paper links to arXiv,
     # otherwise the lowercased title (the website does the same lookup).
-    with_arxiv: list[tuple[str, str]] = []  # (arxiv id, title)
-    without_arxiv: list[str] = []  # title
+    batched: list[tuple[str, str, str]] = []  # (Semantic Scholar id, output key, title)
+    title_fallback: list[str] = []
     for path in sorted(PAPERS_DIR.glob("*.json")):
         paper = json.loads(path.read_text())
-        aid = arxiv_id(paper.get("ARXIV", ""))
-        if aid:
-            with_arxiv.append((aid, paper["TITLE"]))
+        url, title = paper.get("ARXIV", ""), paper["TITLE"]
+        paper_id = semantic_scholar_id(url)
+        if paper_id:
+            batched.append((paper_id, arxiv_id(url) or title.lower(), title))
         else:
-            without_arxiv.append(paper["TITLE"])
+            title_fallback.append(title)
 
+    # An id is exact and one request covers up to BATCH_SIZE papers. Searching by
+    # title takes a request per paper, so it is left for links without an id and
+    # for papers that Semantic Scholar does not know yet.
     citations: dict[str, int] = {}
-    title_fallback: list[str] = list(without_arxiv)
-    for start in range(0, len(with_arxiv), BATCH_SIZE):
-        batch = with_arxiv[start : start + BATCH_SIZE]
-        for (aid, title), result in zip(batch, fetch_batch([a for a, _ in batch])):
+    for start in range(0, len(batched), BATCH_SIZE):
+        batch = batched[start : start + BATCH_SIZE]
+        for (_, key, title), result in zip(batch, fetch_batch([paper_id for paper_id, _, _ in batch])):
             if result and result.get("citationCount") is not None:
-                citations[aid] = result["citationCount"]
+                citations[key] = result["citationCount"]
             else:
                 title_fallback.append(title)
 
