@@ -1,0 +1,14 @@
+{
+  "TITLE": "Method for Generating Indoor 3D Scene Graphs Based on Instance Features and Relationship Encoding",
+  "VENUE": "ISPRSArchives24",
+  "DATE": "2024/05/10",
+  "AUTHOR": "Han Du, Benhe Cai, Xiaoming Li, Weixi Wang, Shengjun Tang",
+  "ABSTRACT": "A 3D scene graph is a compact and explicit representation in scene analysis. In today’s 3D scene graph prediction methods, the feature encoding method of nodes and edges is relatively simple, which essentially hinders the network from fully learning 3D point cloud features. In this paper, we propose a 3D scene graph task framework that fully expresses node and edge features, trying to meet the requirements of fully utilizing point cloud features to achieve high-precision prediction. Experimental results show that with the help of the new representation method, the prediction performance of 3D scene graphs has been significantly improved.",
+  "ARXIV": "https://doi.org/10.5194/isprs-archives-xlviii-1-2024-135-2024",
+  "FIRSTINSTITUTE": "Shenzhen University",
+  "KEYWORD": "Indoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@article{du2024generating,\n  title = {Method for Generating Indoor 3D Scene Graphs Based on Instance Features and Relationship Encoding},\n  author = {Du, Han and Cai, Benhe and Li, Xiaoming and Wang, Weixi and Tang, Shengjun},\n  journal = {ISPRS Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences},\n  year = {2024}\n}"
+}
