@@ -1,0 +1,14 @@
+{
+  "TITLE": "Embodied Multimodal World Modeling with 4D Scene Graphs for Long-Distance Teleoperation",
+  "VENUE": "ICME26",
+  "DATE": "2026/07/06",
+  "AUTHOR": "Zeyu Xue, Zekai Lin, Siyuan Ye, Yi Wang, Mujie Liu, Shan An, Zhenyu Lu, Chenguang Yang",
+  "ABSTRACT": "Long-distance robot operation inevitably suffers from network delay and temporary disconnections, leading to a persistent mismatch between human-issued instructions and the robot’s actual environment during task execution. In such settings, simply pausing execution or relying on static perception is impractical. This paper presents 4D-OVSG, an embodied multimodal world modeling framework that enables robust task execution under delay. The core idea is to compress delayed RGB-D video streams into a compact 4D open-vocabulary scene graph. The framework introduces a GMM–based keyframe extraction module to reduce computational redundancy, together with a Multi-Object Tracking (MOT) pipeline to maintain stable object identities over time. Furthermore, a hierarchical planning strategy based on VLMs/LLMs is employed to validate instructions and detect environment change. Real-robot experiments show that 4D-OVSG achieves reliable task execution with up to 68.9% success rate while maintaining inference times as low as 79.89 s. Compared to ST-OVSG, our approach achieves over 7× faster inference with higher success rates in complex dynamic scenarios. This work provides a robust semantic foundation for long-distance task-level teleoperation.",
+  "ARXIV": "https://doi.org/10.1109/icme66108.2026.11791506",
+  "FIRSTINSTITUTE": "SCUT",
+  "KEYWORD": "Application, Planning, LLM, Open-Vocabulary, Short-Term Dynamics, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{xue2026embodied,\n  title = {Embodied Multimodal World Modeling with 4D Scene Graphs for Long-Distance Teleoperation},\n  author = {Xue, Zeyu and Lin, Zekai and Ye, Siyuan and Wang, Yi and Liu, Mujie and An, Shan and Lu, Zhenyu and Yang, Chenguang},\n  booktitle = {IEEE Intl. Conf. on Multimedia and Expo (ICME)},\n  year = {2026}\n}"
+}
