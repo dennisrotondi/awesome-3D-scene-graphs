@@ -1,0 +1,14 @@
+{
+  "TITLE": "A Review Of Robotic World Models For Dynamic Environments Based On Factor And Scene Graphs",
+  "VENUE": "arXiv26",
+  "DATE": "2026/07/27",
+  "AUTHOR": "Marco Giberna, Miguel Fernandez-Cortizas, Jose Luis Sanchez Lopez, Holger Voos",
+  "ABSTRACT": "Models based on graphs have emerged in robotics as a powerful foundation for internal world representations, where factor and scene graphs are among the most prominent model types found in the related literature and in successful robotic solutions. Initially, many of these models were assuming static environments as a simplification. Herein, factor graphs mainly provide uncertainty-aware geometric estimations while scene graphs enable a structured semantic abstraction. However, real-world robotic environments are often dynamic, posing severe challenges for purely static world representations. Therefore, this review presents a comprehensive view on how dynamic aspects of real-world environments can be addressed in such graph-based world models. We organize our assessments around three main aspects: (I) suitable representations, (II) pipelines to construct and update the representations, and (III) their exploitation for downstream tasks. We review approaches that are either based on factor or scene graphs, but put special emphasis on novel approaches that combine both types to form hybrid models. We mainly analyze how different types of dynamics can be modeled herein, and categorize common architectural patterns. Finally, emerging trends and open challenges are identified, including uncertainty propagation from learned perception through the representation layers, the observability of dynamic-entity motion and scale under minimal sensing, scalable lifelong maintenance, and the lack of datasets and evaluation protocols that ground world-model quality in downstream task performance under dynamics.",
+  "ARXIV": "https://arxiv.org/abs/2610.08800",
+  "FIRSTINSTITUTE": "UniLu",
+  "KEYWORD": "",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{giberna2026review,\n  title = {A Review Of Robotic World Models For Dynamic Environments Based On Factor And Scene Graphs},\n  author = {Giberna, Marco and Fernandez-Cortizas, Miguel and Lopez, Jose Luis Sanchez and Voos, Holger},\n  year = {2026},\n  eprint = {2610.08800},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}
