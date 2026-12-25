@@ -10,5 +10,5 @@
   "SITE": "https://scenelinker2026.github.io",
   "CODE": "",
   "VIDEO": "https://www.youtube.com/watch?v=R3E6BSA9Vdk",
-  "BIBTEX": "@article{kim2026scenelinker,\n  title = {SceneLinker: Compositional 3D Scene Generation via Semantic Scene Graph from RGB Sequences},\n  author = {Kim, Seok-Young and Kim, Dooyoung and Cho, Woojin and Song, Hail and Kang, Suji and Woo, Woontack},\n  journal = {IEEE Trans. Vis. Comput. Graph. (IEEE VR)},\n  year = {2026}\n}"
+  "BIBTEX": "@article{kim2026scenelinker,\n  title = {SceneLinker: Compositional 3D Scene Generation via Semantic Scene Graph from RGB Sequences},\n  author = {Kim, Seok-Young and Kim, Dooyoung and Cho, Woojin and Song, Hail and Kang, Suji and Woo, Woontack},\n  journal = {IEEE Trans. Vis. Comput. Graph.},\n  year = {2026}\n}"
 }

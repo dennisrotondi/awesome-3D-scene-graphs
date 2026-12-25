@@ -10,5 +10,5 @@
   "SITE": "https://superodometry.com/supermap",
   "CODE": "https://github.com/superxslam/SuperMap",
   "VIDEO": "https://www.youtube.com/watch?v=TQjTTqEewNQ",
-  "BIBTEX": "@inproceedings{zhao2026supermap,\n  title     = {SuperMap: A Spatio-Temporal SLAM System for Visual-Language Navigation},\n  author    = {Zhao, Shibo and Chen, Guofei and Zhu, Honghao and Li, Zhiheng and Yao, Changwei and Zantout, Nader and Kim, Seungchan and Wang, Wenshan and Zhang, Ji and Scherer, Sebastian},\n  booktitle = {Proceedings of Robotics: Science and Systems (RSS)},\n  year      = {2026}\n}"
+  "BIBTEX": "@inproceedings{zhao2026supermap,\n  title     = {SuperMap: A Spatio-Temporal SLAM System for Visual-Language Navigation},\n  author    = {Zhao, Shibo and Chen, Guofei and Zhu, Honghao and Li, Zhiheng and Yao, Changwei and Zantout, Nader and Kim, Seungchan and Wang, Wenshan and Zhang, Ji and Scherer, Sebastian},\n  booktitle = {Robotics: Science and Systems (RSS)},\n  year      = {2026}\n}"
 }

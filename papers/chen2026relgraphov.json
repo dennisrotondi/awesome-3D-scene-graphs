@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "ZJU",
   "KEYWORD": "Application, SUN, Indoor, Open-Vocabulary, LLM, RGB-D",
   "SITE": "https://cxavireh.github.io/relgraphov-projectpage/",
-  "CODE": "https://github.com/CXavireH/relgraphov",
+  "CODE": "",
   "VIDEO": "",
   "BIBTEX": "@inproceedings{chen2026relgraphov,\n  title = {Beyond Isolated Objects: Relationship-aware Open Vocabulary Scene Understanding via 3D Scene Graph Analysis},\n  author = {Chen, Xianhao and Hu, Jiarui and Yang, Yuanbo and Zhang, Xiyu and Wang, Tengyue and Bao, Hujun and Zhang, Guofeng and Cui, Zhaopeng},\n  booktitle = {European Conf. on Computer Vision (ECCV)},\n  year = {2026}\n}"
 }
