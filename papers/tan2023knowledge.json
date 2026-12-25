@@ -1,0 +1,14 @@
+{
+  "TITLE": "Knowledge-Based Embodied Question Answering",
+  "VENUE": "PAMI23",
+  "DATE": "2021/09/16",
+  "AUTHOR": "Sinan Tan, Mengmeng Ge, Di Guo, Huaping Liu, Fuchun Sun",
+  "ABSTRACT": "In this paper, we propose a novel Knowledge-based Embodied Question Answering (K-EQA) task, in which the agent intelligently explores the environment to answer various questions with the knowledge. Different from explicitly specifying the target object in the question as existing EQA work, the agent can resort to external knowledge to understand more complicated question such as \"Please tell me what are objects used to cut food in the room?\", in which the agent must know the knowledge such as \"knife is used for cutting food\". To address this K-EQA problem, a novel framework based on neural program synthesis reasoning is proposed, where the joint reasoning of the external knowledge and 3D scene graph is performed to realize navigation and question answering. Especially, the 3D scene graph can provide the memory to store the visual information of visited scenes, which significantly improves the efficiency for the multi-turn question answering. Experimental results have demonstrated that the proposed framework is capable of answering more complicated and realistic questions in the embodied environment. The proposed method is also applicable to multi-agent scenarios.",
+  "ARXIV": "https://arxiv.org/abs/2109.07872",
+  "FIRSTINSTITUTE": "THU",
+  "KEYWORD": "Application, Navigation, SUN, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@article{tan2023knowledge,\n  title = {Knowledge-Based Embodied Question Answering},\n  author = {Tan, Sinan and Ge, Mengmeng and Guo, Di and Liu, Huaping and Sun, Fuchun},\n  journal = {IEEE Trans. Pattern Anal. Machine Intell.},\n  year = {2023}\n}"
+}
