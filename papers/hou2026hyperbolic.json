@@ -1,0 +1,14 @@
+{
+  "TITLE": "Hyperbolic Hierarchical 3D Scene Representations for Open-Vocabulary 3D Scene Graph Generation",
+  "VENUE": "PAMI26",
+  "DATE": "2026/08/06",
+  "AUTHOR": "Haoran Hou, Mingtao Feng, Qing Zhu, Zijie Wu, Jianqiao Luo, Min Liu, Yaonan Wang",
+  "ABSTRACT": "Open-vocabulary 3D scene graph generation aims to predict 3D objects and their predicates beyond the annotated label space. Compared to closed-set 3D scene graph generation methods, the open-vocabulary approach is more general, practical, and less dependent on labor-intensive ground truth annotations. Existing open-vocabulary 3D scene graph generation methods rely on learning individual object and predicate features in the representation space while ignoring higher-level 3D scene representations, leading to overfitting and suboptimal performance. In this work, we propose a hyperbolic learning-based approach to address this problem by leveraging hyperbolic geometry to learn hierarchical 3D scene representations in the form of scene–region–instance, where the scene represents the complete 3D environment, a region contains related instances, and an instance corresponds to an individual object or predicate. Specifically, our method decomposes a 3D scene into a discrete hierarchy consisting of scene, region, and instance nodes, and embeds this hierarchy into a learned hyperbolic representation space. The learned hyperbolic embeddings are optimized in a bottom-up manner, where higher-level nodes are derived from their corresponding child nodes. The learned hierarchical 3D scene representations are incorporated as structural and semantic guidance for open-vocabulary 3D scene graph generation. We further observe that outliers in the form of erroneous hyperbolic embeddings can negatively impact hierarchical reasoning. To mitigate their negative impact, we present an enhancement strategy that learns an adaptive distance metric robust to the outliers over the learned hyperbolic representation space and subsequently improves overall performance. Extensive experiments on 3DSSG and ScanNet datasets demonstrate the effectiveness of our method in 3D scene graph generation under closed-set, open-vocabulary, and zero-shot settings.",
+  "ARXIV": "https://doi.org/10.1109/tpami.2026.3721639",
+  "FIRSTINSTITUTE": "Hunan University",
+  "KEYWORD": "SUN, Open-Vocabulary, Hierarchical, Indoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@article{hou2026hyperbolic,\n  title = {Hyperbolic Hierarchical 3D Scene Representations for Open-Vocabulary 3D Scene Graph Generation},\n  author = {Hou, Haoran and Feng, Mingtao and Zhu, Qing and Wu, Zijie and Luo, Jianqiao and Liu, Min and Wang, Yaonan},\n  journal = {IEEE Trans. Pattern Anal. Machine Intell.},\n  year = {2026}\n}"
+}
