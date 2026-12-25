@@ -1,0 +1,14 @@
+{
+  "TITLE": "Exploring the Potential of Pre-Trained Language Models in Long-Term Semantic Scene Change Prediction Using Variable Scene Graphs",
+  "VENUE": "CIKM25",
+  "DATE": "2025/11/10",
+  "AUTHOR": "Haoyi Xiu, Xin Liu, Taehoon Kim, Kyoung-Sook Kim",
+  "ABSTRACT": "The 3D Variable Scene Graph (3DVSG) is a newly emerging representation for modeling dynamic environments, extending scene graphs by introducing a node-level property called variability, which quantifies the likelihood of semantic change over time. In this work, we explore the integration of pre-trained language models (PLMs) into variability estimation. This is of significant practical importance because variability estimation suffers from data scarcity and severe class imbalance. PLMs provide a rich general semantic knowledge that can enhance representation learning in such settings. We systematically evaluate PLM embeddings across different graph neural networks (GNNs). We introduce a template-based text structuring (TTS) to understand the effect of input formatting. Our experiments show that PLM embeddings significantly improve variability estimation performance, with effectiveness influenced by both embedding and GNN choices. Also, we demonstrate that text structure can significantly affect embedding quality. Lastly, we demonstrate that PLM embeddings yield reliable gains in variability estimation and downstream active change detection.",
+  "ARXIV": "https://doi.org/10.1145/3746252.3760897",
+  "FIRSTINSTITUTE": "AIST",
+  "KEYWORD": "Application, SUN, LLM, Long-Term Dynamics, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{xiu2025exploring,\n  title = {Exploring the Potential of Pre-Trained Language Models in Long-Term Semantic Scene Change Prediction Using Variable Scene Graphs},\n  author = {Xiu, Haoyi and Liu, Xin and Kim, Taehoon and Kim, Kyoung-Sook},\n  booktitle = {ACM Intl. Conf. on Information and Knowledge Management (CIKM)},\n  year = {2025}\n}"
+}
