@@ -1,0 +1,14 @@
+{
+  "TITLE": "From Hallucination to Grounding: Diagnosing Visual Spatial Intelligence via CRISP",
+  "VENUE": "ECCV26",
+  "DATE": "2026/06/25",
+  "AUTHOR": "Zhixing Li, Yinan Yu",
+  "ABSTRACT": "Current VLM evaluations often conflate language priors with genuine spatial reasoning. To address this, we introduce CRISP, a novel structural-diagnostic evaluation paradigm that assesses visual spatial intelligence through consistency, the alignment between implicit perception and explicit reasoning. Unlike traditional black-box QA, CRISP utilizes metric 3D Scene Graphs and an oracle intervention protocol to decouple latent reasoning capabilities from perceptual bottlenecks. This granular diagnosis uncovers a systematic perception-reasoning disconnect. Crucially, we reveal that while proprietary models possess robust latent reasoning engines, they suffer from inaccurate metric estimation and a critical failure to leverage their implicit structural representations. Conversely, open-source models remain fundamentally bottlenecked by their lack of multi-hop compositional reasoning. By shifting the focus from merely \"guessing correctly\" via language priors to genuinely \"perceiving, verifying, and reasoning,\" CRISP offers a rigorous roadmap for multimodal alignment beyond end-to-end post-training. The code and dataset are available at https://github.com/iiyamayuki/CRISP-Bench.",
+  "ARXIV": "https://arxiv.org/abs/2606.26535",
+  "FIRSTINSTITUTE": "Chalmers",
+  "KEYWORD": "Application, SUN, LLM, Dataset, Indoor, Outdoor",
+  "SITE": "",
+  "CODE": "https://github.com/iiyamayuki/CRISP-Bench",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{li2026crisp,\n  title = {From Hallucination to Grounding: Diagnosing Visual Spatial Intelligence via CRISP},\n  author = {Li, Zhixing and Yu, Yinan},\n  booktitle = {European Conf. on Computer Vision (ECCV)},\n  year = {2026}\n}"
+}
