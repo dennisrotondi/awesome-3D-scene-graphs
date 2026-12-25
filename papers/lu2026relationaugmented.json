@@ -1,0 +1,14 @@
+{
+  "TITLE": "Relation-augmented 3D scene graphs with vision-language grounding for household environments",
+  "VENUE": "IETCP26",
+  "DATE": "2026/05/01",
+  "AUTHOR": "Jingshan Lu, Qingling Wang, Yahui Gan",
+  "ABSTRACT": "Robotic agents in home environments require scene representations that are both semantically expressive and adaptable to dynamic tasks. We present a relation-augmented, open-vocabulary 3D scene graph framework that combines hierarchical structure with keyframe-based vision-language reasoning. Using RGB-D sensing and segmentation-based object discovery, the system expands semantic relations via VLMs and applies anomaly filtering to improve consistency. This enables fine-grained semantic connectivity and supports dynamic task understanding in open-world scenarios. Evaluations across three indoor scenes show strong performance in node labeling (87.9%), edge precision (84.5%), and instruction grounding (83.3%). Supplementary experiments with object relocations further demonstrate consistent updates under dynamic changes, confirming the framework’s effectiveness for robust task-level understanding in open-world robotic interaction.",
+  "ARXIV": "https://doi.org/10.1049/icp.2026.1840",
+  "FIRSTINSTITUTE": "Southeast University",
+  "KEYWORD": "SUN, LLM, Open-Vocabulary, Hierarchical, Long-Term Dynamics, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@article{lu2026relationaugmented,\n  title = {Relation-augmented 3D scene graphs with vision-language grounding for household environments},\n  author = {Lu, Jingshan and Wang, Qingling and Gan, Yahui},\n  journal = {IET Conference Proceedings},\n  year = {2026}\n}"
+}
