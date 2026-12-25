@@ -84,6 +84,10 @@ FOOTER = """\
 # stays sharp on 2x screens at about a third of the 300-dpi file size.
 PLOT_DPI = 150
 
+# Venues with fewer papers than this share one "Other" bar. The inventory has
+# around 100 venues, and with one label each they overlap until none is readable.
+MIN_PAPERS_PER_VENUE_BAR = 3
+
 
 def get_sections(paper: dict) -> list[str]:
     keywords = {kw.strip() for kw in paper.get("KEYWORD", "").split(",") if kw.strip()}
@@ -140,14 +144,27 @@ def generate_plots(papers: list[dict], plots_dir: str = "plots") -> None:
     plt.close()
 
     pubs = [p["VENUE"][:-2] for p in papers if p.get("VENUE") and p["VENUE"][:-2].lower() != "arxiv"]
-    pub_counts = pd.Series(pubs).value_counts().reset_index()
+    venue_counts = pd.Series(pubs).value_counts()
+    rare = venue_counts[venue_counts < MIN_PAPERS_PER_VENUE_BAR]
+    pub_counts = venue_counts[venue_counts >= MIN_PAPERS_PER_VENUE_BAR].reset_index()
     pub_counts.columns = ["publication", "count"]
 
     plt.figure(figsize=(12, 6))
     sns.barplot(x="publication", y="count", data=pub_counts, hue="count", palette="coolwarm", legend=False)
+    names = list(pub_counts["publication"])
+    if not rare.empty:
+        # "Other" is not a venue. It goes last and is hatched instead of coloured,
+        # so that it is not mistaken for the most frequent venue.
+        plt.bar(len(names), rare.sum(), width=0.8, color="white", edgecolor="grey", hatch="//")
+        plt.annotate(f"{len(rare)} venues with\n1-{MIN_PAPERS_PER_VENUE_BAR - 1} papers each",
+                     (len(names), rare.sum()), xytext=(0, 4), textcoords="offset points", ha="center", va="bottom",
+                     bbox={"facecolor": "white", "edgecolor": "none", "pad": 1})
+        names.append("Other")
     plt.title("Papers by Publication", fontsize=16)
     plt.xlabel(""), plt.ylabel("")
-    plt.xticks(rotation=45)
+    # Anchor each label at its end, so that long names point at their own bar.
+    plt.xticks(range(len(names)), names, rotation=45, ha="right", rotation_mode="anchor")
+    plt.margins(y=0.12)
     plt.grid(axis="y")
     plt.tight_layout()
     plt.gca().yaxis.set_major_locator(plt.MaxNLocator(integer=True))
