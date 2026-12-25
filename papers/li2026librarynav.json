@@ -1,0 +1,14 @@
+{
+  "TITLE": "LibraryNav: Vision-Language Navigation for Quadruped Robots in Library Environments",
+  "VENUE": "IROS26",
+  "DATE": "2026/09/27",
+  "AUTHOR": "Aoduo Li, Haoran Lv, Jiancheng Li, Jiahao Xian, Peikai Lin, Yingdong Li, Zimeng Li, Xuhang Chen",
+  "ABSTRACT": "We present LibraryNav, a deployed language-conditioned quadruped navigation system for dense library environments. The contribution is primarily systems integration and real-world validation: geometric SLAM, DWA-based control, and calibrated edge–cloud routing carry most of the navigation stack, while a cloud-hosted vision-language model (VLM) is invoked selectively for semantic disambiguation. The system introduces: (1) a Viewpoint-Aware 3D Semantic Scene Graph (3D-SSG) that down-weights geometrically unreliable low-angle projections via distance-, tilt-, and height-dependent confidence terms, and (2) an Asymmetric Dual-Engine Architecture that routes each decision between an onboard Edge Local Engine (ELE) and a cloud-hosted VLM (CGR) using a calibrated score fusing normalized entropy, top-action margin, and a dynamic-risk ratio. We evaluate over 180 physical trials in a 500 m² university library, achieving 82.4 % SR / 0.75 SPL on static tasks and 67.3 % SR / 0.61 SPL on dynamic tasks, with statistically significant gains over CLIP-Nav and consistent gains over VLMaps, while maintaining 85 ms edge-side control latency. The code is available at Github.",
+  "ARXIV": "https://doi.org/10.1109/iros61738.2026.11777042",
+  "FIRSTINSTITUTE": "Guangdong University of Technology",
+  "KEYWORD": "Application, Navigation, LLM, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{li2026librarynav,\n  title = {LibraryNav: Vision-Language Navigation for Quadruped Robots in Library Environments},\n  author = {Li, Aoduo and Lv, Haoran and Li, Jiancheng and Xian, Jiahao and Lin, Peikai and Li, Yingdong and Li, Zimeng and Chen, Xuhang},\n  booktitle = {IEEE/RSJ Intl. Conf. on Intelligent Robots and Systems (IROS)},\n  year = {2026}\n}"
+}
