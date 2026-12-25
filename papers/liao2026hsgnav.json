@@ -1,0 +1,14 @@
+{
+  "TITLE": "HSGNav: Hypothesis Scene Graphs for Multi-Scale Lifelong Navigation under Object Relocation",
+  "VENUE": "arXiv26",
+  "DATE": "2026/11/07",
+  "AUTHOR": "Kaiyao Liao, Qingfeng Li, Chen Chen, Qing Sun, Ningbo Gu, Xiaoze Wu, Haochen Zhao, Ying Li, Jianwei Niu",
+  "ABSTRACT": "In real homes, assistive robots must repeatedly locate targets from large furniture to tiny tabletop items, as people move objects between household surfaces. Uniformly instantiating detections at different scales as 3D objects can be brittle for small on-surface items; without explicit object-state validation, stale entries may persist after scene changes. Our key insight is to separate persistent 3D furniture entities from revisable surface-object hypotheses, retaining their visual evidence without requiring independent object geometry. We formalize this design as the Hypothesis Scene Graph (HSG), which preserves small-object evidence and supports local revision without rebuilding the stable entity topology. Building on HSG, HSGNav uses this separation for multi-scale lifelong navigation: retrieval selects entity or hypothesis evidence according to target scale, exploration acquires additional surface observations, and verification confirms target presence or invalidates contradicted hypothesis records. Because existing lifelong benchmarks such as GOAT-Bench rarely require mid-episode memory invalidation or multi-scale search, we introduce FAROS-Bench (Find And Re-find Objects across Scales) for mid-episode relocation of surface objects and multi-scale find goals. Experiments show that HSGNav performs competitively on GOAT-Bench while substantially outperforming prior methods on FAROS-Bench.",
+  "ARXIV": "https://arxiv.org/abs/2611.10547",
+  "FIRSTINSTITUTE": "BUAA",
+  "KEYWORD": "Navigation, LLM, Open-Vocabulary, Long-Term Dynamics, Incremental, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{liao2026hsgnav,\n  title = {HSGNav: Hypothesis Scene Graphs for Multi-Scale Lifelong Navigation under Object Relocation},\n  author = {Liao, Kaiyao and Li, Qingfeng and Chen, Chen and Sun, Qing and Gu, Ningbo and Wu, Xiaoze and Zhao, Haochen and Li, Ying and Niu, Jianwei},\n  year = {2026},\n  eprint = {2611.10547},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}
