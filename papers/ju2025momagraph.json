@@ -1,0 +1,14 @@
+{
+  "TITLE": "MomaGraph: State-Aware Unified Scene Graphs with Vision-Language Models for Embodied Task Planning",
+  "VENUE": "ICLR26",
+  "DATE": "2025/12/18",
+  "AUTHOR": "Yuanchen Ju, Yongyuan Liang, Yen-Jen Wang, Nandiraju Gireesh, Yuanliang Ju, Seungjae Lee, Qiao Gu, Elvis Hsieh, Furong Huang, Koushil Sreenath",
+  "ABSTRACT": "Mobile manipulators in households must both navigate and manipulate. This requires a compact, semantically rich scene representation that captures where objects are, how they function, and which parts are actionable. Scene graphs are a natural choice, yet prior work often separates spatial and functional relations, treats scenes as static snapshots without object states or temporal updates, and overlooks information most relevant for accomplishing the current task. To address these limitations, we introduce MomaGraph, a unified scene representation for embodied agents that integrates spatial-functional relationships and part-level interactive elements. However, advancing such a representation requires both suitable data and rigorous evaluation, which have been largely missing. We thus contribute MomaGraph-Scenes, the first large-scale dataset of richly annotated, task-driven scene graphs in household environments, along with MomaGraph-Bench, a systematic evaluation suite spanning six reasoning capabilities from high-level planning to fine-grained scene understanding. Built upon this foundation, we further develop MomaGraph-R1, a 7B vision-language model trained with reinforcement learning on MomaGraph-Scenes. MomaGraph-R1 predicts task-oriented scene graphs and serves as a zero-shot task planner under a Graph-then-Plan framework. Extensive experiments demonstrate that our model achieves state-of-the-art results among open-source models, reaching 71.6% accuracy on the benchmark (+11.4% over the best baseline), while generalizing across public benchmarks and transferring effectively to real-robot experiments.",
+  "ARXIV": "https://arxiv.org/abs/2512.16909",
+  "FIRSTINSTITUTE": "UC Berkeley",
+  "KEYWORD": "Application, Manipulation, Navigation, Planning, LLM, Dataset, Indoor",
+  "SITE": "https://hybridrobotics.github.io/MomaGraph/",
+  "CODE": "https://github.com/HybridRobotics/MomaGraph",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{ju2025momagraph,\n  title = {MomaGraph: State-Aware Unified Scene Graphs with Vision-Language Models for Embodied Task Planning},\n  author = {Ju, Yuanchen and Liang, Yongyuan and Wang, Yen-Jen and Gireesh, Nandiraju and Ju, Yuanliang and Lee, Seungjae and Gu, Qiao and Hsieh, Elvis and Huang, Furong and Sreenath, Koushil},\n  booktitle = {Intl. Conf. on Learning Representations (ICLR)},\n  year = {2026}\n}"
+}
