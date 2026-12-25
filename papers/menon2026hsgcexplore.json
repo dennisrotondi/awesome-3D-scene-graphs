@@ -1,0 +1,14 @@
+{
+  "TITLE": "HSGC-Explore: Incremental Hierarchical Scene Graph Completion for Embodied Exploration",
+  "VENUE": "arXiv26",
+  "DATE": "2026/12/07",
+  "AUTHOR": "Rohit Menon, Saksham Gautam, Maren Bennewitz",
+  "ABSTRACT": "To explore unseen homes effectively, a service robot must reason beyond its current field of view (FoV). Hierarchical scene graphs (HSGs) compactly represent mapped spaces, yet relying only on already observed structure offers no guidance toward undiscovered rooms. Existing methods struggle in closed-loop exploration: dense semantic completion incurs heavy compute, while graph completion via diffusion or LLM queries introduces high latency, making both unsuitable for incremental online embodied exploration. We present HSGC and HSGC-Explore, an incremental hierarchical scene graph completion model and belief-guided exploration planner. At each step, HSGC updates room and furniture beliefs from single-view FoV graphs capturing visible structure, furniture, small objects and relations. Using the number of rooms as a coarse prior helps the model bound how many rooms remain and anticipate plausible furniture, without requiring floor plans or room layouts. By dropping cross-view graph association our approach avoids error-prone matching across frames, while within-view room groupings preserve local context. Our recurrent memory infers room context first and then predicts plausible room furniture. In evaluation, HSGC runs in 8.36 ms per step, improves unseen furniture and room discovery over graph-merging baselines without cross-view tracking, and HSGC-Explore raises furniture-coverage AUC over observed-only exploration across 100 unseen apartments.",
+  "ARXIV": "https://arxiv.org/abs/2612.12086",
+  "FIRSTINSTITUTE": "Uni Bonn",
+  "KEYWORD": "Navigation, Planning, Active, Hierarchical, Incremental, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{menon2026hsgcexplore,\n  title = {HSGC-Explore: Incremental Hierarchical Scene Graph Completion for Embodied Exploration},\n  author = {Menon, Rohit and Gautam, Saksham and Bennewitz, Maren},\n  year = {2026},\n  eprint = {2612.12086},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}
