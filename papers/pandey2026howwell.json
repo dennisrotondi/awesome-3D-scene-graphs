@@ -1,0 +1,14 @@
+{
+  "TITLE": "How Well Do Vision-Language Scene Graphs Serve as Memory for Embodied Question Answering?",
+  "VENUE": "arXiv26",
+  "DATE": "2026/11/25",
+  "AUTHOR": "Divyansh Pandey, Shubh Garg, Vedant Khandelwal, Niyati Rawal, Amit Sheth",
+  "ABSTRACT": "Embodied QA needs memory, but answer accuracy mixes retained evidence, reading errors and question priors. For a simulated multi-room scene-graph pipeline we define answerability: the fraction of questions a fixed rule-based reader answers correctly from the graph alone. The baseline recovers 24.1% of visible object types and its room labels flicker. Four targeted repairs double recall, raise answerability from 27.2% to 37.4%, and improve retrained QA from 71.4% to 75.9%, yet better object F1 can lower answerability. A question-type prior beats this reader on every predicted graph. In one real-video test, graph memory lowers accuracy. These exploratory findings favour scoring retained evidence alongside accuracy.",
+  "ARXIV": "https://arxiv.org/abs/2611.34745",
+  "FIRSTINSTITUTE": "IAIRO",
+  "KEYWORD": "Application, SUN, LLM, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{pandey2026howwell,\n  title = {How Well Do Vision-Language Scene Graphs Serve as Memory for Embodied Question Answering?},\n  author = {Pandey, Divyansh and Garg, Shubh and Khandelwal, Vedant and Rawal, Niyati and Sheth, Amit},\n  year = {2026},\n  eprint = {2611.34745},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}
