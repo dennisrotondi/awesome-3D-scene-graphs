@@ -1,0 +1,14 @@
+{
+  "TITLE": "Multi-Modal 3D Scene Graph Updater for Shared and Dynamic Environments",
+  "VENUE": "arXiv24",
+  "DATE": "2024/11/05",
+  "AUTHOR": "Emilio Olivastri, Jonathan Francis, Alberto Pretto, Niko Sünderhauf, Krishan Rana",
+  "ABSTRACT": "The advent of generalist Large Language Models (LLMs) and Large Vision Models (VLMs) have streamlined the construction of semantically enriched maps that can enable robots to ground high-level reasoning and planning into their representations. One of the most widely used semantic map formats is the 3D Scene Graph, which captures both metric (low-level) and semantic (high-level) information. However, these maps often assume a static world, while real environments, like homes and offices, are dynamic. Even small changes in these spaces can significantly impact task performance. To integrate robots into dynamic environments, they must detect changes and update the scene graph in real-time. This update process is inherently multimodal, requiring input from various sources, such as human agents, the robot's own perception system, time, and its actions. This work proposes a framework that leverages these multimodal inputs to maintain the consistency of scene graphs during real-time operation, presenting promising initial results and outlining a roadmap for future research.",
+  "ARXIV": "https://arxiv.org/abs/2411.02938",
+  "FIRSTINSTITUTE": "UniPD",
+  "KEYWORD": "Application, LLM, Humans, Long-Term Dynamics, Real-Time, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{olivastri2024multimodal,\n  title = {Multi-Modal 3D Scene Graph Updater for Shared and Dynamic Environments},\n  author = {Olivastri, Emilio and Francis, Jonathan and Pretto, Alberto and S{\\\"u}nderhauf, Niko and Rana, Krishan},\n  year = {2024},\n  eprint = {2411.02938},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}
