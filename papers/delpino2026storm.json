@@ -1,0 +1,14 @@
+{
+  "TITLE": "STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models",
+  "VENUE": "arXiv26",
+  "DATE": "2026/12/21",
+  "AUTHOR": "Iván del Pino, Anaís Garrell, Alberto Sanfeliu",
+  "ABSTRACT": "Open-vocabulary 3D scene graphs enable rich semantic querying, yet while they excel in simulation, they remain fragile in physical deployments. Dense geometric-semantic fusion tightly couples open-set features with metric geometry, leaving representations vulnerable to real-world localization noise, depth artifacts, and segmentation errors. These unmodeled perturbations trigger cascading metric failures, such as depth smearing and entity duplications, compromising map reliability under non-ideal conditions. To address these limitations, we present Semantic Topological Object Retrieval and Mapping (STORM), a novel viewpoint-centric paradigm that shifts focus from noise-sensitive 3D object reconstructions to a decoupled, topological memory anchored to observation poses. STORM organizes spatial knowledge into a hierarchical scene graph, enabling fine-grained disambiguation of similar objects through surrounding context and spatial relationships. Given an open-vocabulary query, an embedding-driven Retrieval-Augmented Generation (RAG) engine with adaptive query expansion resolves spatial intent into a navigation waypoint. Upon arrival, an in-situ VLM re-detection loop locks onto the target instance to establish a reliable staging pose for downstream controllers. Across real-world evaluations (spanning six VLM backbones) and the ScanNet benchmark, STORM substantially outperforms dense geometric-semantic baselines in mapping fidelity and Object Density Ratio (ODR) while constructing spatial graphs an order of magnitude faster. Furthermore, under severe viewpoint perturbations, camera orientation offsets, and terminal positioning tolerances, our framework maintains remarkably robust visual re-detection, demonstrating high operational resilience for embodied AI and mobile robotics.",
+  "ARXIV": "https://arxiv.org/abs/2612.35226",
+  "FIRSTINSTITUTE": "CSIC-UPC",
+  "KEYWORD": "Application, Navigation, LLM, Open-Vocabulary, Hierarchical, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{delpino2026storm,\n  title = {STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models},\n  author = {del Pino, Iv{\\'a}n and Garrell, Ana{\\'i}s and Sanfeliu, Alberto},\n  year = {2026},\n  eprint = {2612.35226},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}
