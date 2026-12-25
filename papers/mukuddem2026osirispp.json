@@ -1,0 +1,14 @@
+{
+  "TITLE": "Osiris++: hierarchical representations for robotic-enabled precision agriculture",
+  "VENUE": "FrontRobotAI26",
+  "DATE": "2026/02/26",
+  "AUTHOR": "Adam Mukuddem, Adam Speed-Andrews, Thabisa Maweni, Imannuel Nanyaro, Ritvik Sojen, Venny Hsiao, Paul Amayo",
+  "ABSTRACT": "There has been significant development in agricultural robotics over the past few years in the pursuit of optimising efficiency and addressing issues such as labour shortages and humans performing hazardous and arduous tasks. Despite this, human–robot interaction in the agricultural sector remains largely unchanged, often requiring technical expertise, which hinders wide-scale adoption. This problem is particularly pronounced in the African context, where limited technical exposure and linguistic diversity pose significant barriers to the adoption of these technologies. While alternative means for human–robot collaboration have been developed, these methods are currently limited to indoor structured environments. In this work, we introduce Osiris++, a flexible approach designed to allow seamless communication between robots and humans on an array of precision agriculture tasks. We validate and evaluate the performance of Osiris++ in real-world agricultural environments, demonstrating that the system can create accurate and useful scene graphs that aid in solving the assigned tasks. This paves the way for the possibility of allowing natural language instructions, including those in African languages, to be issued to robots within the agricultural sector.",
+  "ARXIV": "https://doi.org/10.3389/frobt.2026.1732004",
+  "FIRSTINSTITUTE": "University of Cape Town",
+  "KEYWORD": "Application, Navigation, Planning, Hierarchical, Outdoor, LiDAR",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@article{mukuddem2026osirispp,\n  title = {Osiris++: hierarchical representations for robotic-enabled precision agriculture},\n  author = {Mukuddem, Adam and Speed-Andrews, Adam and Maweni, Thabisa and Nanyaro, Imannuel and Sojen, Ritvik and Hsiao, Venny and Amayo, Paul},\n  journal = {Frontiers in Robotics and AI},\n  year = {2026}\n}"
+}
