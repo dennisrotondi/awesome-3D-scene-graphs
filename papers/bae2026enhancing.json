@@ -1,0 +1,14 @@
+{
+  "TITLE": "Enhancing monocular 3D semantic scene graph prediction via cross-modality knowledge distillation",
+  "VENUE": "PR27",
+  "DATE": "2026/10/24",
+  "AUTHOR": "Jiho Bae, Minjae Lee, Seok-Jun Buu, Sang-Min Choi, Suwon Lee",
+  "ABSTRACT": "Three-dimensional semantic scene graph (3DSSG) prediction has achieved remarkable performance by integrating heterogeneous data sources, including RGB-D sensor-derived point clouds and multi-view images. However, existing 3DSSG research depends on specialized cameras, precise reconstruction workflows, and extensive manual labeling to construct 3DSSG pipelines based on RGB-D data. Visual simultaneous localization and mapping (SLAM)–based point clouds offer a practical alternative when combined with images and supported by automated labeling tools. In this study, we propose a knowledge distillation framework wherein a teacher model trained with RGB-D point clouds and images transfers learned representations to a student model that relies on visual-SLAM-generated point clouds and images through three targeted distillation modules. Extensive experiments on the 3RScan dataset validated the effectiveness of the proposed design across diverse scenarios, including distribution-based analyses and single-module ablations, offering a comprehensive evaluation of monocular-based semantic scene graph prediction without undermining 3D semantic understanding.",
+  "ARXIV": "https://doi.org/10.1016/j.patcog.2026.115175",
+  "FIRSTINSTITUTE": "Gyeongsang National University",
+  "KEYWORD": "SUN, SLAM, Indoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@article{bae2026enhancing,\n  title = {Enhancing monocular 3D semantic scene graph prediction via cross-modality knowledge distillation},\n  author = {Bae, Jiho and Lee, Minjae and Buu, Seok-Jun and Choi, Sang-Min and Lee, Suwon},\n  journal = {Pattern Recognition},\n  year = {2027}\n}"
+}
