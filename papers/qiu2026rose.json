@@ -1,0 +1,14 @@
+{
+  "TITLE": "ROSE: Real-Time Open-World Scene Understanding from Monocular Video via Compact Multimodal 4D Scene Graphs",
+  "VENUE": "ECCV26",
+  "DATE": "2026/09/11",
+  "AUTHOR": "Ziyue Qiu, Yong Wang, Jin Pan",
+  "ABSTRACT": "Vision-Language Models (VLMs) have advanced rapidly in visual and semantic understanding, yet they remain weak at dynamic 4D spatial grounding in video. On spatio-temporal reasoning benchmarks, raw-video input often yields low and variable accuracy. 4D Scene Graphs (4DSGs) can supply missing structure, but two interface gaps remain: identity facets (appearance, geometry, motion) are often encoded through language-side descriptors rather than modality-separated inputs, and most training targets static spatial relations instead of dynamic 4D attributes such as trajectories and velocity. We introduce Visual Spatio-Temporal Anchor (VISTA), a multimodal node encoding that represents each tracked object as a persistent, queryable entity, delegating appearance to anchor crops processed by the VLM's vision encoder and geometry and motion to explicitly structured tokens. We introduce Real-Time Open-World Scene Understanding (ROSE), a training-free monocular pipeline (single GPU) that runs at 10 Hz. Beyond inference-time prompting, the 4DSGs produced by ROSE can serve as structured training-time context: fine-tuning a VLM on 4DSG-augmented data teaches it to use trajectory and velocity tokens for dynamic reasoning, yielding a new state of the art on DSR-Bench (67.5, +8.6 over the previous best), with gains across all 13 subtasks. ROSE achieves competitive accuracy across all three benchmarks under real-time, single-GPU monocular constraints.",
+  "ARXIV": "https://doi.org/10.1007/978-3-032-37362-5_28",
+  "FIRSTINSTITUTE": "Harvard",
+  "KEYWORD": "SUN, LLM, Open-Vocabulary, Short-Term Dynamics, Incremental, Real-Time",
+  "SITE": "",
+  "CODE": "https://github.com/WilliamQiuzy/ROSE",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{qiu2026rose,\n  title = {ROSE: Real-Time Open-World Scene Understanding from Monocular Video via Compact Multimodal 4D Scene Graphs},\n  author = {Qiu, Ziyue and Wang, Yong and Pan, Jin},\n  booktitle = {European Conf. on Computer Vision (ECCV)},\n  year = {2026}\n}"
+}
