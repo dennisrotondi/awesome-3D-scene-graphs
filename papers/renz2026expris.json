@@ -1,0 +1,14 @@
+{
+  "TITLE": "ExPrIS: Knowledge-Level Expectations as Priors for Object Interpretation from Sensor Data",
+  "VENUE": "KI26",
+  "DATE": "2026/01/21",
+  "AUTHOR": "Marian Renz, Martin Günther, Felix Igelbrink, Oscar Lima, Martin Atzmueller",
+  "ABSTRACT": "While deep learning has significantly advanced robotic object recognition, purely data-driven approaches often lack semantic consistency and fail to leverage valuable, pre-existing knowledge about the environment. This report presents the ExPrIS project, which addresses this challenge by investigating how knowledge-level expectations can serve as to improve object interpretation from sensor data. Our approach is based on the incremental construction of a 3D Semantic Scene Graph (3DSSG). We integrate expectations from two sources: contextual priors from past observations and semantic knowledge from external graphs like ConceptNet. These are embedded into a heterogeneous Graph Neural Network (GNN) to create an expectation-biased inference process. This method moves beyond static, frame-by-frame analysis to enhance the robustness and consistency of scene understanding over time. The report details this architecture, its evaluation, and outlines its planned integration on a mobile robotic platform.",
+  "ARXIV": "https://arxiv.org/abs/2601.15025",
+  "FIRSTINSTITUTE": "DFKI",
+  "KEYWORD": "Incremental, SUN, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "https://github.com/m4renz/incremental-scene-graph-prediction",
+  "VIDEO": "",
+  "BIBTEX": "@article{renz2026expris,\n  title = {ExPrIS: Knowledge-Level Expectations as Priors for Object Interpretation from Sensor Data},\n  author = {Renz, Marian and G{\\\"u}nther, Martin and Igelbrink, Felix and Lima, Oscar and Atzmueller, Martin},\n  journal = {KI - Kuenstliche Intelligenz},\n  year = {2026}\n}"
+}
