@@ -1,0 +1,14 @@
+{
+  "TITLE": "PruneGround: Plug-and-play Spatial Pruning for 3D Visual Grounding",
+  "VENUE": "EMNLP26",
+  "DATE": "2026/06/30",
+  "AUTHOR": "Duc Cao Dinh, Khai Le-Duc, Florent Draye, Chris Ngo, Terry Jingchen Zhang, Bernhard Schölkopf, Zhijing Jin",
+  "ABSTRACT": "3D Visual Grounding (3DVG) aims to localize target objects in 3D scenes given natural language descriptions. Existing approaches typically perform reasoning over the entire scene, leading to ambiguous predictions and high computational cost, especially in cluttered environments. We observe that many referential expressions rely on local spatial context and often correspond to restricted spatial regions rather than the full scene. Motivated by this insight, we propose PruneGround, an effective plug-and-play framework for 3DVG built upon three key components. First, we introduce Language-Guided Spatial Pruning (LGSP), which leverages a frozen Vision Language Model (VLM) to identify language-relevant regions, thereby reducing spatial computation and grounding candidates in the narrower search space. Second, we propose MultiView-Conditioned Description Reformulation (MCDR), which decomposes complex expressions into simplified target–anchor relations and augments missing spatial cues through multi-view reasoning. Finally, we propose LLM-Grounder, which repurposes a detection-pretrained spatial LLM into a language-conditioned grounding model by aligning point cloud and linguistic representations within the pruned region. Extensive experiments on the three most popular point cloud benchmarks demonstrate that our method achieves state-of-the-art results on all three ScanRefer settings and on 9 out of 10 Nr3D/Sr3D settings. Code and models are publicly available: https://github.com/leduckhai/PruneGround",
+  "ARXIV": "https://arxiv.org/abs/2606.31148",
+  "FIRSTINSTITUTE": "Knovel Engineering Lab",
+  "KEYWORD": "Application, LLM, SUN, Indoor, Pre-Built PCD",
+  "SITE": "https://leduckhai.github.io/PruneGround/",
+  "CODE": "https://github.com/leduckhai/PruneGround",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{dinh2026pruneground,\n  title = {PruneGround: Plug-and-play Spatial Pruning for 3D Visual Grounding},\n  author = {Cao Dinh, Duc and Le-Duc, Khai and Draye, Florent and Ngo, Chris and Zhang, Terry Jingchen and Schölkopf, Bernhard and Jin, Zhijing},\n  booktitle = {Conf. on Empirical Methods in Natural Language Processing (EMNLP)},\n  year = {2026}\n}"
+}
