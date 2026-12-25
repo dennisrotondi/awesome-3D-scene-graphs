@@ -1,0 +1,14 @@
+{
+  "TITLE": "LLM-Supervised Point Cloud Processing: From Unsupervised 3D Scene-Graph Generation to Interactive Scene Manipulation",
+  "VENUE": "ISPRSArchives26",
+  "DATE": "2026/07/23",
+  "AUTHOR": "Florent Poux, Alex Key",
+  "ABSTRACT": "We demonstrate an end-to-end pipeline for 3D scene understanding which integrates unsupervised graph-based point cloud segmentation with LLM-enabled spatial reasoning and editing. A point cloud is segmented into a SemanticPatch decomposition (stage 1), labeled using a zero-shot vision-language model (stage 2; SAMv2, CLIP), encoded into a scene graph in the latent space (stage 3) capturing geometry, topology, and constraints, and finally manipulated by an LLM-based agent (stage 4) to execute a specified editing task. The LLM agent can be instructed by natural language input to reason about a scene graph and a point cloud, compute a geometric transformation for the input point cloud, and check its own output against a set of constraints (e.g. ADA-compliance). We validate our approach on three different point clouds: a classroom (Leica RTC360, 1.3 M points), a construction site (NavVis VLX mobile scanner, 4.4M points), and the Paris-Lille-3D benchmark. Our segmentation approach scores 97–99% on the fitness score and 92–99% on the F1-score across all three benchmarks. Our LLM agent solves reconfiguration tasks in 1–10 min, achieving a 100% constraint-satisfaction rate and outperforming a human annotator.",
+  "ARXIV": "https://doi.org/10.5194/isprs-archives-xlix-b2-2026-1311-2026",
+  "FIRSTINSTITUTE": "University of Liège",
+  "KEYWORD": "Application, SUN, LLM, Open-Vocabulary, Indoor, Outdoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@article{poux2026llmsupervised,\n  title = {LLM-Supervised Point Cloud Processing: From Unsupervised 3D Scene-Graph Generation to Interactive Scene Manipulation},\n  author = {Poux, Florent and Key, Alex},\n  journal = {ISPRS Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences},\n  year = {2026}\n}"
+}
