@@ -1,0 +1,14 @@
+{
+  "TITLE": "Bidirectional Attention Fusion with Relation-Object Guidance for 3D Scene Graph Prediction",
+  "VENUE": "CAIBDA26",
+  "DATE": "2026/06/12",
+  "AUTHOR": "Jianxin Cai, Qingxiao Wu, Sicong Li, Kaice Jiang, Yingjian Fang, Chen Yang",
+  "ABSTRACT": "3D semantic scene graph (3D SSG) prediction is a core task in 3D scene understanding, but existing methods suffer from relation-object misalignment and inaccurate spatial modeling of planar-dominant indoor objects. To address these issues, this paper proposes a bidirectional attention fusion framework with relation-object guidance. We design a Bidirectional Attention Fusion (BiAF) module with Relation-Object Attention Feature Fusion Module (RAFFM) for synchronous node-edge embedding optimization, and a Largest Planar Area Weighting (LPAW) scheme to construct accurate edge reference frames. Extensive experiments on the 3RScan dataset across GT, Dense and Sparse input settings show that our method outperforms the state-of-the-art JointSSG baseline by a large margin, achieving 5.1 and 7.1 absolute gains in triplet recall on the standard GT and real-world Dense datasets respectively.",
+  "ARXIV": "https://doi.org/10.1109/caibda70336.2026.11621326",
+  "FIRSTINSTITUTE": "CAS",
+  "KEYWORD": "SUN, Indoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{cai2026bidirectional,\n  title = {Bidirectional Attention Fusion with Relation-Object Guidance for 3D Scene Graph Prediction},\n  author = {Cai, Jianxin and Wu, Qingxiao and Li, Sicong and Jiang, Kaice and Fang, Yingjian and Yang, Chen},\n  booktitle = {Intl. Conf. on Artificial Intelligence, Big Data and Algorithms (CAIBDA)},\n  year = {2026}\n}"
+}
