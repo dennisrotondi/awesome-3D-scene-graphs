@@ -1,0 +1,14 @@
+{
+  "TITLE": "Motion-aware Contrastive Learning for Temporal Panoptic Scene Graph Generation",
+  "VENUE": "AAAI25",
+  "DATE": "2024/12/10",
+  "AUTHOR": "Thong Thanh Nguyen, Xiaobao Wu, Yi Bin, Cong-Duy T Nguyen, See-Kiong Ng, Anh Tuan Luu",
+  "ABSTRACT": "To equip artificial intelligence with a comprehensive understanding towards a temporal world, video and 4D panoptic scene graph generation abstracts visual data into nodes to represent entities and edges to capture temporal relations. Existing methods encode entity masks tracked across temporal dimensions (mask tubes), then predict their relations with temporal pooling operation, which does not fully utilize the motion indicative of the entities' relation. To overcome this limitation, we introduce a contrastive representation learning framework that focuses on motion pattern for temporal scene graph generation. Firstly, our framework encourages the model to learn close representations for mask tubes of similar subject-relation-object triplets. Secondly, we seek to push apart mask tubes from their temporally shuffled versions. Moreover, we also learn distant representations for mask tubes belonging to the same video but different triplets. Extensive experiments show that our motion-aware contrastive framework significantly improves state-of-the-art methods on both video and 4D datasets. Code is available at: https://github.com/nguyentthong/motion-contrastive-sgg",
+  "ARXIV": "https://arxiv.org/abs/2412.07160",
+  "FIRSTINSTITUTE": "NUS",
+  "KEYWORD": "Short-Term Dynamics, RGB-D",
+  "SITE": "",
+  "CODE": "https://github.com/nguyentthong/motion-contrastive-sgg",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{nguyen2025motion,\n  title = {Motion-aware Contrastive Learning for Temporal Panoptic Scene Graph Generation},\n  author = {Nguyen, Thong Thanh and Wu, Xiaobao and Bin, Yi and Nguyen, Cong-Duy T and Ng, See-Kiong and Luu, Anh Tuan},\n  booktitle = {AAAI Conf. on Artificial Intelligence (AAAI)},\n  year = {2025}\n}"
+}
