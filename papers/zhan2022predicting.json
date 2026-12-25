@@ -1,0 +1,14 @@
+{
+  "TITLE": "Predicting Topological Maps for Visual Navigation in Unexplored Environments",
+  "VENUE": "arXiv22",
+  "DATE": "2022/11/23",
+  "AUTHOR": "Huangying Zhan, Hamid Rezatofighi, Ian Reid",
+  "ABSTRACT": "We propose a robotic learning system for autonomous exploration and navigation in unexplored environments. We are motivated by the idea that even an unseen environment may be familiar from previous experiences in similar environments. The core of our method, therefore, is a process for building, predicting, and using probabilistic layout graphs for assisting goal-based visual navigation. We describe a navigation system that uses the layout predictions to satisfy high-level goals (e.g. \"go to the kitchen\") more rapidly and accurately than the prior art. Our proposed navigation framework comprises three stages: (1) Perception and Mapping: building a multi-level 3D scene graph; (2) Prediction: predicting probabilistic 3D scene graph for the unexplored environment; (3) Navigation: assisting navigation with the graphs. We test our framework in Matterport3D and show more success and efficient navigation in unseen environments.",
+  "ARXIV": "https://arxiv.org/abs/2211.12649",
+  "FIRSTINSTITUTE": "UniAdelaide",
+  "KEYWORD": "Application, Navigation, Hierarchical, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{zhan2022predicting,\n  title = {Predicting Topological Maps for Visual Navigation in Unexplored Environments},\n  author = {Zhan, Huangying and Rezatofighi, Hamid and Reid, Ian},\n  year = {2022},\n  eprint = {2211.12649},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}
