@@ -1,0 +1,14 @@
+{
+  "TITLE": "3D Scene Graph Prediction via Shadow-Mentor Partner Network for Multimedia Scene Perception",
+  "VENUE": "ICME26",
+  "DATE": "2026/07/06",
+  "AUTHOR": "Zhiying Leng, Runze Tian, Yijun Feng, Mu Li, Xiaohui Liang",
+  "ABSTRACT": "3D scene graph prediction based on multimodal data has recently become a prominent research focus. While existing methods leverage 2D visual and language information to enhance the semantic representation of 3D point clouds, they still face significant challenges in cross-modal cooperation. Our goal is to leverage the collaborative relationships between modalities, using visual and textual modalities to enhance the semantic representation of 3D features. Hence, we propose SMPNet for 3D scene graph prediction, Shadow-Mentor Partner Network, which utilizes visual-language guidance to enhance the semantic modeling of nodes and edges in 3D Scene graphs. Firstly, our SMPNet features a mentor network that employs a CLIP-based semantic feature library to guide the 3D network through gradient-based optimization. Then, a shadow-mentor network acquires semantic knowledge from the mentor network through distillation. We propose a novel hybrid-attention fusion strategy to inject the semantic knowledge of the Shadow-Mentor Partner network into the 3D representation, achieving multi-branch cross-modal and intra-modal feature enhancement. Finally, we devise a category-based predicate feature enhancement module, which further leverages self-learned object category labels to enhance the relationship predictions. Extensive experiments on public datasets, such as 3DSSG, demonstrate significant performance improvements across various metrics.",
+  "ARXIV": "https://doi.org/10.1109/icme66108.2026.11791514",
+  "FIRSTINSTITUTE": "BUAA",
+  "KEYWORD": "SUN, Indoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{leng2026shadowmentor,\n  title = {3D Scene Graph Prediction via Shadow-Mentor Partner Network for Multimedia Scene Perception},\n  author = {Leng, Zhiying and Tian, Runze and Feng, Yijun and Li, Mu and Liang, Xiaohui},\n  booktitle = {IEEE Intl. Conf. on Multimedia and Expo (ICME)},\n  year = {2026}\n}"
+}

@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "ETH",
   "KEYWORD": "Application, Manipulation, LLM, SUN, Indoor, Dataset, RGB-D, Open-Vocabulary",
   "SITE": "https://funfact-scenegraph.github.io/",
-  "CODE": "",
+  "CODE": "https://github.com/leggedrobotics/funfact-scenegraph",
   "VIDEO": "",
   "BIBTEX": "@inproceedings{fu2026funfact,\n  title = {FunFact: Building Probabilistic Functional 3D Scene Graphs via Factor-Graph Reasoning},\n  author = {Fu, Zhengyu and Zurbrügg, René and Qu, Kaixian and Pollefeys, Marc and Hutter, Marco and Blum, Hermann and Bauer, Zuria},\n  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n  month = {June},\n  year = {2026}\n}"
 }

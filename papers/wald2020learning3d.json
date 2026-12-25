@@ -9,6 +9,6 @@
   "KEYWORD": "Indoor, Dataset, Pre-Built PCD",
   "SITE": "https://3dssg.github.io/",
   "CODE": "https://github.com/3DSSG/3DSSG.github.io",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=8D3HjYf6cYw",
   "BIBTEX": "@inproceedings{wald2020learning3d,\n  title = {Learning 3D Semantic Scene Graphs from 3D Indoor Reconstructions},\n  author = {Wald, Johanna and Dhamo, Helisa and Navab, Nassir and Tombari, Federico},\n  booktitle = {IEEE Conf. on Computer Vision and Pattern Recognition (CVPR)},\n  year = {2020}\n}"
 }

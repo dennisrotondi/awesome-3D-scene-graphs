@@ -1,0 +1,14 @@
+{
+  "TITLE": "HERO: Hierarchical Traversable 3D Scene Graphs for Embodied Navigation Among Movable Obstacles",
+  "VENUE": "arXiv25",
+  "DATE": "2025/12/17",
+  "AUTHOR": "Yunheng Wang, Yixiao Feng, Yuetong Fang, Shuning Zhang, Tan Jing, Jian Li, Xiangrui Jiang, Renjing Xu",
+  "ABSTRACT": "3D Scene Graphs (3DSGs) constitute a powerful representation of the physical world, distinguished by their abilities to explicitly model the complex spatial, semantic, and functional relationships between entities, rendering a foundational understanding that enables agents to interact intelligently with their environment and execute versatile behaviors. Embodied navigation, as a crucial component of such capabilities, leverages the compact and expressive nature of 3DSGs to enable long-horizon reasoning and planning in complex, large-scale environments. However, prior works rely on a static-world assumption, defining traversable space solely based on static spatial layouts and thereby treating interactable obstacles as non-traversable. This fundamental limitation severely undermines their effectiveness in real-world scenarios, leading to limited reachability, low efficiency, and inferior extensibility. To address these issues, we propose HERO, a novel framework for constructing Hierarchical Traversable 3DSGs, that redefines traversability by modeling operable obstacles as pathways, capturing their physical interactivity, functional semantics, and the scene's relational hierarchy. The results show that, relative to its baseline, HERO reduces PL by 35.1% in partially obstructed environments and increases SR by 79.4% in fully obstructed ones, demonstrating substantially higher efficiency and reachability.",
+  "ARXIV": "https://arxiv.org/abs/2512.15047",
+  "FIRSTINSTITUTE": "HKUST",
+  "KEYWORD": "Application, Navigation, Hierarchical, Open-Vocabulary, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{wang2025hero,\n  title = {HERO: Hierarchical Traversable 3D Scene Graphs for Embodied Navigation Among Movable Obstacles},\n  author = {Wang, Yunheng and Feng, Yixiao and Fang, Yuetong and Zhang, Shuning and Jing, Tan and Li, Jian and Jiang, Xiangrui and Xu, Renjing},\n  year = {2025},\n  eprint = {2512.15047},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}

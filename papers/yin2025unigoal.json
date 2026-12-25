@@ -9,6 +9,6 @@
   "KEYWORD": "Application, Navigation, RGB-D, Hierarchical, LLM, Indoor",
   "SITE": "https://bagh2178.github.io/UniGoal/",
   "CODE": "https://github.com/bagh2178/UniGoal",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=Zc1vvEGRavU",
   "BIBTEX": "@inproceedings{yin2025unigoal,\n  title = {UniGoal: Towards Universal Zero-shot Goal-oriented Navigation},\n  author = {Yin, Hang and Xu, Xiuwei and Zhao, Lingqing and Wang, Ziwei and Zhou, Jie and Lu, Jiwen},\n  booktitle = {IEEE Conf. on Computer Vision and Pattern Recognition (CVPR)},\n  year = {2025}\n}"
 }

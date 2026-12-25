@@ -1,0 +1,14 @@
+{
+  "TITLE": "Design and deployment of an large language model-enhanced autonomous robot for intelligent operation and maintenance in data centers",
+  "VENUE": "IJARS26",
+  "DATE": "2026/05/30",
+  "AUTHOR": "Yao Cheng, Fengyang Jiang, Kai Song, Zhe Han, Haiyang Liu, Huaizhen Wang, Fengyu Zhou",
+  "ABSTRACT": "The exponential growth of global data demands unprecedented reliability and efficiency of data center operations. Traditional manual inspection methods remain inefficient and error-prone. This article presents an autonomous mobile robot enhanced by large language models and hierarchical three-dimensional scene graphs for intelligent operation and maintenance. The core innovation lies in enabling semantic-aware navigation, allowing the robot to interpret high-level instructions like “inspect servers with the red alert light on in cold aisle B” by leveraging the three-dimensional scene graph for spatial-semantic reasoning and the large language model for task parsing. Deployed in multiple ultra-large data centers, the system has improved inspection efficiency by over 50%, autonomously patrolled over 10,000 km, and identified more than 1200 equipment anomalies. This work demonstrates a significant step towards fully autonomous, intelligent infrastructure management.",
+  "ARXIV": "https://doi.org/10.1177/17298806261450661",
+  "FIRSTINSTITUTE": "Aerospace Information Technology University",
+  "KEYWORD": "Application, Navigation, LLM, Hierarchical, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@article{cheng2026design,\n  title = {Design and deployment of an large language model-enhanced autonomous robot for intelligent operation and maintenance in data centers},\n  author = {Cheng, Yao and Jiang, Fengyang and Song, Kai and Han, Zhe and Liu, Haiyang and Wang, Huaizhen and Zhou, Fengyu},\n  journal = {Intl. J. of Advanced Robotic Systems},\n  year = {2026}\n}"
+}

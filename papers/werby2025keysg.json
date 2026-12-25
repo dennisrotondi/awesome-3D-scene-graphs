@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "UniStuttgart",
   "KEYWORD": "Application, Hierarchical, Indoor, Compression, LLM, SUN, RGB-D",
   "SITE": "https://keysg-lab.github.io/",
-  "CODE": "",
+  "CODE": "https://github.com/keysg-lab/KeySG",
   "VIDEO": "",
   "BIBTEX": "@inproceedings{werby2025keysg,\n  title = {KeySG: Hierarchical Keyframe-Based 3D Scene Graphs},\n  author = {Werby, Abdelrhman and Rotondi, Dennis and Scaparro, Fabio and Arras, Kai O.},\n  booktitle = {IEEE Intl. Conf. on Robotics and Automation (ICRA)},\n  year = {2026}\n}"
 }

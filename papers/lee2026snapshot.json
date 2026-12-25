@@ -1,0 +1,14 @@
+{
+  "TITLE": "Incremental Snapshot Management for Real-Time Spatial Scene Graphs in AR and VR",
+  "VENUE": "APMAR26",
+  "DATE": "2026/08/03",
+  "AUTHOR": "Seungjae Lee, Woontack Woo",
+  "ABSTRACT": "AR and VR applications often require access to more than the latest scene graph. Replay, restoration, comparison, and temporal queries depend on how a spatial scene evolves over time. This paper studies the downstream management problem that begins after complete 3D scene-graph states have already been produced. We present an incremental snapshot manager that filters unchanged states, stores node- and edge-level differences in an append-only JSONL history, and materializes accepted states and transitions offline from an externally supplied initial scene. A Unity/Python prototype validates the approach on four controlled workloads totaling 126 seconds, producing 61 accepted transition groups and 155 operations while reconstructing every final state. The results show that incremental histories provide temporal detail efficiently only when scene changes are sufficiently sparse, and that higher capture rates preserve more intermediate transitions without affecting final-state recovery in the tested workloads.",
+  "ARXIV": "https://ceur-ws.org/Vol-4267/paper15.pdf",
+  "FIRSTINSTITUTE": "KAIST",
+  "KEYWORD": "Application, XR, Short-Term Dynamics, Incremental",
+  "SITE": "https://seungjaelee-uvr.github.io/SGLAPMAR2026/",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{lee2026snapshot,\n  title = {Incremental Snapshot Management for Real-Time Spatial Scene Graphs in AR and VR},\n  author = {Lee, Seungjae and Woo, Woontack},\n  booktitle = {Asia-Pacific Workshop on Mixed and Augmented Reality (APMAR)},\n  year = {2026}\n}"
+}

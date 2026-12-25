@@ -1,0 +1,14 @@
+{
+  "TITLE": "Instance-Incremental Scene Graph Generation from Real-World Point Clouds via Normalizing Flows",
+  "VENUE": "TCSVT24",
+  "DATE": "2023/02/21",
+  "AUTHOR": "Chao Qi, Jianqin Yin, Jinghang Xu, Pengxiang Ding",
+  "ABSTRACT": "This work introduces a new task of instance-incremental scene graph generation: Given a scene of the point cloud, representing it as a graph and automatically increasing novel instances. A graph denoting the object layout of the scene is finally generated. It is an important task since it helps to guide the insertion of novel 3D objects into a real-world scene in vision-based applications like augmented reality. It is also challenging because the complexity of the real-world point cloud brings difficulties in learning object layout experiences from the observation data (non-empty rooms with labeled semantics). We model this task as a conditional generation problem and propose a 3D autoregressive framework based on normalizing flows (3D-ANF) to address it. First, we represent the point cloud as a graph by extracting the label semantics and contextual relationships. Next, a model based on normalizing flows is introduced to map the conditional generation of graphic elements into the Gaussian process. The mapping is invertible. Thus, the real-world experiences represented in the observation data can be modeled in the training phase, and novel instances can be autoregressively generated based on the Gaussian process in the testing phase. To evaluate the performance of our method sufficiently, we implement this new task on the indoor benchmark dataset 3DSSG-O27R16 and our newly proposed graphical dataset of outdoor scenes GPL3D. Experiments show that our method generates reliable novel graphs from the real-world point cloud and achieves state-of-the-art performance on the datasets.",
+  "ARXIV": "https://arxiv.org/abs/2302.10425",
+  "FIRSTINSTITUTE": "BUPT",
+  "KEYWORD": "Dataset, Indoor, Outdoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "https://github.com/chaoqi7/GPL3D",
+  "VIDEO": "",
+  "BIBTEX": "@article{qi2024instanceincremental,\n  title = {Instance-Incremental Scene Graph Generation from Real-World Point Clouds via Normalizing Flows},\n  author = {Qi, Chao and Yin, Jianqin and Xu, Jinghang and Ding, Pengxiang},\n  journal = {IEEE Trans. on Circuits and Systems for Video Technology (TCSVT)},\n  year = {2024}\n}"
+}

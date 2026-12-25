@@ -1,0 +1,14 @@
+{
+  "TITLE": "CORNAV: Construction-Aware Reasoning for Robot Navigation on Active Worksites",
+  "VENUE": "arXiv26",
+  "DATE": "2026/10/02",
+  "AUTHOR": "Parastoo Ali Pour, Deepak Prakash Kumar, Tommy Zhou, Pramod Khargonekar, Mohammad Abdullah Al Faruque",
+  "ABSTRACT": "The construction industry faces persistent labor shortages, low productivity that costs the global economy over $1.6 trillion annually, and one of the highest injury rates among major industries. These factors motivate the use of autonomous robots to improve efficiency and worker safety. Existing language-grounded navigation systems, however, rely on semantic scene understanding alone and lack access to construction-specific context such as architectural plans, evolving work schedules, and safety constraints. As a result, they localize permanent building features unreliably and cannot safely navigate active jobsites. We present CORNAV, a blueprint-grounded, schedule-aware navigation framework that operates from 2D CAD drawings and project schedules without requiring a Building Information Model. CORNAV aligns architectural blueprints against hierarchical open-vocabulary 3D scene graphs to ground object queries, converts project schedules into time-varying navigation constraints, and validates requests through an LLM-based safety module that escalates hazardous zones before planning. An A* planner then enforces mandatory exclusion zones while preferentially avoiding higher-risk areas. Across an indoor office and a real construction site, blueprint grounding raises task success from 13.0% to 72.2% over semantic retrieval alone, schedule awareness eliminates all hard-zone violations, and the safety module correctly rejects hazardous requests arising from mislabeled project schedules.",
+  "ARXIV": "https://arxiv.org/abs/2610.03622",
+  "FIRSTINSTITUTE": "UC Irvine",
+  "KEYWORD": "Application, Navigation, Planning, LLM, Open-Vocabulary, Hierarchical, Indoor, RGB-D",
+  "SITE": "https://cornav.github.io/CORNAV/",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{alipour2026cornav,\n  title = {CORNAV: Construction-Aware Reasoning for Robot Navigation on Active Worksites},\n  author = {Ali Pour, Parastoo and Kumar, Deepak Prakash and Zhou, Tommy and Khargonekar, Pramod and Al Faruque, Mohammad Abdullah},\n  year = {2026},\n  eprint = {2610.03622},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}

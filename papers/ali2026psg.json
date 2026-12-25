@@ -7,7 +7,7 @@
   "ARXIV": "https://arxiv.org/abs/2609.23144",
   "FIRSTINSTITUTE": "KTH",
   "KEYWORD": "SLAM, Hierarchical, Incremental, Real-Time, Indoor, Outdoor, RGB-D, LiDAR",
-  "SITE": "",
+  "SITE": "https://waqasa11i.github.io/PSG/",
   "CODE": "",
   "VIDEO": "",
   "BIBTEX": "@misc{ali2026psg,\n  title = {Probabilistic Scene Graphs: Hierarchical Representation and Real-time System},\n  author = {Ali, Waqas and Antonazzi, Michele and Homberger, Timon and Nguyen, Thien-Minh and Rosenberger Schmid, Lukas and Jensfelt, Patric and Cai, Yixi},\n  year = {2026},\n  eprint = {2609.23144},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"

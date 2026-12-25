@@ -7,8 +7,8 @@
   "ARXIV": "https://arxiv.org/abs/2601.06415",
   "FIRSTINSTITUTE": "Tohoku",
   "KEYWORD": "Application, Hierarchical, LLM, Indoor",
-  "SITE": "",
-  "CODE": "",
+  "SITE": "https://cad-scenegraph.github.io",
+  "CODE": "https://github.com/cad-scenegraph/cad-scenegraph",
   "VIDEO": "",
   "BIBTEX": "@inproceedings{walus2026semanticcad,\n  title = {Semantic Enrichment of CAD-Based Industrial Environments via Scene Graphs for Simulation and Reasoning},\n  author = {Walus, Nathan Pascal and Bezerra, Ranulfo and Kojima, Shotaro and Alemayoh, Tsige Tadesse and Tadokoro, Satoshi and Ohno, Kazunori},\n  booktitle = {IEEE Intl. Conf. on Safety, Security and Rescue Robotics (SSRR)},\n  year = {2025}\n}"
 }

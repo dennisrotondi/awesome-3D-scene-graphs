@@ -7,7 +7,7 @@
   "ARXIV": "https://arxiv.org/abs/2609.27467",
   "FIRSTINSTITUTE": "UTU",
   "KEYWORD": "Humans, Long-Term Dynamics, Hierarchical, Planning, Indoor",
-  "SITE": "",
+  "SITE": "https://iacopomc.github.io/kairos/",
   "CODE": "https://github.com/IacopomC/kairos",
   "VIDEO": "",
   "BIBTEX": "@misc{catalano2026kairos,\n  title = {Kairos: Grounded Forecasting of Presence and Directional Flow in 4D Scene Graphs},\n  author = {Catalano, Iacopo and Placed, Julio A. and Civera, Javier and Peña Queralta, Jorge},\n  year = {2026},\n  eprint = {2609.27467},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"

@@ -1,0 +1,14 @@
+{
+  "TITLE": "LSM-VLM: Combining Long- and Short-Term Memory with a World Model for 3D Spatial Reasoning",
+  "VENUE": "arXiv26",
+  "DATE": "2026/12/18",
+  "AUTHOR": "Jiageng Liu, Nirav Savaliya, Faizan Siddiqui, Sahith Reddy Chada, Enna Sachdeva",
+  "ABSTRACT": "A video can show every object in a question yet omit the viewpoint needed to answer it. LSM-VLM combines a long-term scene graph with a short-term bird's-eye-view map for 3D spatial reasoning. A vision-language model selects a target node in the graph. If the video covers the target pose, the system retrieves a frame. Otherwise, a world model generates views along a path planned on the map. To limit the effect of hallucinations, we update map cells using geometric confidence and admit objects to the graph only when the map supports them. Reusing observed views reduces world-model calls from 2.4 to 1.7 per question on VSI-Bench. With Qwen3-VL-8B, LSM-VLM scores 69.2% on VSI-Bench and 63.6% on SQA3D. It gains 7.7 points over the fine-tuned backbone on VSI-Bench, including 27.4 on relative direction and 18.8 on route planning.",
+  "ARXIV": "https://arxiv.org/abs/2612.30223",
+  "FIRSTINSTITUTE": "UCLA",
+  "KEYWORD": "Application, SUN, LLM, Indoor",
+  "SITE": "https://lsm-vlm.github.io/demo",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{liu2026lsmvlm,\n  title = {LSM-VLM: Combining Long- and Short-Term Memory with a World Model for 3D Spatial Reasoning},\n  author = {Liu, Jiageng and Savaliya, Nirav and Siddiqui, Faizan and Chada, Sahith Reddy and Sachdeva, Enna},\n  year = {2026},\n  eprint = {2612.30223},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CV}\n}"
+}

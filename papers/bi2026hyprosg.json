@@ -1,0 +1,14 @@
+{
+  "TITLE": "HyProSG: A Hyperbolic Prototype Network for Hierarchical 3D Scene Graph Generation",
+  "VENUE": "IROS26",
+  "DATE": "2026/09/27",
+  "AUTHOR": "Wei Bi, Jingfang Miao, Zizhao Wu, Xiaoling Gu, Hongcheng Wang, Xiaofei Zhou",
+  "ABSTRACT": "3D Scene Graphs have emerged as a compact environmental representation that encodes objects and their semantic relationships within a space. Building upon this, Hierarchical 3D Scene Graphs further structure the environment into a rigorous topological hierarchy spanning from rooms and functional areas down to individual objects, serving as a fundamental prerequisite for robots to achieve deep semantic interaction. However, existing Euclidean-based approaches suffer from severe embedding distortion when processing such hierarchical data, resulting in ambiguous hierarchical relationships and the loss of spatial structural information. To address these limitations, we propose HyProSG that integrates hyperbolic geometry with dynamic prototype learning. Specifically, our method firstly preserves the complex hierarchical containment relationships in the scene within hyperbolic space. Then, a hierarchy-aware hyperbolic constraint mechanism is introduced to ensure that feature embeddings to strictly adhere to the physical entailment logic of the scene. Finally, to tackle the challenges of robotic perception in open environments, we design a hyperbolic dynamic prototype classifier that adaptively adjusts class prototype representations based on scene context. Extensive experiments demonstrate that HyProSG significantly outperforms Euclidean baselines in both classification accuracy and structural consistency, providing a compact and geometrically rigorous representation scheme for parsing complex 3D scenes. We make our implementation publicly available at: https://github.com/Wesley328/HyProSG.",
+  "ARXIV": "https://doi.org/10.1109/iros61738.2026.11776473",
+  "FIRSTINSTITUTE": "Hangzhou Dianzi University",
+  "KEYWORD": "SUN, Hierarchical, Indoor",
+  "SITE": "",
+  "CODE": "https://github.com/Wesley328/HyProSG",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{bi2026hyprosg,\n  title = {HyProSG: A Hyperbolic Prototype Network for Hierarchical 3D Scene Graph Generation},\n  author = {Bi, Wei and Miao, Jingfang and Wu, Zizhao and Gu, Xiaoling and Wang, Hongcheng and Zhou, Xiaofei},\n  booktitle = {IEEE/RSJ Intl. Conf. on Intelligent Robots and Systems (IROS)},\n  year = {2026}\n}"
+}

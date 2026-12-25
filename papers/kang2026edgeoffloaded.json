@@ -1,0 +1,14 @@
+{
+  "TITLE": "Edge-Offloaded 3D Scene Graph Construction for Spatial Intelligence on Lightweight AR Smart Glasses",
+  "VENUE": "ICTC26",
+  "DATE": "2026/10/14",
+  "AUTHOR": "Kyung-Kyu Kang, Jungwan Woo, Cho Rong Yu, Youn Hee Gil, Il-Kwon Jeong",
+  "ABSTRACT": "Emerging lightweight augmented reality (AR) smart glasses adopt low-power chipsets such as the Snapdragon AR1 Gen 1 that lack dedicated perception accelerators and depth sensors. This paper proposes an edge-offloaded architecture that constructs a hierarchical 3D scene graph (3DSG) for such sensor-and compute-constrained glasses. The glasses stream monocular RGB images and timestamped IMU data to an edge server, which runs visual-inertial odometry, learned metric depth, and semantic segmentation to synthesize a virtual RGB-D-inertial sensor. This drives a real-time 3DSG backend that incrementally builds a layered representation of places, rooms, and objects, enabling object-anchored content, semantic navigation, and language-based spatial reasoning. We validate the perception backend with a ROS 2 reference implementation using a stereo RGB-D camera as a stand-in sensor, producing a scene graph of 498 nodes and 903 edges in real time with object-to-object path queries. First measurements from the USB-tethered glasses front-end no divergence in six walking trials over repeated walking trials, drift-stable clock alignment, and a vendor on-device tracker matching the edge VIO within operator repeatability.",
+  "ARXIV": "https://doi.org/10.1109/ictc71249.2026.11796775",
+  "FIRSTINSTITUTE": "ETRI",
+  "KEYWORD": "Application, XR, Hierarchical, Incremental, Real-Time, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{kang2026edgeoffloaded,\n  title = {Edge-Offloaded 3D Scene Graph Construction for Spatial Intelligence on Lightweight AR Smart Glasses},\n  author = {Kang, Kyung-Kyu and Woo, Jungwan and Yu, Cho Rong and Gil, Youn Hee and Jeong, Il-Kwon},\n  booktitle = {Intl. Conf. on Information and Communication Technology Convergence (ICTC)},\n  year = {2026}\n}"
+}

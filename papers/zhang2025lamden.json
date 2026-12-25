@@ -1,0 +1,14 @@
+{
+  "TITLE": "LaMDEN: Addressing Elevator-Based Navigation with Large Language Models and 3D Scene Graphs",
+  "VENUE": "IJCNN25",
+  "DATE": "2025/06/30",
+  "AUTHOR": "Huzhenyu Zhang, Dmitry Yudin",
+  "ABSTRACT": "Multi-Floor navigation has become an increasingly important topic in the robotics research community. Among various approaches, 3D scene graphs have emerged as an effective tool for addressing multi-floor navigation challenges. However, existing methods typically construct scene graphs using pre-collected datasets that mainly focus on stair-based navigation, largely overlooking the more common elevator-based navigation in multi-floor buildings. In this paper, we bridge this gap by introducing LaMDEN (Large language Model-Driven Elevator Navigation), a novel framework designed for elevator-based multi-floor navigation. LaMDEN operates in two stages: it first constructs a 3D scene graph from RGB-D sequences paired with camera poses, and then leverages Large Language Models (LLMs) to decompose high-level, long-horizon instructions into actionable primitives, such as pressing elevator buttons and entering or exiting elevators, enabling smooth cross-floor navigation. We validate the effectiveness of LaMDEN in complex elevator-based environments built within the Isaac Sim simulator. Furthermore, we release a newly collected dataset for 3D scene graph construction, providing a valuable resource for advancing research in this area. Code and dataset are publicly available at: https://github.com/zhanghuzhenyu/mul-floor-navigation.",
+  "ARXIV": "https://doi.org/10.1109/ijcnn64981.2025.11228224",
+  "FIRSTINSTITUTE": "MIPT",
+  "KEYWORD": "Application, Navigation, Planning, LLM, Dataset, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "https://github.com/zhanghuzhenyu/mul-floor-navigation",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{zhang2025lamden,\n  title = {LaMDEN: Addressing Elevator-Based Navigation with Large Language Models and 3D Scene Graphs},\n  author = {Zhang, Huzhenyu and Yudin, Dmitry},\n  booktitle = {Int. Joint Conf. Neural Netw. (IJCNN)},\n  year = {2025}\n}"
+}

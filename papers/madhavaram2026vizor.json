@@ -9,6 +9,6 @@
   "KEYWORD": "Application, LLM, SUN, Indoor, Pre-Built PCD, Open-Vocabulary",
   "SITE": "https://vivekmadhavaram.github.io/vizor/",
   "CODE": "",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=j88kkA30eMM",
   "BIBTEX": "@inproceedings{madhavaram2026vizor,\n  title = {VIZOR: Viewpoint-Invariant Zero-Shot Scene Graph Generation for 3D Scene Reasoning},\n  author = {Madhavaram, Vivek and Sengar, Vartika and De, Arkadipta and Sharma, Charu},\n  booktitle = {IEEE/CVF Winter Conf. on Applications of Computer Vision (WACV)},\n  year = {2026}\n}"
 }

@@ -1,0 +1,14 @@
+{
+  "TITLE": "Unsupervised Traffic Scene Generation with Synthetic 3D Scene Graphs",
+  "VENUE": "IROS21",
+  "DATE": "2021/09/27",
+  "AUTHOR": "Artem Savkin, Rachid Ellouze, Nassir Navab, Federico Tombari",
+  "ABSTRACT": "Image synthesis driven by computer graphics achieved recently a remarkable realism, yet synthetic image data generated this way reveals a significant domain gap with respect to real-world data. This is especially true in autonomous driving scenarios, which represent a critical aspect for overcoming utilizing synthetic data for training neural networks. We propose a method based on domain-invariant scene representation to directly synthesize traffic scene imagery without rendering. Specifically, we rely on synthetic scene graphs as our internal representation and introduce an unsupervised neural network architecture for realistic traffic scene synthesis. We enhance synthetic scene graphs with spatial information about the scene and demonstrate the effectiveness of our approach through scene manipulation.",
+  "ARXIV": "https://arxiv.org/abs/2303.08473",
+  "FIRSTINSTITUTE": "TUM",
+  "KEYWORD": "Application, Outdoor",
+  "SITE": "https://artemsavkin.github.io/sg2ts/",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{savkin2021unsupervised,\n  title = {Unsupervised Traffic Scene Generation with Synthetic 3D Scene Graphs},\n  author = {Savkin, Artem and Ellouze, Rachid and Navab, Nassir and Tombari, Federico},\n  booktitle = {IEEE/RSJ Intl. Conf. on Intelligent Robots and Systems (IROS)},\n  year = {2021}\n}"
+}

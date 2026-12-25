@@ -1,0 +1,14 @@
+{
+  "TITLE": "Context-BOT: A Context-Aware 3D Scene Graph Benchmark for Robot Spatial Intelligence",
+  "VENUE": "WACV27",
+  "DATE": "2026/11/19",
+  "AUTHOR": "Sung Heo, Jaewon Bae, Yirum Kim, Ue-Hwan Kim",
+  "ABSTRACT": "Embodied agents need to understand a scene relative to an instruction, not merely enumerate what is present. However, existing 3D scene graph benchmarks rarely assess this capability: they primarily evaluate scene-level objects and relations, or isolated functionality and affordance labels—not considering instruction-conditioned subgraphs with part-centric manipulation semantics. We present Context-BOT, a benchmark for instruction-conditioned open-vocabulary 3D scene graph generation in real-world indoor environments. Context-BOT contains 42 scenes, 84 scenarios, and 168 natural-language instructions (four instructions per scene)—inducing distinct subgraphs over objects, part-objects, spatial relations, functional relations, and part-level affordances. We design an evaluation protocol that assesses nodes, relations, ordered pairs, and complete triplets with precision-aware metrics, and localizes errors via stage-wise failure attribution and oracle interventions. Across representative open-vocabulary baselines, we consistently observe that both spatial and functional triplet retrieval remain near zero, while supplying correct nodes and pairs recovers performance—exposing the dominant bottleneck. We expect Context-BOT to provide a rigorous held-out testbed for measuring progress toward action-ready scene understanding.",
+  "ARXIV": "https://wacv.thecvf.com/virtual/2027/poster/2648",
+  "FIRSTINSTITUTE": "GIST",
+  "KEYWORD": "SUN, Open-Vocabulary, Dataset, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{heo2026contextbot,\n  title = {Context-BOT: A Context-Aware 3D Scene Graph Benchmark for Robot Spatial Intelligence},\n  author = {Heo, Sung and Bae, Jaewon and Kim, Yirum and Kim, Ue-Hwan},\n  booktitle = {IEEE/CVF Winter Conf. on Applications of Computer Vision (WACV)},\n  year = {2027}\n}"
+}

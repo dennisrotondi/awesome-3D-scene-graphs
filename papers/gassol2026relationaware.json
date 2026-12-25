@@ -7,8 +7,8 @@
   "ARXIV": "https://arxiv.org/abs/2602.02456",
   "FIRSTINSTITUTE": "NTNU",
   "KEYWORD": "Application, LLM, SUN, Hierarchical, Open-Vocabulary, Navigation, Planning, Indoor, Incremental, RGB-D, SLAM",
-  "SITE": "",
-  "CODE": "",
-  "VIDEO": "",
+  "SITE": "https://ntnu-arl.github.io/reasoning_graph/",
+  "CODE": "https://github.com/ntnu-arl/reasoning_hydra",
+  "VIDEO": "https://www.youtube.com/watch?v=as_oUaFT2hE",
   "BIBTEX": "@inproceedings{gassol2026relationaware,\n  title = {Relationship-Aware Hierarchical 3D Scene Graph for Task Reasoning},\n  author = {Gassol Puigjaner, Albert and Zacharia, Angelos and Alexis, Kostas},\n  booktitle = {IEEE Intl. Conf. on Robotics and Automation (ICRA)},\n  year = {2026}\n}"
 }

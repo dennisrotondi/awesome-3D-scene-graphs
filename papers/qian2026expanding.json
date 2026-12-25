@@ -1,0 +1,14 @@
+{
+  "TITLE": "Expanding Spatial and Temporal Context for Robotic Imitation Learning With Scene Graphs",
+  "VENUE": "CVPR26",
+  "DATE": "2026/05/31",
+  "AUTHOR": "Jianing Qian, Qinhe Peng, Emmanuel Panov, Leonor Fermoselle, Dinesh Jayaraman, Bernadette Bucher, Tarik Kelestemur",
+  "ABSTRACT": "Imitation learning enables robots to learn how to execute tasks via observation. However, real-world environments like homes and offices are often severely partially observed due to their large spatial scales. In addition, many tasks involve executing a series of subtasks requiring autonomous robots to reason over extended time horizons. To address these challenges, we propose using scene graphs as an explicit and structured memory mechanism in imitation learning. By maintaining a dynamic scene graph that captures object-centric relationships and their evolution over time, our method allows the agent to retain relevant historical context during task execution to efficiently reason over incrementally accrued scene information. Our experiments on simulated mobile manipulation and real-world tabletop manipulation demonstrate that our approach substantially improves policy performance, particularly in settings that demand long-term reasoning and robust generalization under partial observability.",
+  "ARXIV": "https://arxiv.org/abs/2606.01072",
+  "FIRSTINSTITUTE": "UPenn",
+  "KEYWORD": "Application, Manipulation, Policy, Short-Term Dynamics, Incremental, Indoor, RGB-D",
+  "SITE": "https://pengqinhe.github.io/Scene-Graph-CVPR2026-website/",
+  "CODE": "https://github.com/jianingq/scene-graph-robot",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{qian2026expanding,\n  title = {Expanding Spatial and Temporal Context for Robotic Imitation Learning With Scene Graphs},\n  author = {Qian, Jianing and Peng, Qinhe and Panov, Emmanuel and Fermoselle, Leonor and Jayaraman, Dinesh and Bucher, Bernadette and Kelestemur, Tarik},\n  booktitle = {IEEE Conf. on Computer Vision and Pattern Recognition (CVPR)},\n  year = {2026}\n}"
+}

@@ -1,0 +1,14 @@
+{
+  "TITLE": "A Bottom-up Framework for Construction of Structured Semantic 3D Scene Graph",
+  "VENUE": "IROS20",
+  "DATE": "2020/10/24",
+  "AUTHOR": "Bangguo Yu, Chongyu Chen, Fengyu Zhou, Fang Wan, Wenmi Zhuang, Yang Zhao",
+  "ABSTRACT": "For high-level human-robot interaction tasks, 3D scene understanding is important and non-trivial for autonomous robots. However, parsing and utilizing effective environment information of the 3D scene is not trivial due to the complexity of the 3D environment and the limited ability for reasoning about our visual world. Although there have been great efforts on semantic detection and scene analysis, the existing solutions for parsing and representation of the 3D scene still fail to preserve accurate semantic information and equip sufficient applicability. This study proposes a bottom-up construction framework for structured 3D scene graph generation, which efficiently describes the objects, relations and attributes of the 3D indoor environment with structured representation. In the proposed method, we adopt visual perception to capture the semantic information and inference from scene priors to calculate the optimal parse graph. Afterwards, an improved probabilistic grammar model is used to represent the scene priors. Experiment results demonstrate that the proposed framework significantly outperforms existing methods in terms of accuracy, and a demonstration is provided to verify the applicability in applying to high-level human-robot interaction tasks. The supplementary video can be accessed at the following link: https://youtu.be/vEWNxnSwmKI.",
+  "ARXIV": "https://doi.org/10.1109/iros45743.2020.9341228",
+  "FIRSTINSTITUTE": "Shandong University",
+  "KEYWORD": "Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "https://www.youtube.com/watch?v=vEWNxnSwmKI",
+  "BIBTEX": "@inproceedings{yu2020bottomup,\n  title = {A Bottom-up Framework for Construction of Structured Semantic 3D Scene Graph},\n  author = {Yu, Bangguo and Chen, Chongyu and Zhou, Fengyu and Wan, Fang and Zhuang, Wenmi and Zhao, Yang},\n  booktitle = {IEEE/RSJ Intl. Conf. on Intelligent Robots and Systems (IROS)},\n  year = {2020}\n}"
+}

@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "HKUST",
   "KEYWORD": "Application, LLM, SUN, Indoor, Active, Incremental, Real-Time, RGB-D",
   "SITE": "",
-  "CODE": "",
+  "CODE": "https://github.com/CYandYue/JITOMA_Bench",
   "VIDEO": "",
   "BIBTEX": "@misc{chang2026jitoma,\n  title = {Just-In-Time Scene Graph Growth: Combating Perceptual Saturation in Long-Horizon Robotics},\n  author = {Chang, Yue and Chen, Rufeng and Tian, Yifan and Huang, Dazhi and Zhang, Zhaofan and Chen, Yi and Zhang, Wenze and Chen, Li and Xiong, Hui and Xie, Sihong},\n  year = {2026},\n  eprint = {2607.13245},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CV}\n}"
 }

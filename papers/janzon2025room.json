@@ -1,0 +1,14 @@
+{
+  "TITLE": "Enhancing 3D Scene Graphs with Real-Time Room Classification",
+  "VENUE": "ICRA25",
+  "DATE": "2025/05/19",
+  "AUTHOR": "Simon Janzon, Carlos Medina-Sánchez, Alexander J. Golkowski, Marcus Handte, Pedro J. Marrón",
+  "ABSTRACT": "In recent years, 3D scene graphs have become a critical tool in robotics and computer vision for enabling systems to understand both the geometric and semantic aspects of their surroundings. These data structures represent spatial and semantic relationships between objects in a three-dimensional environment, supporting tasks like navigation, object manipulation, and scene understanding. This paper presents a real-time pipeline for 3D scene graph generation that offers flexibility in image segmentation techniques while incorporating room classification that is based on a Random Forest model. Our work enables robots to dynamically update their understanding of complex and large-scale environments in real-time. We evaluate our approach systematically on a dataset and in a real-life experiment. The results demonstrate the capability of running our solution at over 10 Hz on an Nvidia Jetson AGX Orin SoC while also scaling favorably in larger environments. Our proposed room classification approach predicts classes with an average accuracy of 80%.",
+  "ARXIV": "https://doi.org/10.1109/icra55743.2025.11128432",
+  "FIRSTINSTITUTE": "University of Duisburg-Essen",
+  "KEYWORD": "Real-Time, Incremental, Hierarchical, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "https://github.com/sijanz/scene_graph_room_classification",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{janzon2025room,\n  title = {Enhancing 3D Scene Graphs with Real-Time Room Classification},\n  author = {Janzon, Simon and Medina-S{\\'a}nchez, Carlos and Golkowski, Alexander J. and Handte, Marcus and Marr{\\'o}n, Pedro J.},\n  booktitle = {IEEE Intl. Conf. on Robotics and Automation (ICRA)},\n  year = {2025}\n}"
+}

@@ -1,0 +1,14 @@
+{
+  "TITLE": "OmniSG: Omni-modal Scene Graph Parser",
+  "VENUE": "arXiv26",
+  "DATE": "2026/12/10",
+  "AUTHOR": "Yue Zhang, Yixin Yan, Shengqiong Wu",
+  "ABSTRACT": "Scene graphs represent a scene as object instances and their relations. Existing parsers are trained for a single modality on a fixed vocabulary, and asking a vision-language model (VLM) to generate a scene graph directly yields few objects, without grounded and persistent instances. We present OmniSG, a training-free parser that produces grounded, open-vocabulary scene graphs for images, videos, and 3D scenes, and also accepts text and RGB-D input. In its Node-First parsing, a VLM discovers the objects, a segmentation model grounds them as instances, and the VLM then judges relations pair by pair; videos and 3D scenes reuse this image core and link instances across frames and views. Because neither recall against fixed-vocabulary annotations nor image-text similarity can assess open-vocabulary outputs, humans judge every predicted object and relation. On VG150 images, PVSG videos, and 3DSSG and ScanNet++ scenes, OmniSG finds the most correct end-to-end triples in all three modalities, about 1.8 times as many as triple-first generation on images and 6.4 times as many as direct generation on videos, at the cost of lower relation precision. The project page: https://github.com/scene-graph/OmniSG.",
+  "ARXIV": "https://arxiv.org/abs/2612.16466",
+  "FIRSTINSTITUTE": "NUS",
+  "KEYWORD": "SUN, LLM, Open-Vocabulary, Indoor, RGB-D, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "https://github.com/scene-graph/OmniSG",
+  "VIDEO": "",
+  "BIBTEX": "@misc{zhang2026omnisg,\n  title = {OmniSG: Omni-modal Scene Graph Parser},\n  author = {Zhang, Yue and Yan, Yixin and Wu, Shengqiong},\n  year = {2026},\n  eprint = {2612.16466},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CV}\n}"
+}

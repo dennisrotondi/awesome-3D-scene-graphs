@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "SZU",
   "KEYWORD": "Pre-Built PCD, Indoor, RGB-D",
   "SITE": "",
-  "CODE": "",
+  "CODE": "https://github.com/liyifan-123/3dvlap",
   "VIDEO": "",
   "BIBTEX": "@article{wang2024weaklysupervised,\n  title = {Weakly-Supervised 3D Scene Graph Generation via Visual-Linguistic Assisted Pseudo-labeling},\n  author = {Wang, Xu and Li, Yifan and Zhang, Qiudan and Wu, Wenhui and Li, Mark Junjie and Jinag, Jianmin},\n  journal = {IEEE Transactions on Multimedia},\n  year = {2024}\n}"
 }

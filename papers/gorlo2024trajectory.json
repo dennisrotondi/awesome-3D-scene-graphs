@@ -9,6 +9,6 @@
   "KEYWORD": "Application, Indoor, Long-Term Dynamics, SUN, LLM, Hierarchical",
   "SITE": "",
   "CODE": "https://github.com/MIT-SPARK/LP2",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=mzumT3T0dYw",
   "BIBTEX": "@article{gorlo2024trajectory,\n  title = {Long-Term Human Trajectory Prediction using 3D Dynamic Scene Graphs},\n  author = {Gorlo, Nicolas and Schmid, Lukas and Carlone, Luca},\n  journal = {IEEE Robotics and Automation Letters},\n  year = {2024}\n}"
 }

@@ -1,0 +1,14 @@
+{
+  "TITLE": "RieMind: Geometry-Grounded Spatial Agent for Scene Understanding",
+  "VENUE": "arXiv26",
+  "DATE": "2026/03/16",
+  "AUTHOR": "Fernando Ropero, Erkin Turkoz, Daniel Matos, Junqing Du, Antonio Ruiz, Yanfeng Zhang, Lu Liu, Mingwei Sun, Yongliang Wang",
+  "ABSTRACT": "Visual Language Models (VLMs) have increasingly become the main paradigm for understanding indoor scenes, but they still struggle with metric and spatial reasoning. Current approaches rely on end-to-end video understanding or large-scale spatial question answering fine-tuning, inherently coupling perception and reasoning. In this paper, we investigate whether decoupling perception and reasoning leads to improved spatial reasoning. We propose an agentic framework for static 3D indoor scene reasoning that grounds an LLM in an explicit 3D scene graph (3DSG). Rather than ingesting videos directly, each scene is represented as a persistent 3DSG constructed by a dedicated perception module. To isolate reasoning performance, we instantiate the 3DSG from ground-truth annotations. The agent interacts with the scene exclusively through structured geometric tools that expose fundamental properties such as object dimensions, distances, poses, and spatial relationships. The results we obtain on the static split of VSI-Bench provide an upper bound under ideal perceptual conditions on the spatial reasoning performance, and we find that it is significantly higher than previous works, by up to 16%, without task specific fine-tuning. Compared to base VLMs, our agentic variant achieves significantly better performance, with average improvements between 33% to 50%. These findings indicate that explicit geometric grounding substantially improves spatial reasoning performance, and suggest that structured representations offer a compelling alternative to purely end-to-end visual reasoning.",
+  "ARXIV": "https://arxiv.org/abs/2603.15386",
+  "FIRSTINSTITUTE": "Huawei",
+  "KEYWORD": "Application, LLM, SUN, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{ropero2026riemind,\n  title = {RieMind: Geometry-Grounded Spatial Agent for Scene Understanding},\n  author = {Ropero, Fernando and Turkoz, Erkin and Matos, Daniel and Du, Junqing and Ruiz, Antonio and Zhang, Yanfeng and Liu, Lu and Sun, Mingwei and Wang, Yongliang},\n  year = {2026},\n  eprint = {2603.15386},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CV}\n}"
+}

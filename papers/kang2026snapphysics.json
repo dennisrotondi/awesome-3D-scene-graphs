@@ -9,6 +9,6 @@
   "KEYWORD": "Application, XR, LLM, SUN",
   "SITE": "https://snapphysics-ismar2026.github.io/",
   "CODE": "",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=yspCycKY7Do",
   "BIBTEX": "@inproceedings{kang2026snapphysics,\n  title = {SnapPhysics: A Physics-Aware Scene Graph from a Single View for Interactive Mixed Reality Scenes},\n  author = {Kang, Suji and Kim, Seok-Young and Kim, Young Bin and Ha, Taewook and Schmalstieg, Dieter and Mori, Shohei and Woo, Woontack},\n  booktitle = {IEEE and ACM Intl. Sym. on Mixed and Augmented Reality (ISMAR)},\n  year = {2026}\n}"
 }

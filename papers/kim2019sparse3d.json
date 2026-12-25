@@ -9,6 +9,6 @@
   "KEYWORD": "Application, Indoor, RGB-D, Planning",
   "SITE": "",
   "CODE": "https://github.com/Uehwan/3-D-Scene-Graph",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=RF4bf7ZlAX4",
   "BIBTEX": "@article{kim2019sparse3d,\n  title = {3-D Scene Graph: A Sparse and Semantic Representation of Physical Environments for Intelligent Agents},\n  author = {Kim, Ue-Hwan and Park, Jin-Man and Song, Taek-Jin and Kim, Jong-Hwan},\n  journal = {IEEE Trans. on Cybernetics},\n  year = {2019}\n}"
 }

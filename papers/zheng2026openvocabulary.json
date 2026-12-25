@@ -1,0 +1,14 @@
+{
+  "TITLE": "Open-Vocabulary 3D Scene Graph Generation from Monocular RGB via Context-Aware Ambiguity Filtering",
+  "VENUE": "SICE26",
+  "DATE": "2026/09/14",
+  "AUTHOR": "Mingxie Zheng, Yukio Hirai, Yoshie Kobayashi, Shan Jiang",
+  "ABSTRACT": "Existing open-vocabulary 3D scene graph (3DSG) methods typically require RGB-D inputs or point clouds and are rarely evaluated under overhead or other non-frontal camera views. We present a monocular RGB pipeline that combines promptable segmentation (SAM 3), monocular metric geometry estimation (MoGe-2), and rule-based relation inference, and focuses the quantitative study on context-aware object discovery. The proposed ambiguity filter assigns keep/pending/suppress decisions from scene priors and detection confidence while preserving an audit trail. On four CMU Panoptic scenes, a compact 15-label scene-agnostic prompt bank recovers substantially more of the useful object vocabulary than a minimal 5-label list. Adding the ambiguity filter improves object precision from 0.741 to 0.765 and predicate F1 from 0.366 to 0.379 without lowering recall (ObjR = 0.847). As a secondary finding, a matched-detection relation comparison suggests that 3D-native inference achieves higher precision than 2D heuristics on both dome-camera and frontal views (0.324 vs. 0.220 on CMU Panoptic, 0.530 vs. 0.464 on SUN RGB-D).",
+  "ARXIV": "https://doi.org/10.23919/sicefes71276.2026.11739207",
+  "FIRSTINSTITUTE": "Fujitsu",
+  "KEYWORD": "SUN, Open-Vocabulary, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{zheng2026openvocabulary,\n  title = {Open-Vocabulary 3D Scene Graph Generation from Monocular RGB via Context-Aware Ambiguity Filtering},\n  author = {Zheng, Mingxie and Hirai, Yukio and Kobayashi, Yoshie and Jiang, Shan},\n  booktitle = {Annual Conf. of the Society of Instrument and Control Engineers (SICE)},\n  year = {2026}\n}"
+}

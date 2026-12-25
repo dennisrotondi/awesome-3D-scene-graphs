@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "AALTO",
   "KEYWORD": "Application, RGB-D, Incremental, Long-Term Dynamics, Indoor, Real-Time, Hierarchical, SUN",
   "SITE": "",
-  "CODE": "",
+  "CODE": "https://github.com/aalto-intelligent-robotics/REACT",
   "VIDEO": "",
   "BIBTEX": "@inproceedings{nguyen2025efficientattribute,\n  title = {REACT: Real-time Efficient Attribute Clustering and Transfer for Updatable 3D Scene Graph},\n  author = {Nguyen, Phuoc and Verdoja, Francesco and Kyrki, Ville},\n  booktitle = {IEEE/RSJ Intl. Conf. on Intelligent Robots and Systems (IROS)},\n  year = {2025}\n}"
 }

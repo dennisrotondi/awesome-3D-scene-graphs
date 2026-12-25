@@ -1,14 +1,14 @@
 {
   "TITLE": "Vision to Geometry: 3D Spatial Memory for Sequential Embodied MLLM Reasoning and Exploration",
-  "VENUE": "arXiv25",
+  "VENUE": "NeurIPS26",
   "DATE": "2025/12/02",
   "AUTHOR": "Zhongyi Cai, Yi Du, Chen Wang, Yu Kong",
   "ABSTRACT": "Existing research on indoor embodied tasks typically requires agents to actively explore unknown environments and reason about the scene to achieve a specific goal. However, when deployed in real life, agents often face sequential tasks, where each new sub-task follows the completion of the previous one, and certain sub-tasks may be infeasible, such as searching for a non-existent object. Compared with the single-task setting, the core challenge lies in reusing spatial knowledge accumulated from previous explorations to support subsequent reasoning and exploration. In this work, we investigate this underexplored yet practically significant embodied AI challenge. To evaluate this challenge, we introduce SEER-Bench, a new Sequential Embodied Exploration and Reasoning Benchmark encompassing encompassing two classic embodied tasks: Embodied Question Answering (EQA) and Embodied Multi-modal Navigation (EMN). Building on SEER-Bench, we propose 3DSPMR, a 3D SPatial Memory Reasoning approach that exploits relational, visual, and geometric cues from explored regions to augment Multi-Modal Large Language Models (MLLMs) for reasoning and exploration in sequential embodied tasks. To the best of our knowledge, this is the first work to explicitly incorporate geometric information into MLLM-based spatial understanding and reasoning. Extensive experiments verify that 3DSPMR achieves substantial performance gains on both sequential EQA and EMN tasks.",
   "ARXIV": "https://arxiv.org/abs/2512.02458",
   "FIRSTINSTITUTE": "MSU",
   "KEYWORD": "Application, SUN, Indoor, LLM, Hierarchical, Navigation, RGB-D",
-  "SITE": "",
-  "CODE": "",
+  "SITE": "https://zhyczy.github.io/3DSPMR_web/",
+  "CODE": "https://github.com/zhyczy/3DSPMR",
   "VIDEO": "",
-  "BIBTEX": "@misc{cai2025vision2geo,\n  title = {Vision to Geometry: 3D Spatial Memory for Sequential Embodied MLLM Reasoning and Exploration},\n  author = {Cai, Zhongyi and Du, Yi and Wang, Chen and Kong, Yu},\n  archivePrefix = {arXiv preprint},\n  year = {2025}\n}"
+  "BIBTEX": "@inproceedings{cai2025vision2geo,\n  title = {Vision to Geometry: 3D Spatial Memory for Sequential Embodied MLLM Reasoning and Exploration},\n  author = {Cai, Zhongyi and Du, Yi and Wang, Chen and Kong, Yu},\n  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},\n  year = {2026}\n}"
 }

@@ -1,0 +1,14 @@
+{
+  "TITLE": "Fusion Prototypical Network for 3D Scene Graph Prediction",
+  "VENUE": "CMES25",
+  "DATE": "2025/06/05",
+  "AUTHOR": "Jiho Bae, Bogyu Choi, Sumin Yeon, Suwon Lee",
+  "ABSTRACT": "Scene graph prediction has emerged as a critical task in computer vision, focusing on transforming complex visual scenes into structured representations by identifying objects, their attributes, and the relationships among them. Extending this to 3D semantic scene graph (3DSSG) prediction introduces an additional layer of complexity because it requires the processing of point-cloud data to accurately capture the spatial and volumetric characteristics of a scene. A significant challenge in 3DSSG is the long-tailed distribution of object and relationship labels, causing certain classes to be severely underrepresented and suboptimal performance in these rare categories. To address this, we proposed a fusion prototypical network (FPN), which combines the strengths of conventional neural networks for 3DSSG with a Prototypical Network. The former are known for their ability to handle complex scene graph predictions while the latter excels in few-shot learning scenarios. By leveraging this fusion, our approach enhances the overall prediction accuracy and substantially improves the handling of underrepresented labels. Through extensive experiments using the 3DSSG dataset, we demonstrated that the FPN achieves state-of-the-art performance in 3D scene graph prediction as a single model and effectively mitigates the impact of the long-tailed distribution, providing a more balanced and comprehensive understanding of complex 3D environments.",
+  "ARXIV": "https://doi.org/10.32604/cmes.2025.064789",
+  "FIRSTINSTITUTE": "Gyeongsang National University",
+  "KEYWORD": "Indoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@article{bae2025fusion,\n  title = {Fusion Prototypical Network for 3D Scene Graph Prediction},\n  author = {Bae, Jiho and Choi, Bogyu and Yeon, Sumin and Lee, Suwon},\n  journal = {Computer Modeling in Engineering and Sciences},\n  year = {2025}\n}"
+}

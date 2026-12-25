@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "ShanghaiAI",
   "KEYWORD": "Application, Indoor, Open-Vocabulary, LLM, SUN, RGB-D, Navigation, Planning",
   "SITE": "",
-  "CODE": "",
+  "CODE": "https://github.com/yifeisu/OV-Octree-Graph",
   "VIDEO": "",
   "BIBTEX": "@inproceedings{wang2024octreegraph,\n  title = {Open-Vocabulary Octree-Graph for 3D Scene Understanding},\n  author = {Wang, Zhigang and Su, Yifei and Li, Chenhui and Wang, Dong and Huang, Yan and Zhao, Bin and Li, Xuelong},\n  booktitle = {Intl. Conf. on Computer Vision (ICCV)},\n  year = {2025}\n}"
 }

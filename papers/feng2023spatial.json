@@ -9,6 +9,6 @@
   "KEYWORD": "Indoor, Pre-Built PCD, Hierarchical",
   "SITE": "https://cvpr.thecvf.com/virtual/2023/poster/23209",
   "CODE": "https://github.com/HHrEtvP/SMKA",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=srvsnfCZTQI",
   "BIBTEX": "@inproceedings{feng2023spatial,\n  title = {3D Spatial Multimodal Knowledge Accumulation for Scene Graph Prediction in Point Cloud},\n  author = {Feng, Mingtao and Hou, Haoran and Zhang, Liang and Wu, Ziiie and Guo, Yulan and Mian, Ajmal},\n  booktitle = {IEEE Conf. on Computer Vision and Pattern Recognition (CVPR)},\n  year = {2023}\n}"
 }

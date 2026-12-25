@@ -1,0 +1,14 @@
+{
+  "TITLE": "Passage-Aware Structural Mapping for RGB-D Visual SLAM",
+  "VENUE": "arXiv26",
+  "DATE": "2026/04/27",
+  "AUTHOR": "Ali Tourani, Miguel Fernandez-Cortizas, Saad Ejaz, David Pérez Saura, Asier Bikandi-Noya, Jose Luis Sanchez-Lopez, Holger Voos",
+  "ABSTRACT": "Doorways and passages are critical structural elements for indoor robot navigation, yet they remain underexplored in modern Visual SLAM (VSLAM) frameworks. This paper presents a passage-aware structural mapping approach for RGB-D VSLAM that detects doors and traversable openings by jointly fusing geometric, semantic, and topological cues. Doors are modeled as planar entities embedded within walls and classified as traversable or non-traversable based on their coplanarity with the supporting wall. Passages are inferred through two complementary strategies: traversal evidence accumulated from camera-wall interactions across consecutive keyframes, and geometric opening validation based on discontinuities in the mapped wall geometry. The proposed method is integrated into vS-Graphs as a proof of concept, enriching its scene graph with passage-level abstractions and improving room connectivity modeling. Qualitative evaluations on indoor office sequences demonstrate reliable doorway detection, and the framework lays the foundation for exploiting these elements in BIM-informed VSLAM. The source code is publicly available at https://github.com/snt-arg/visual_sgraphs/tree/doorway_integration.",
+  "ARXIV": "https://arxiv.org/abs/2604.24707",
+  "FIRSTINSTITUTE": "UniLu",
+  "KEYWORD": "SLAM, Hierarchical, Incremental, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "https://github.com/snt-arg/visual_sgraphs/tree/doorway_integration",
+  "VIDEO": "",
+  "BIBTEX": "@misc{tourani2026passage,\n  title = {Passage-Aware Structural Mapping for RGB-D Visual SLAM},\n  author = {Tourani, Ali and Fernandez-Cortizas, Miguel and Ejaz, Saad and Saura, David P{\\'e}rez and Bikandi-Noya, Asier and Sanchez-Lopez, Jose Luis and Voos, Holger},\n  year = {2026},\n  eprint = {2604.24707},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}

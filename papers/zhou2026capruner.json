@@ -7,7 +7,7 @@
   "ARXIV": "https://arxiv.org/abs/2606.07529",
   "FIRSTINSTITUTE": "SUSTech",
   "KEYWORD": "Application, LLM, SUN, Indoor, Compression",
-  "SITE": "",
+  "SITE": "https://fz-zsl.github.io/capruner/",
   "CODE": "https://github.com/fz-zsl/CAPruner",
   "VIDEO": "",
   "BIBTEX": "@inproceedings{zhou2026capruner,\n  title = {CAPruner: Conceptual-Adjacent Scene Graph Pruner for Enhancing 3D Spatial Reasoning of Large Language Models},\n  author = {Zhou, Shengli and Wang, Xiangchen and Chen, Guanhua and Zheng, Feng},\n  booktitle = {Association for Computational Linguistics (ACL)},\n  year = {2026}\n}"

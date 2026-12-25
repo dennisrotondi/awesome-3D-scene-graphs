@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "IIT",
   "KEYWORD": "Application, Indoor, Incremental, Real-Time",
   "SITE": "",
-  "CODE": "",
+  "CODE": "https://github.com/gaopenggang/Incremental3D",
   "VIDEO": "",
   "BIBTEX": "@article{gao2026incremental3d,\n  title = {Incremental3D: Real-time Incremental 3D Scene Generation with Scene Graphs},\n  author = {Gao, Penggang and Tefera, Yonas Teodros and Caldwell, Darwin G. and Deshpande, Nikhil},\n  journal = {Trans. on Machine Learning Research (TMLR)},\n  year = {2026}\n}"
 }

@@ -1,0 +1,14 @@
+{
+  "TITLE": "Language Enabled Hierarchical Scene Graphs For Precision Agriculture Autonomy",
+  "VENUE": "ICRA26",
+  "DATE": "2026/06/01",
+  "AUTHOR": "Adam Mukuddem, Adam Speed-Andrews, Paul Amayo",
+  "ABSTRACT": "The focus on human-robot collaboration has emerged as a pivotal area in the advancement of precision agricultural systems. This strategy exploits the distinct strengths of both humans and robots while minimising the exertion of each. A central aim within human-robot collaboration is to create robotic systems that are capable of understanding instructions given in natural language. Agricultural settings, especially those with structured rows of crops, are characteristically uniform, presenting difficulties in accurately grounding instructions and navigating the space. In this paper, we establish a systematic method for robotic platforms operating within agricultural settings to recognize natural language directives and autonomously traverse toward specified targets, gathering data en route. We advance the 3D Scene graph model introduced in Osiris, adapting it to support autonomy through a Visual Teach and Repeat paradigm, which does not rely on an expansive navigation stack. Additionally, we exploit large language models to correctly ground instructions within the newly constructed 3D scene graph representation, thus enabling natural language directives to be relayed to robotic systems in agricultural contexts. The system’s ability to interpret and execute natural language commands is confirmed through validation and evaluation in a practical agricultural scenario via a ground robot.",
+  "ARXIV": "https://doi.org/10.1109/icra57385.2026.11695996",
+  "FIRSTINSTITUTE": "University of Cape Town",
+  "KEYWORD": "Application, Navigation, LLM, Hierarchical, Outdoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{mukuddem2026language,\n  title = {Language Enabled Hierarchical Scene Graphs For Precision Agriculture Autonomy},\n  author = {Mukuddem, Adam and Speed-Andrews, Adam and Amayo, Paul},\n  booktitle = {IEEE Intl. Conf. on Robotics and Automation (ICRA)},\n  year = {2026}\n}"
+}

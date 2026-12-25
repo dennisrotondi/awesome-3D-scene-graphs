@@ -1,0 +1,14 @@
+{
+  "TITLE": "Vibe Coding Reality: Rapid Prototyping of Spatially Aware Augmented Reality Applications",
+  "VENUE": "arXiv26",
+  "DATE": "2026/11/27",
+  "AUTHOR": "Jan Kolberg, Michael Pabst, Shohei Mori, Dieter Schmalstieg",
+  "ABSTRACT": "Vibe coding, the creation of software through natural-language prompts, has transformed application prototyping. However, Augmented Reality (AR) has remained out of reach: Coding agents know nothing about the physical environment an AR application will run in. We close this gap by combining a semantic scene graph with a vibe coding agent. While writing code, the agent queries this structure for objects, spatial and semantic relationships. The vibe-coded application inspects the live environment model at runtime to stay consistent with reality. To demonstrate versatility, we recreate 16 published AR applications and evaluate 120 vibe coding examples. We report an expert study in which 10 participants created 40 spatially registered applications using devices connected to the Internet of Things. Overall, 87.5% of the participants' applications were rated successful at a median of two prompts, with a mean SUS score of 85, confirming the system as a rapid prototyping tool for situated AR.",
+  "ARXIV": "https://arxiv.org/abs/2611.37505",
+  "FIRSTINSTITUTE": "UniStuttgart",
+  "KEYWORD": "Application, XR, LLM, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{kolberg2026vibecoding,\n  title = {Vibe Coding Reality: Rapid Prototyping of Spatially Aware Augmented Reality Applications},\n  author = {Kolberg, Jan and Pabst, Michael and Mori, Shohei and Schmalstieg, Dieter},\n  year = {2026},\n  eprint = {2611.37505},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.HC}\n}"
+}

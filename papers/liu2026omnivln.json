@@ -1,0 +1,14 @@
+{
+  "TITLE": "OmniVLN: Omnidirectional 3D Perception and Token-Efficient LLM Reasoning for Visual-Language Navigation across Air and Ground Platforms",
+  "VENUE": "arXiv26",
+  "DATE": "2026/03/18",
+  "AUTHOR": "Zhongyuang Liu, Min He, Shaonan Yu, Xinhang Xu, Muqing Cao, Jianping Li, Jianfei Yang, Lihua Xie",
+  "ABSTRACT": "Language-guided embodied navigation requires an agent to interpret object-referential instructions, search across multiple rooms, localize the referenced target, and execute reliable motion toward it. Existing systems remain limited in real indoor environments because narrow field-of-view sensing exposes only a partial local scene at each step, often forcing repeated rotations, delaying target discovery, and producing fragmented spatial understanding; meanwhile, directly prompting LLMs with dense 3D maps or exhaustive object lists quickly exceeds the context budget. We present OmniVLN, a zero-shot visual-language navigation framework that couples omnidirectional 3D perception with token-efficient hierarchical reasoning for both aerial and ground robots. OmniVLN fuses a rotating LiDAR and panoramic vision into a hardware-agnostic mapping stack, incrementally constructs a five-layer Dynamic Scene Graph (DSG) from mesh geometry to room- and building-level structure, and stabilizes high-level topology through persistent-homology-based room partitioning and hybrid geometric/VLM relation verification. For navigation, the global DSG is transformed into an agent-centric 3D octant representation with multi-resolution spatial attention prompting, enabling the LLM to progressively filter candidate rooms, infer egocentric orientation, localize target objects, and emit executable navigation primitives while preserving fine local detail and compact long-range memory. Experiments show that the proposed hierarchical interface improves spatial referring accuracy from 77.27% to 93.18%, reduces cumulative prompt tokens by up to 61.7% in cluttered multi-room settings, and improves navigation success by up to 11.68% over a flat-list baseline. We will release the code and an omnidirectional multimodal dataset to support reproducible research.",
+  "ARXIV": "https://arxiv.org/abs/2603.17351",
+  "FIRSTINSTITUTE": "NTU",
+  "KEYWORD": "Application, Navigation, LLM, Hierarchical, Incremental, Indoor, LiDAR",
+  "SITE": "",
+  "CODE": "https://github.com/qiyuanlanniao/OmniVLN",
+  "VIDEO": "",
+  "BIBTEX": "@misc{liu2026omnivln,\n  title = {OmniVLN: Omnidirectional 3D Perception and Token-Efficient LLM Reasoning for Visual-Language Navigation across Air and Ground Platforms},\n  author = {Liu, Zhongyuang and He, Min and Yu, Shaonan and Xu, Xinhang and Cao, Muqing and Li, Jianping and Yang, Jianfei and Xie, Lihua},\n  year = {2026},\n  eprint = {2603.17351},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}

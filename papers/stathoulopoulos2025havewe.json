@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "LTU",
   "KEYWORD": "Application, Compression, LiDAR, Outdoor, Navigation, Hierarchical",
   "SITE": "",
-  "CODE": "",
-  "VIDEO": "",
+  "CODE": "https://github.com/LTU-RAI/sga-dpcc",
+  "VIDEO": "https://www.youtube.com/watch?v=MFKrhtmc3Tw",
   "BIBTEX": "@article{stathoulopoulos2025havewe,\n  title = {Have We Scene It All? Scene Graph-Aware Deep Point Cloud Compression},\n  author = {Stathoulopoulos, Nikolaos and Kanellakis, Christoforos and Nikolakopoulos, George},\n  journal = {IEEE Robotics and Automation Letters},\n  year = {2025}\n}"
 }

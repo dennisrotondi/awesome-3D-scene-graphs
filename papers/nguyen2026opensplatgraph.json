@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "QUT",
   "KEYWORD": "SUN, RGB-D, Open-Vocabulary, Incremental",
   "SITE": "https://csiro-robotics.github.io/OpenSplatGraph/",
-  "CODE": "",
+  "CODE": "https://github.com/csiro-robotics/OpenSplatGraph",
   "VIDEO": "",
   "BIBTEX": "@inproceedings{nguyen2026opensplatgraph,\n  title = {OpenSplatGraph: From Dense Semantic Maps to Structured Scene Graphs for Open-Vocabulary Robot Perception},\n  author = {Nguyen, Binh Long and Nguyen, Kien and Fookes, Clinton and Moghadam, Peyman},\n  booktitle = {Asian Conf. on Computer Vision (ACCV)},\n  year = {2026}\n}"
 }

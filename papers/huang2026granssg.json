@@ -1,0 +1,14 @@
+{
+  "TITLE": "GranSSG: Correlating Volumetric Granularities for 3D Semantic Scene Graph Prediction",
+  "VENUE": "TVCG26",
+  "DATE": "2026/04/16",
+  "AUTHOR": "Kaixiang Huang, Qifeng Zhang, Jin Wang, Jingru Yang, Yang Zhou, Jiao Yi, Guodong Lu, Shengfeng He",
+  "ABSTRACT": "Predicting 3D Semantic Scene Graphs (3DSSG) is vital for understanding complex scenes by constructing structured representations. Current methods struggle with significant granularity discrepancies among instances, often relying on features at a single scale, which hampers their ability to perceive and interact with differently sized instances. To tackle this challenge, we introduce GranSSG, a novel approach that integrates volumetric granular awareness into 3DSSG prediction. Central to GranSSG is the Volumetric Pooling block, which aggregates features from multiple instance volumes, enhancing the representation of instance patterns across different granularities. Complementing this, the Granularity Transformer block dynamically directs attention to instance features across various network layers, ensuring precise perception of instances regardless of their granularity. Furthermore, the Cross-Granularity Correlation Transformer block mitigates performance degradation in instance pair relationship prediction by adaptively fusing hybrid features from different granularities, providing a comprehensive representation of instance pairs. Extensive evaluations on the challenging 3DSSG benchmark demonstrate that GranSSG significantly enhances prediction performance, setting a new state-of-the-art in 3DSSG prediction.",
+  "ARXIV": "https://doi.org/10.1109/tvcg.2026.3682761",
+  "FIRSTINSTITUTE": "ZJU",
+  "KEYWORD": "SUN, Indoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "https://github.com/Hermione-HKX/GranSSG",
+  "VIDEO": "",
+  "BIBTEX": "@article{huang2026granssg,\n  title = {GranSSG: Correlating Volumetric Granularities for 3D Semantic Scene Graph Prediction},\n  author = {Huang, Kaixiang and Zhang, Qifeng and Wang, Jin and Yang, Jingru and Zhou, Yang and Yi, Jiao and Lu, Guodong and He, Shengfeng},\n  journal = {IEEE Trans. Vis. Comput. Graph.},\n  year = {2026}\n}"
+}

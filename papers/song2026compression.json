@@ -1,0 +1,14 @@
+{
+  "TITLE": "Compression Framework for Light 3D Scene Graph Generation via Pruning-as-Search and Distillation",
+  "VENUE": "TMM26",
+  "DATE": "2026/01/06",
+  "AUTHOR": "Hojun Song, Chae-yeong Song, Dong-hun Lee, Heejung Choi, Jinwoo Jeong, Sungjei Kim, Sang-hyo Park",
+  "ABSTRACT": "3D scene graph generation (3DSGG), which involves classifying objects and predicates, is an emerging topic in 3D scene understanding. Recent studies leveraging graph neural networks (GNNs) have introduced sophisticated architectures that enhance classification performance. However, since GNNs serve as the core and constitute the majority of parameters in 3DSGG models, their computational demands substantially increase overall complexity, which makes it difficult to determine the optimal model capacity. In this paper, we propose the first compression framework for lightweight 3DSGG models, based on pruning-as-search and knowledge distillation. This framework integrates multiple strategies and modules. In phase 1, the framework identifies the optimal compression ratio through pruning-as-search. In phase 2, to mitigate the accuracy loss incurred during compression, we employ structured pruning and a novel knowledge distillation strategy that effectively transfers precise information from the teacher to the compressed model. Experimental results show that our approach reduces model size by more than half while improving classification accuracy. Code is available at https://github.com/hojunking/3DSGG-compression.",
+  "ARXIV": "https://doi.org/10.1109/tmm.2026.3651094",
+  "FIRSTINSTITUTE": "Kyungpook National University",
+  "KEYWORD": "SUN, Indoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "https://github.com/hojunking/3DSGG-compression",
+  "VIDEO": "",
+  "BIBTEX": "@article{song2026compression,\n  title = {Compression Framework for Light 3D Scene Graph Generation via Pruning-as-Search and Distillation},\n  author = {Song, Hojun and Song, Chae-yeong and Lee, Dong-hun and Choi, Heejung and Jeong, Jinwoo and Kim, Sungjei and Park, Sang-hyo},\n  journal = {IEEE Transactions on Multimedia},\n  year = {2026}\n}"
+}

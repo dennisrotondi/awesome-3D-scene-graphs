@@ -1,0 +1,14 @@
+{
+  "TITLE": "DSSM-SG: Dynamic 3D Scene Graphs with Spatio-Semantic Memory for Long-Term Indoor Navigation Tasks",
+  "VENUE": "ICRA26",
+  "DATE": "2026/06/01",
+  "AUTHOR": "Yi Ruan, Yaowen Zhang, Miaoxin Pan, Yi Yang, Mengyin Fu",
+  "ABSTRACT": "Dynamic indoor environments pose significant challenges for autonomous robots, as objects frequently move and scenes continuously change, requiring robust scene representation and adaptive navigation strategies. In this work, we introduce DSSM-SG, a dynamic open-vocabulary 3D scene graph framework enhanced with spatial-semantic memory, to support complex language instruction parsing and goal navigation in dynamic environments. First, we construct a multi-layered scene graph by combining waypoint topology with semantic object information, and propose a viewpoint-based mechanism to model object dynamics and detect scene changes, enabling more precise semantic-geometric representation. Second, we design an efficient incremental graph update strategy that adapts to object-level dynamics and navigation-observed obstacles, thereby maintaining graph consistency and alleviating mismatch during re-navigation. Finally, we introduce a subgraph generation and matching approach driven by large language models, significantly improving the system’s ability to interpret and ground ambiguous goal descriptions. Experimental results demonstrate that DSSM-SG achieves superior performance in scene graph accuracy, update efficiency, and language goal navigation success compared to existing baselines in dynamic indoor environments.",
+  "ARXIV": "https://doi.org/10.1109/icra57385.2026.11695756",
+  "FIRSTINSTITUTE": "BIT",
+  "KEYWORD": "Application, Navigation, LLM, Open-Vocabulary, Hierarchical, Long-Term Dynamics, Incremental, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{ruan2026dssmsg,\n  title = {DSSM-SG: Dynamic 3D Scene Graphs with Spatio-Semantic Memory for Long-Term Indoor Navigation Tasks},\n  author = {Ruan, Yi and Zhang, Yaowen and Pan, Miaoxin and Yang, Yi and Fu, Mengyin},\n  booktitle = {IEEE Intl. Conf. on Robotics and Automation (ICRA)},\n  year = {2026}\n}"
+}

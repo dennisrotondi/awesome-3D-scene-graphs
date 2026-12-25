@@ -9,6 +9,6 @@
   "KEYWORD": "Application, Open-Vocabulary, Outdoor, Navigation, Hierarchical, LiDAR, Incremental, Short-Term Dynamics",
   "SITE": "https://ov-curb.cs.uni-freiburg.de/",
   "CODE": "https://github.com/robot-learning-freiburg/CURB-OSG",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=HCvelmrWrlY",
   "BIBTEX": "@inproceedings{steinke2025curbosg,\n  title = {Collaborative Dynamic 3D Scene Graphs for Open-Vocabulary Urban Scene Understanding},\n  author = {Steinke, Tim and Büchner, Martin and Vödisch, Niclas and Valada, Abhinav},\n  booktitle = {IEEE/RSJ Intl. Conf. on Intelligent Robots and Systems (IROS)},\n  year = {2025}\n}"
 }

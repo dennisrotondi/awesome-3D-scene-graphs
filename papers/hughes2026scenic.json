@@ -1,0 +1,14 @@
+{
+  "TITLE": "Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs",
+  "VENUE": "arXiv26",
+  "DATE": "2026/12/10",
+  "AUTHOR": "Jason Hughes, Fernando Cladera, Shenbagaraj Kannapiran, Zachary Ravichandran, Vijay Kumar, Camillo J. Taylor",
+  "ABSTRACT": "Scene graphs provide an efficient and expressive representation for robot task planning and navigation in large-scale field deployments. By embedding both semantics and traversability information, effective scene graphs enable robots to perform a variety of downstream tasks. In practice, robots operating in large-scale unstructured environments often lack access to high-quality, up-to-date scene graphs, and constructing a new graph is time-consuming, whether done through online exploration or teleoperation. Overhead UAVs provide a fast and efficient way to create scene graphs, as they can rapidly explore large environments without facing obstacles and benefit from a high vantage point. However, existing scene graph construction methods are targeted towards ground robots, as they derive objects, places, and regions from a dense reconstruction, which is challenging for an overhead UAV to produce. We introduce Scenic, an online open-set scene graph constructor for an overhead UAV equipped with a single downward-facing camera, IMU and GPS. Scenic discretizes places directly from segmentation masks, scores their traversability and localizes objects and places by multi-view back-projection onto a locally planar ground model using only the sparse landmarks of its GPS-aided visual-inertial odometry (GVIO) system. The system runs in real time on SWaP constrained hardware. We evaluate Scenic on five sites spanning urban to rural environments and show a 5.8x decrease in object localization error and a 21x decrease in misclassifications of traversable nodes compared to existing methods.",
+  "ARXIV": "https://arxiv.org/abs/2612.16950",
+  "FIRSTINSTITUTE": "UPenn",
+  "KEYWORD": "Outdoor, Open-Vocabulary, Hierarchical, Incremental, Real-Time",
+  "SITE": "https://jhughes50.github.io/scenic/",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{hughes2026scenic,\n  title = {Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs},\n  author = {Hughes, Jason and Cladera, Fernando and Kannapiran, Shenbagaraj and Ravichandran, Zachary and Kumar, Vijay and Taylor, Camillo J.},\n  year = {2026},\n  eprint = {2612.16950},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}

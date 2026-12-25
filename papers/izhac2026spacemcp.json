@@ -1,0 +1,14 @@
+{
+  "TITLE": "SpaceMCP: Vision Language Model Spatial Reasoning via Model Context Protocol",
+  "VENUE": "arXiv26",
+  "DATE": "2026/11/11",
+  "AUTHOR": "Ameen Izhac, Nobuko Yoshida, Ronald Clark",
+  "ABSTRACT": "Despite impressive advances in large language models (LLM), vision-language models (VLM) still exhibit limited spatial reasoning capabilities. Recent progress in feed-forward 3D reconstruction has enabled precise, real-time geometric understanding from visual inputs. In this work, we propose SpaceMCP, a framework that leverages these advances to introduce an MCP-style paradigm for spatial reasoning. Our approach augments a VLM with structured function calls, allowing it to query a scene graph for spatial information such as distances, object positioning, and camera properties. The scene graph is constructed in real time using feed-forward 3D reconstruction to recover metric geometry, combined with open-vocabulary segmentation to identify and localize relevant objects within the scene. Paired with the VLM's strong reasoning capabilities, the VLM is able to combine this primitive information to solve more complex spatial tasks. Without any training, SpaceMCP achieves state-of-the-art results on VSI-Bench, MMSI-Bench and VSTI-Bench, outperforming recent spatially post-trained VLMs and improving its base VLM by 15-22 points per benchmark. We argue that, given the contrast between the relatively slow progress in native VLM spatial reasoning and the rapid advances in feed-forward 3D computer vision, this paradigm offers a promising path forward for enabling robust spatial reasoning.",
+  "ARXIV": "https://arxiv.org/abs/2611.15680",
+  "FIRSTINSTITUTE": "Oxford",
+  "KEYWORD": "Application, SUN, LLM, Open-Vocabulary, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{izhac2026spacemcp,\n  title = {SpaceMCP: Vision Language Model Spatial Reasoning via Model Context Protocol},\n  author = {Izhac, Ameen and Yoshida, Nobuko and Clark, Ronald},\n  year = {2026},\n  eprint = {2611.15680},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.LG}\n}"
+}

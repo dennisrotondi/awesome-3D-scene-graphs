@@ -7,8 +7,8 @@
   "ARXIV": "https://arxiv.org/abs/2503.15005",
   "FIRSTINSTITUTE": "NUS",
   "KEYWORD": "RGB-D, Pre-Built PCD, Indoor, Open-Vocabulary",
-  "SITE": "",
-  "CODE": "",
+  "SITE": "https://sqwu.top/USG/",
+  "CODE": "https://github.com/ChocoWu/USG",
   "VIDEO": "",
   "BIBTEX": "@inproceedings{wu2025universal,\n  title = {Universal Scene Graph Generation},\n  author = {Wu, Shengqiong and Fei, Hao and Chua, Tat-Seng},\n  booktitle = {IEEE Conf. on Computer Vision and Pattern Recognition (CVPR)},\n  year = {2025}\n}"
 }

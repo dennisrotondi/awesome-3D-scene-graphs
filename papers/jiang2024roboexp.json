@@ -9,6 +9,6 @@
   "KEYWORD": "Application, Indoor, Manipulation, Active, RGB-D, LLM, Incremental",
   "SITE": "https://jianghanxiao.github.io/roboexp-web/",
   "CODE": "https://github.com/Jianghanxiao/RoboEXP",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=qaSbggX_tXU",
   "BIBTEX": "@inproceedings{jiang2024roboexp,\n  title = {RoboEXP: Action-Conditioned Scene Graph via Interactive Exploration for Robotic Manipulation},\n  author = {Jiang, Hanxiao and Huang, Binghao and Wu, Ruihai and Li, Zhuoran and Garg, Shubham and Nayyeri, Hooshang and Wang, Shenlong and Li, Yunzhu},\n  booktitle = {Conf. on Robot Learning (CoRL)},\n  year = {2024}\n}"
 }

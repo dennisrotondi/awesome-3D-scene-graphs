@@ -1,0 +1,14 @@
+{
+  "TITLE": "OV-Nav: Object Navigation Based on Large Vision Language Models and Hierarchical Scene Graph",
+  "VENUE": "UPINLBS25",
+  "DATE": "2025/12/17",
+  "AUTHOR": "Pengshuai Yin, Tianyi Zhang, Lianzhong You, Si Shi, Zhen Tian, Shoubin Chen, F. Richard Yu, Ming Yang",
+  "ABSTRACT": "This paper presents OV-Nav, a novel zero-shot framework for object navigation that overcomes the contextual limitations of existing methods. Current approaches rely on training data and struggle with novel target classes during testing. Furthermore, current methods' simplified environmental representations restrict their scene understanding and reasoning capabilities when interacting with large language models (LLMs). OV-Nav addresses this by constructing a hierarchical 3D scene graph that explicitly encodes object-room relationships in a structured, visual language models (VLMs) compatible format. To enhance spatial reasoning, we design a hierarchical prompting strategy that enables VLMs to systematically analyze scene context through graph traversal of nodes and edges. Additionally, our framework incorporates a rethinking mechanism that dynamically corrects perception errors by re-examining scene graph inconsistencies during navigation. Extensive experiments on the MP3D benchmark demonstrate OV-Nav's superiority while also providing human-interpretable decision paths. The code will be made publicly available.",
+  "ARXIV": "https://doi.org/10.1109/upinlbs68186.2025.11468428",
+  "FIRSTINSTITUTE": "Guangming Laboratory",
+  "KEYWORD": "Application, Navigation, LLM, Open-Vocabulary, Hierarchical, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{yin2025ovnav,\n  title = {OV-Nav: Object Navigation Based on Large Vision Language Models and Hierarchical Scene Graph},\n  author = {Yin, Pengshuai and Zhang, Tianyi and You, Lianzhong and Shi, Si and Tian, Zhen and Chen, Shoubin and Yu, F. Richard and Yang, Ming},\n  booktitle = {Intl. Conf. on Ubiquitous Positioning, Indoor Navigation and Location-Based Services (UPINLBS)},\n  year = {2025}\n}"
+}

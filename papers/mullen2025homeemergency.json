@@ -1,0 +1,14 @@
+{
+  "TITLE": "HomeEmergency - Using Audio to Find and Respond to Emergencies in the Home",
+  "VENUE": "RAL25",
+  "DATE": "2025/04/01",
+  "AUTHOR": "James F. Mullen, Dhruva Kumar, Xuewei Qi, Rajasimman Madhivanan, Arnie Sen, Dinesh Manocha, Richard Kim",
+  "ABSTRACT": "In the United States alone accidental home deaths exceed 128,000 per year. Our work aims to enable home robots who respond to emergency scenarios in the home, preventing injuries and deaths. We introduce a new dataset of household emergencies based in the ThreeDWorld simulator. Each scenario in our dataset begins with an instantaneous or periodic sound which may or may not be an emergency. The agent must navigate the multi-room home scene using prior observations, alongside audio signals and images from the simulator, to determine if there is an emergency or not. In addition to our new dataset, we present a modular approach for localizing and identifying potential home emergencies. Underpinning our approach is a novel probabilistic dynamic scene graph (P-DSG), where our key insight is that graph nodes corresponding to agents can be represented with a probabilistic edge. This edge, when refined using Bayesian inference, enables efficient and effective localization of agents in the scene. We also utilize multi-modal vision-language models (VLMs) as a component in our approach, determining object traits (e.g. flammability) and identifying emergencies. We present a demonstration of our method completing a real-world version of our task on a consumer robot, showing the transferability of both our task and our method. Our dataset will be released to the public upon this papers publication.",
+  "ARXIV": "https://arxiv.org/abs/2504.01089",
+  "FIRSTINSTITUTE": "Amazon",
+  "KEYWORD": "Application, Navigation, Dataset, LLM, Humans, Short-Term Dynamics, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@article{mullen2025homeemergency,\n  title = {HomeEmergency - Using Audio to Find and Respond to Emergencies in the Home},\n  author = {Mullen, James F. and Kumar, Dhruva and Qi, Xuewei and Madhivanan, Rajasimman and Sen, Arnie and Manocha, Dinesh and Kim, Richard},\n  journal = {IEEE Robotics and Automation Letters},\n  year = {2025}\n}"
+}

@@ -9,6 +9,6 @@
   "KEYWORD": "SLAM, SUN, Incremental, Indoor, RGB-D",
   "SITE": "",
   "CODE": "https://github.com/Hbelief1998/Functional-SLAM-CoRL_2026",
-  "VIDEO": "",
+  "VIDEO": "https://www.bilibili.com/video/BV13xbw6NECB",
   "BIBTEX": "@inproceedings{hu2026functionalslam,\n  title = {Functional-SLAM: Interaction-Aware Mapping with Online Functional Scene Graphs},\n  author = {Hu, Xinggang and Zhang, Chenyangguang and Zhu, Zihan and Zhang, Ruida and Zhang, Xiangkui and Ji, Xiangyang},\n  booktitle = {Conf. on Robot Learning (CoRL)},\n  year = {2026}\n}"
 }

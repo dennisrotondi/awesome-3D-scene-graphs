@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "MIRAI",
   "KEYWORD": "Application, Policy, Indoor, RGB-D, Manipulation",
   "SITE": "",
-  "CODE": "",
+  "CODE": "https://github.com/Ozzey/Knowledge-Guided-MTRL",
   "VIDEO": "",
   "BIBTEX": "@inproceedings{narendra2026kgm3po,\n  title = {Knowledge-Guided Manipulation Using Multi-Task Reinforcement Learning},\n  author = {Narendra, Aditya and Maribjonov, Mukhammadrizo and Makarov, Dmitry and Yudin, Dmitry and Panov, Aleksandr},\n  booktitle = {IEEE Intl. Conf. on Robotics and Automation (ICRA)},\n  year = {2026}\n}"
 }

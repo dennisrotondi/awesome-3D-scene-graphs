@@ -1,0 +1,14 @@
+{
+  "TITLE": "Leveraging Computation of Expectation Models for Commonsense Affordance Estimation on 3D Scene Graphs",
+  "VENUE": "IROS24",
+  "DATE": "2024/09/09",
+  "AUTHOR": "Mario A. V. Saucedo, Nikolaos Stathoulopoulos, Akash Patel, Christoforos Kanellakis, George Nikolakopoulos",
+  "ABSTRACT": "This article studies the commonsense object affordance concept for enabling close-to-human task planning and task optimization of embodied robotic agents in urban environments. The focus of the object affordance is on reasoning how to effectively identify object's inherent utility during the task execution, which in this work is enabled through the analysis of contextual relations of sparse information of 3D scene graphs. The proposed framework develops a Correlation Information (CECI) model to learn probability distributions using a Graph Convolutional Network, allowing to extract the commonsense affordance for individual members of a semantic class. The overall framework was experimentally validated in a real-world indoor environment, showcasing the ability of the method to level with human commonsense. For a video of the article, showcasing the experimental demonstration, please refer to the following link: https://youtu.be/BDCMVx2GiQE",
+  "ARXIV": "https://arxiv.org/abs/2409.05392",
+  "FIRSTINSTITUTE": "LTU",
+  "KEYWORD": "Application, SUN, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "https://www.youtube.com/watch?v=BDCMVx2GiQE",
+  "BIBTEX": "@inproceedings{saucedo2024leveraging,\n  title = {Leveraging Computation of Expectation Models for Commonsense Affordance Estimation on 3D Scene Graphs},\n  author = {Saucedo, Mario A. V. and Stathoulopoulos, Nikolaos and Patel, Akash and Kanellakis, Christoforos and Nikolakopoulos, George},\n  booktitle = {IEEE/RSJ Intl. Conf. on Intelligent Robots and Systems (IROS)},\n  year = {2024}\n}"
+}
