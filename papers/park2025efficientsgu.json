@@ -1,0 +1,14 @@
+{
+  "TITLE": "Efficient 3D Scene Graph Update Based on Scene Change Detection",
+  "VENUE": "RiTA25",
+  "DATE": "2025/12/17",
+  "AUTHOR": "Chan-Young Park, Su-Ji Jang, Ue-Hwan Kim",
+  "ABSTRACT": "3D Scene Graphs (3DSGs) provide a compact semantic structure. However, existing methods typically assume static environments, even though real-world environments are dynamic. When dynamic environments are considered, these methods often rely on a dense 3D map, which leads to substantial memory and computation costs. To overcome these limitations, we propose an efficient 3DSG update framework incorporating a novel scene change detection method and a dynamic 3DSG representation. This framework operates directly on a 3DSG without reconstructing a dense 3D map. Evaluations demonstrate that our framework achieves accurate updates with significantly reduced memory and runtime, enabling practical applicability in dynamic environments.",
+  "ARXIV": "https://ras.papercept.net/conferences/conferences/RITA25/program/RITA25_ContentListWeb_2.html",
+  "FIRSTINSTITUTE": "GIST",
+  "KEYWORD": "Long-Term Dynamics, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "https://github.com/AutoCompSysLab/EfficientSGU",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{park2025efficientsgu,\n  title = {Efficient 3D Scene Graph Update Based on Scene Change Detection},\n  author = {Park, Chan-Young and Jang, Su-Ji and Kim, Ue-Hwan},\n  booktitle = {Robot Intelligence Technology and Applications},\n  year = {2025}\n}"
+}
