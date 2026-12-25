@@ -1,0 +1,14 @@
+{
+  "TITLE": "An Augmented Scene Graph for LLM-based Household Planning",
+  "VENUE": "SWC26",
+  "DATE": "2026/09/07",
+  "AUTHOR": "Tong Luo, Yuxuan Chen, Shijian Li, Runhe Huang",
+  "ABSTRACT": "Large language models are increasingly used as the reasoning, planning, and decision-making core of embodied agents. However, due to their language-based nature, LLMs strongly depend on semantically structured scene information. In real embodied environments, raw perception usually provides fragmented spatial observations, such as object locations and visual features, but lacks task-oriented semantic organization. This creates a semantic gap between low-level perception and high-level LLM planning. To address this problem, this study proposes an Augmented Scene Graph (ASG) for LLM-based household planning. The core idea is to transform scattered perceptual information into a structured semantic map that can be directly used by LLMs for task decomposition and execution. ASG organizes rooms, places, objects, and their relations as multi-level semantic nodes, attaches compact structured summaries to relevant nodes, and updates these summaries through the agent’s iterative exploration and execution feedback. A reflector module further analyzes execution failures, triggers additional exploration when necessary, and updates the ASG accordingly, thereby tightly interleaving perception and planning. Experiments in the VirtualHome simulator show that ASG achieves competitive household task completion performance with only few-shot examples, reduces redundant trials, and works with online SLAM-based scene graph construction. Its main contribution lies in bridging perception and LLM planning through a dynamic, task-oriented semantic map.",
+  "ARXIV": "https://doi.org/10.1109/swc69865.2026.11764027",
+  "FIRSTINSTITUTE": "ZJU",
+  "KEYWORD": "Application, Planning, LLM, Active, Hierarchical, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{luo2026augmented,\n  title = {An Augmented Scene Graph for LLM-based Household Planning},\n  author = {Luo, Tong and Chen, Yuxuan and Li, Shijian and Huang, Runhe},\n  booktitle = {IEEE Smart World Congress (SWC)},\n  year = {2026}\n}"
+}
