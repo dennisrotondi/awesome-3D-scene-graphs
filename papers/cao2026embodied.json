@@ -1,0 +1,14 @@
+{
+  "TITLE": "Embodied Intelligence-Driven Mobile Parallel Robots for Flexible Assembly of High-End Equipment",
+  "VENUE": "CASE26",
+  "DATE": "2026/08/17",
+  "AUTHOR": "Wenqi Cao, Binbin Lian, Shufei Li, Tianyu Wang, Tao Sun",
+  "ABSTRACT": "The flexible assembly of high-end equipment is critical for improving production efficiency, reducing human manual workload, and enhancing adaptability to frequent design changes, which also aligns with the human-centric principles advocated in Industry 5.0. In this process, Mobile Parallel Robots (MPRs) play an essential role in executing transportation, alignment, and docking tasks for large-scale components, such as aircraft fuselages or cylindrical sections. However, current MPR systems generally lack sufficient cognitive autonomy to perceive and understand complex manufacturing environments, limiting their operational scalability in modern factories. To tackle this problem, this paper proposes an embodied intelligence framework for MPRs to enable flexible assembly of heavy-load cylinder sections in large, unstructured manufacturing environments. The framework utilizes dynamic 3D scene graphs with a rapid local update mechanism to achieve open-vocabulary vision-language semantic understanding and real-time spatial reasoning in factory environments. Simultaneously, Standard Operating Procedures (SOPs) are embedded into Large Language Models (LLMs) as physical constraints to ensure the generated task sequences comply with industrial safety requirements. During physical operation, the system integrates a hybrid visual relocalization method with A* chassis navigation to guide the MPR in completing collision-free, high-precision microinsertion. This work is expected to establish a new paradigm of embodied, human-centric intelligent manufacturing in Industry 5.0, while driving forward both academic research and industrial innovation.",
+  "ARXIV": "https://doi.org/10.1109/case69030.2026.11704515",
+  "FIRSTINSTITUTE": "Tianjin University",
+  "KEYWORD": "Application, Manipulation, Navigation, Planning, LLM, Open-Vocabulary, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{cao2026embodied,\n  title = {Embodied Intelligence-Driven Mobile Parallel Robots for Flexible Assembly of High-End Equipment},\n  author = {Cao, Wenqi and Lian, Binbin and Li, Shufei and Wang, Tianyu and Sun, Tao},\n  booktitle = {Intl. Conf. on Automation Science and Engineering (CASE)},\n  year = {2026}\n}"
+}
