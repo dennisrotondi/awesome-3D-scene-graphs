@@ -1,0 +1,14 @@
+{
+  "TITLE": "Exploring Contextual Relationships in 3D Cloud Points by Semantic Knowledge Mining",
+  "VENUE": "CGF22",
+  "DATE": "2022/10/01",
+  "AUTHOR": "Lianggangxu Chen, Jiale Lu, Yiqing Cai, Changbo Wang, Gaoqi He",
+  "ABSTRACT": "3D scene graph generation (SGG) aims to predict the class of objects and predicates simultaneously in one 3D point cloud scene with instance segmentation. Since the underlying semantic of 3D point clouds is spatial information, recent ideas of the 3D SGG task usually face difficulties in understanding global contextual semantic relationships and neglect the intrinsic 3D visual structures. To build the global scope of semantic relationships, we first propose two types of Semantic Clue (SC) from entity level and path level, respectively. SC can be extracted from the training set and modeled as the co‐occurrence probability between entities. Then a novel Semantic Clue aware Graph Convolution Network (SC‐GCN) is designed to explicitly model each SC of which the message is passed in their specific neighbor pattern. For constructing the interactions between the 3D visual and semantic modalities, a visual‐language transformer (VLT) module is proposed to jointly learn the correlation between 3D visual features and class label embeddings. Systematic experiments on the 3D semantic scene graph (3DSSG) dataset show that our full method achieves state‐of‐the‐art performance.",
+  "ARXIV": "https://doi.org/10.1111/cgf.14658",
+  "FIRSTINSTITUTE": "ECNU",
+  "KEYWORD": "Indoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@article{chen2022exploring,\n  title = {Exploring Contextual Relationships in 3D Cloud Points by Semantic Knowledge Mining},\n  author = {Chen, Lianggangxu and Lu, Jiale and Cai, Yiqing and Wang, Changbo and He, Gaoqi},\n  journal = {Computer Graphics Forum},\n  year = {2022}\n}"
+}
