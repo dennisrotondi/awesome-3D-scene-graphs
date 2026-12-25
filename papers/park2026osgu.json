@@ -1,0 +1,14 @@
+{
+  "TITLE": "Object-Centric Dynamic 3D Scene Graph Update",
+  "VENUE": "RiTA26",
+  "DATE": "2026/12/02",
+  "AUTHOR": "Chan-Young Park, Su-Ji Jang, Ue-Hwan Kim",
+  "ABSTRACT": "3D Scene Graphs (3DSGs) compactly represent environments with objects as nodes and their relationships as edges. Since real-world environments are dynamic, robots require 3DSGs that can be updated as objects move, disappear, or appear. However, existing update pipelines often rely on dense 3D maps and frame-level image comparisons, making them vulnerable to viewpoint changes, partial observations, and single-frame detection noise. In this paper, we formulate dynamic 3DSG update as object-level graph editing and propose OSGU, an object-centric framework that combines multi-view consistent object association with a Partially-Fixed Dynamic 3DSG Representation. By using static nodes as persistent anchors, OSGU localizes changes and updates only affected nodes and relations. Experiments show that OSGU achieves robust performance on open-vocabulary 3D semantic segmentation, language-guided object retrieval, and dynamic 3DSG update tasks.",
+  "ARXIV": "https://ras.papercept.net/conferences/conferences/RITA26/program/RITA26_ContentListWeb_2.html#to2h_01",
+  "FIRSTINSTITUTE": "GIST",
+  "KEYWORD": "Long-Term Dynamics, Open-Vocabulary, SUN, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "https://github.com/AutoCompSysLab/OSGU",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{park2026osgu,\n  title = {Object-Centric Dynamic 3D Scene Graph Update},\n  author = {Park, Chan-Young and Jang, Su-Ji and Kim, Ue-Hwan},\n  booktitle = {Robot Intelligence Technology and Applications},\n  year = {2026}\n}"
+}
