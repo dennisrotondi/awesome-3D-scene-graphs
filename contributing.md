@@ -55,7 +55,7 @@ python scripts/validate_papers.py papers/yourpaper.json   # just your file
 python scripts/validate_papers.py                          # the whole folder
 ```
 
-> Maintainers: to land a PR that also touches scripts, workflows, or the README, add the `allow-infra` label to that PR.
+> Maintainers: to land a PR that also touches scripts, workflows, or the README, or that edits several papers at once, add the `allow-infra` label to that PR. The check then validates the whole folder.
 
 ## Updating your PR
 
