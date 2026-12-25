@@ -1,0 +1,14 @@
+{
+  "TITLE": "AffordGraph: Affordance-Guided Relation Filtering for Functional 3D Scene Graph Generation",
+  "VENUE": "APMAR26",
+  "DATE": "2026/08/03",
+  "AUTHOR": "Eunjae Shin, Seok-Young Kim, Woontack Woo",
+  "ABSTRACT": "Functional 3D scene graphs capture objects, interactive elements, and their functional relationships in indoor environments, allowing AR agents to understand the scene functionality. However, existing methods rely on expensive foundation models, making scene graph construction prohibitively slow for practical use. We propose AffordGraph, an efficient pipeline whose primary contribution is affordance-guided relation filtering. Each node is assigned a supply or demand role drawn from a physically grounded taxonomy of six interaction categories; a context-aware reclassification mechanism then refines these assignments by disambiguating them using spatially adjacent objects. Only pairs with compatible supply–demand categories are subsequently forwarded to relationship inference, reducing the dominant LLM/VLM calls. On FunGraph3D, AffordGraph prunes 83.7% of candidate pairs and, by also replacing per-node VLM captioning with a CLIP affordance embedding, cuts directly measured per-scene construction time from about 36 minutes to roughly 35 seconds, an approximately 60× speedup that brings functional scene graph construction within the latency and power budget of AR agents. This speed comes at a moderate, controllable cost in recall.",
+  "ARXIV": "https://ceur-ws.org/Vol-4267/paper18.pdf",
+  "FIRSTINSTITUTE": "KAIST",
+  "KEYWORD": "Application, SUN, XR, LLM, Open-Vocabulary, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{shin2026affordgraph,\n  title = {AffordGraph: Affordance-Guided Relation Filtering for Functional 3D Scene Graph Generation},\n  author = {Shin, Eunjae and Kim, Seok-Young and Woo, Woontack},\n  booktitle = {Asia-Pacific Workshop on Mixed and Augmented Reality (APMAR)},\n  year = {2026}\n}"
+}
