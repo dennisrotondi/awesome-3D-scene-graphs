@@ -1,0 +1,14 @@
+{
+  "TITLE": "GEODE: Geometry-Guided Discrete Diffusion for Open-Vocabulary 3D Scene Graph Generation",
+  "VENUE": "CVPRF26",
+  "DATE": "2026/06/03",
+  "AUTHOR": "Changqun Feng, Wangxiandi Yin, Xin Hu, Lei Zhao, Dongyang Zhang, Tao He",
+  "ABSTRACT": "3D Scene Graph Generation (3DSGG) seeks to build a structured representation of a 3D scene by localizing objects and predicting their pairwise relations. Recent efforts push beyond the closed-set to open-vocabulary (OV) recognition by leveraging large vision-language models (VLMs). However, these pipelines inherit VLMs' weakness in spatial reasoning, yielding brittle predicate predictions under near-depth ambiguities and symmetric layouts. We introduce GEODE, a GEOmetry-guided DiscrEte diffusion framework that jointly denoises node geometry and edge predicates over tokenized scene graphs. Our key idea is to generate a globally geometry-constrained scene graph with a discrete graph diffusion process. Concretely, we vector-quantize per-object geometric attributes (center/size/orientation) and predicate semantics into compact codebooks, and perform categorical diffusion with an intrastep geometry to relation schedule: at each reverse step, geometry tokens are sampled first and then condition predicate updates, enforcing geometric consistency throughout generation. A Geometry-aware Graph Transformer tightly couples node-edge reasoning via relation-conditioned selfattention and an orientation-aware decomposition of edge updates, enabling precise spatial grounding without sacrificing semantic expressivity. On 3DSSG, GEODE sets a new state of the art in both closed-set and OV regimes, with particularly large gains on spatial-only evaluation under a strict top-1 criterion, e.g., with 19 point improvements over the SOTA RelationField.",
+  "ARXIV": "https://doi.org/10.1109/cvprf71909.2026.00686",
+  "FIRSTINSTITUTE": "UESTC",
+  "KEYWORD": "SUN, LLM, Open-Vocabulary, Indoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{feng2026geode,\n  title = {GEODE: Geometry-Guided Discrete Diffusion for Open-Vocabulary 3D Scene Graph Generation},\n  author = {Feng, Changqun and Yin, Wangxiandi and Hu, Xin and Zhao, Lei and Zhang, Dongyang and He, Tao},\n  booktitle = {IEEE/CVF Conf. on Computer Vision and Pattern Recognition Findings},\n  year = {2026}\n}"
+}
