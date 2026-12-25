@@ -1,0 +1,14 @@
+{
+  "TITLE": "Persistent Metric-Semantic Maritime Scene Memory from Open-Vocabulary 3D Scene Graphs",
+  "VENUE": "arXiv26",
+  "DATE": "2026/11/10",
+  "AUTHOR": "Kim Alexander Christensen, Dina Zimmermann, Martin Steinert, Eleni Kelasidi",
+  "ABSTRACT": "Three-dimensional scene graphs (3DSGs) can provide robots with persistent metric-semantic representations for spatial reasoning, but the existing methods have primarily been developed for indoor and terrestrial environments. In this paper we investigate how a representative outdoor open-vocabulary method transfers to maritime environments and which adaptations are needed. Our experiments show that zero-shot representative outdoor 3DSG descriptions agree with our labeled ground truth for a majority of geometry-supported objects on our data, but the resulting map exhibits considerable physical-entity fragmentation, and its terrestrial higher-level assumptions don't capture maritime spatial organization needs. We therefore keep the underlying mapping method and post-process its accumulated evidence. We show a metric-semantic consolidation method followed by geometry-grounded multi-view vision-language model (VLM) reasoning that reconciles remaining fragments into physical entities and groups entities through observations into local places. In parallel, we construct maritime macro regions using map priors and onboard water and structure observations, and associate them with the local places. The resulting representation reduces physical-entity fragmentation beyond both the baseline and our geometry-semantic consolidation component alone, supports correspondence of fixed local places across repeated maritime traversals, and improves contextual retrieval on our reviewed queries over tested baselines. These results show how an outdoor open-vocabulary map can be adapted into persistent maritime scene memory with our methods for object/place identity and spatial abstractions.",
+  "ARXIV": "https://arxiv.org/abs/2611.13903",
+  "FIRSTINSTITUTE": "NTNU",
+  "KEYWORD": "SUN, LLM, Open-Vocabulary, Outdoor, Hierarchical, LiDAR",
+  "SITE": "https://kimachristensen.github.io/maritime_3dsg",
+  "CODE": "",
+  "VIDEO": "https://www.youtube.com/watch?v=g6-OeJCgHSM",
+  "BIBTEX": "@misc{christensen2026maritime,\n  title = {Persistent Metric-Semantic Maritime Scene Memory from Open-Vocabulary 3D Scene Graphs},\n  author = {Christensen, Kim Alexander and Zimmermann, Dina and Steinert, Martin and Kelasidi, Eleni},\n  year = {2026},\n  eprint = {2611.13903},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CV}\n}"
+}
