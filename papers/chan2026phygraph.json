@@ -1,0 +1,14 @@
+{
+  "TITLE": "PhyGraph: Task-Oriented Planning Via Physically Grounded Scene Graphs in Dynamic Environments",
+  "VENUE": "RCAR26",
+  "DATE": "2026/08/16",
+  "AUTHOR": "Kam Wing Chan, Xiao Li",
+  "ABSTRACT": "Dynamic Scene Graphs (DSGs) provide structured geometric and semantic representations of environments, but do not encode task-relevant physical properties such as weight and movability. This omission can cause LLM-based planners to generate semantically plausible yet physically infeasible plans, such as selecting an object that exceeds a robot's payload limit. We present PhyGraph and PhyPlan, a framework for physically grounded closed-loop task planning. PhyGraph is a streaming scene graph module that asynchronously augments object nodes with qualitative physical attributes and affordances inferred by vision-language models through keyframe selection and decoupled inference. PhyPlan is a capability-aware LLM planner that retrieves physical attributes on demand, validates actions against explicit robot capability constraints, and replans when execution failures or scene changes occur. In BEHAVIOR-based simulated indoor environments, our full pipeline achieves 91.9% plan correctness across eight designed evaluation tasks with 20 runs each, while substantially reducing planning latency relative to the evaluated baselines.",
+  "ARXIV": "https://doi.org/10.1109/rcar70436.2026.11765291",
+  "FIRSTINSTITUTE": "Shanghai Jiao Tong University",
+  "KEYWORD": "Application, Planning, LLM, Incremental, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "https://github.com/KamwingChan/PhyGraphv1",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{chan2026phygraph,\n  title = {PhyGraph: Task-Oriented Planning Via Physically Grounded Scene Graphs in Dynamic Environments},\n  author = {Chan, Kam Wing and Li, Xiao},\n  booktitle = {IEEE Intl. Conf. on Real-time Computing and Robotics (RCAR)},\n  year = {2026}\n}"
+}
