@@ -1,0 +1,14 @@
+{
+  "TITLE": "Towards Spatial Perception for Heterogeneous Robot Collaboration in Subterranean Mining Environments",
+  "VENUE": "ICARCV26",
+  "DATE": "2026/09/29",
+  "AUTHOR": "Mario Alberto Valdes Saucedo, Akash Patel, Christoforos Kanellakis, George Nikolakopoulos",
+  "ABSTRACT": "The autonomous extraction of deep mineral deposits in abandoned underground mines is fundamentally a multi-agent integration problem. No single platform simultaneously offers the mobility to traverse kilometers of degraded drifts and the sensing payload required to characterize an ore body. This article presents the onboard perception pipeline that bridges two heterogeneous agents within the PERSEPHONE autonomous mining mission. Which consist of a lightweight Explorer robot that maps an unknown mine and generates a 3D scene graph of inspection targets, by running a zero-shot, vision-language semantic segmentation stack that detects mineral deposits directly from natural-language prompts. The map and the graph are then handed to a second Inspector robot, which carries an advanced sensing payload and uses them to plan close-range inspection viewpoints. We detail the complete pipeline, with emphasis on the geometric abstraction that turns raw detections into actionable inspection targets, spanning per-view bounding-box generation, cross-view box merging, plane fitting, and polygon extraction, and we report an extensive field validation in a subterranean test facility and in an active magnesite mine, covering both iron-vein and magnesite mineralization under realistic, perceptually degraded conditions.",
+  "ARXIV": "https://arxiv.org/abs/2609.37419",
+  "FIRSTINSTITUTE": "LTU",
+  "KEYWORD": "Application, Multi-Robot, Planning, Open-Vocabulary, LiDAR",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{saucedo2026subterranean,\n  title = {Towards Spatial Perception for Heterogeneous Robot Collaboration in Subterranean Mining Environments},\n  author = {Valdes Saucedo, Mario Alberto and Patel, Akash and Kanellakis, Christoforos and Nikolakopoulos, George},\n  booktitle = {Intl. Conf. on Control, Automation, Robotics and Vision (ICARCV)},\n  year = {2026}\n}"
+}
