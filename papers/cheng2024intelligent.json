@@ -1,0 +1,14 @@
+{
+  "TITLE": "Intelligent Spatial Perception by Building Hierarchical 3D Scene Graphs for Indoor Scenarios with the Help of LLMs",
+  "VENUE": "WRCSARA24",
+  "DATE": "2024/08/23",
+  "AUTHOR": "Yao Cheng, Zhe Han, Fengyang Jiang, Huaizhen Wang, Fengyu Zhou, Qingshan Yin, Lei Wei",
+  "ABSTRACT": "This paper addresses the high demand in advanced intelligent robot navigation for a more holistic understanding of spatial environments, by introducing a novel system that harnesses the capabilities of Large Language Models (LLMs) to construct hierarchical 3D Scene Graphs (3DSGs) for indoor scenarios. The proposed framework constructs 3DSGs consisting of a fundamental layer with rich metric-semantic information, an object layer featuring precise point-cloud representation of object nodes as well as visual descriptors, and higher layers of room, floor, and building nodes. Thanks to the innovative application of LLMs, not only object nodes but also nodes of higher layers, e.g., room nodes, are annotated in an intelligent and accurate manner. A polling mechanism for room classification using LLMs is proposed to enhance the accuracy and reliability of the room node annotation. Thorough numerical experiments demonstrate the system's ability to integrate semantic descriptions with geometric data, creating an accurate and comprehensive representation of the environment instrumental for context-aware navigation and task planning.",
+  "ARXIV": "https://arxiv.org/abs/2503.15091",
+  "FIRSTINSTITUTE": "Inspur",
+  "KEYWORD": "LLM, Hierarchical, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{cheng2024intelligent,\n  title = {Intelligent Spatial Perception by Building Hierarchical 3D Scene Graphs for Indoor Scenarios with the Help of LLMs},\n  author = {Cheng, Yao and Han, Zhe and Jiang, Fengyang and Wang, Huaizhen and Zhou, Fengyu and Yin, Qingshan and Wei, Lei},\n  booktitle = {WRC Symp. on Advanced Robotics and Automation (WRC SARA)},\n  year = {2024}\n}"
+}
