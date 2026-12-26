@@ -1,0 +1,14 @@
+{
+  "TITLE": "GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images",
+  "VENUE": "arXiv26",
+  "DATE": "2026/12/15",
+  "AUTHOR": "Li Lv, Shijie Wang, Bofeng Wu, Yu Chen, Haoxuan Zhao, Jianfei Ge, Jiangjian Xiao",
+  "ABSTRACT": "Reconstructing interactive, editable scenes from multi-view RGB images requires accurate object geometry, appearance, and spatial relationships, together with individually manipulable objects. Existing methods often struggle to faithfully recover object shapes and layouts. We present GAMES, an agentic framework that turns spatial dependencies into an explicit reconstruction schedule. Specifically, GAMES combines predicted geometry with multi-view instance evidence to construct a hierarchical scene graph encoding support and attachment relations. We combine procedural modeling with image-to-3D generation to initialize the scene, accommodating both interactive structures and complex geometry. Guided by the hierarchy, the agent refines object geometry and layout against the original observations in parent-to-child order, with subsequent corrections informed by the updated scene context. Geometric corrections take the form of part-parameter edits for procedural assets and control-lattice deformations for generated meshes. The framework further recovers missed objects as independent assets, corrects contact gaps and interpenetration, and alternates material and lighting refinement. The resulting scenes closely match the observed geometry, layout, and appearance. On ScanNet++ and Replica, GAMES achieves lower Chamfer distance and higher F@5cm than all evaluated baselines, and leads on PSNR, SSIM, and LPIPS on held-out views.",
+  "ARXIV": "https://arxiv.org/abs/2612.23639",
+  "FIRSTINSTITUTE": "CAS",
+  "KEYWORD": "Application, LLM, Hierarchical, Indoor",
+  "SITE": "https://cnitech-cv-lab.github.io/GAMES/",
+  "CODE": "https://github.com/CNITECH-CV-LAB/GAMES",
+  "VIDEO": "",
+  "BIBTEX": "@misc{lv2026games,\n  title = {GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images},\n  author = {Lv, Li and Wang, Shijie and Wu, Bofeng and Chen, Yu and Zhao, Haoxuan and Ge, Jianfei and Xiao, Jiangjian},\n  year = {2026},\n  eprint = {2612.23639},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CV}\n}"
+}
