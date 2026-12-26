@@ -1,0 +1,14 @@
+{
+  "TITLE": "Seeing Fast and Slow: Bimodal 3D Scene Graphs for Open-set Tasks",
+  "VENUE": "arXiv26",
+  "DATE": "2026/05/29",
+  "AUTHOR": "Marcel Bartholomeus Prasetyo, Shrutika Vishal Thengane, A Manicka Praveen, Yi Loo, Malika Meghjani",
+  "ABSTRACT": "Open-set task execution can significantly benefit from seamlessly switching between coarse and fine scene representations depending on the context and the evolving information as the robot explores the environment. For example, it is often sufficient to start with a coarse scene representation initially and only employ a finer, more granular scene representation when the robot encounters regions which are likely to contain the task relevant objects. Hence, in this work, we propose BiMoSG, a bimodal 3D scene graph generation approach for open-set tasks. BiMoSG employs a \"fast\" mode by default to efficiently generate a coarse 3D scene graph and can switch to a \"slow\" mode for generating a finer open vocabulary 3D scene graph of task relevant objects. We demonstrate that our proposed 3D scene graph generation approach is significantly faster than the open-source state-of-the-art approaches. This allows us to integrate the scene graph generation process with task execution for real-time deployment.",
+  "ARXIV": "https://arxiv.org/abs/2605.31067",
+  "FIRSTINSTITUTE": "SUTD",
+  "KEYWORD": "Application, LLM, Open-Vocabulary, Hierarchical, Incremental, Real-Time, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{prasetyo2026seeing,\n  title = {Seeing Fast and Slow: Bimodal 3D Scene Graphs for Open-set Tasks},\n  author = {Prasetyo, Marcel Bartholomeus and Thengane, Shrutika Vishal and Praveen, A Manicka and Loo, Yi and Meghjani, Malika},\n  year = {2026},\n  eprint = {2605.31067},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}
