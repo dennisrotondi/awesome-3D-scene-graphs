@@ -1,0 +1,14 @@
+{
+  "TITLE": "Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics",
+  "VENUE": "arXiv26",
+  "DATE": "2026/12/09",
+  "AUTHOR": "Aurora Rossi, Rohit Menon, Petra Mutzel, Maren Bennewitz",
+  "ABSTRACT": "Robots that harvest or monitor fruits must consider the visibility of the fruits and occlusions caused by leaves. Although this problem has inherent geometric symmetries, existing learned models do not explicitly exploit them. We analyze how respecting these symmetries affects not only prediction consistency but also the architectural complexity. We show that, with an appropriate geometric representation, a simple per-organ linear projection followed by leaf self-attention matches the leaf-ranking performance of state-of-the-art graph neural network (GNN) architectures. Combined with a Vector Neuron (VN) encoder, the model guarantees invariant occlusion predictions and equivariant viewpoint selection under rotations about gravity. It achieves 0.942 NDCG@3 at both 0° and 90°, whereas the scene-graph model SG-DOR drops from 0.906 to 0.817. Trained only on synthetic peppers, it transfers without fine-tuning to real tomato and maize scans (0.939 and 0.833 versus 0.412 and 0.615), outperforming SG-DOR even after it is fine-tuned on these crops. In iterative viewpoint selection, starting from a single partial view, it finds a view with less than 20% occlusion for 96.9% of fruits within three choices.",
+  "ARXIV": "https://arxiv.org/abs/2612.15420",
+  "FIRSTINSTITUTE": "Uni Bonn",
+  "KEYWORD": "Application, Outdoor, Active, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{rossi2026geometryaware,\n  title = {Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics},\n  author = {Rossi, Aurora and Menon, Rohit and Mutzel, Petra and Bennewitz, Maren},\n  year = {2026},\n  eprint = {2612.15420},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}
