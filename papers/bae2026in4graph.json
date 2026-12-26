@@ -1,0 +1,14 @@
+{
+  "TITLE": "In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments",
+  "VENUE": "AAAI27",
+  "DATE": "2026/12/03",
+  "AUTHOR": "Jaewon Bae, Ue-Hwan Kim",
+  "ABSTRACT": "Scene graphs provide embodied agents with a structured representation for maintaining knowledge of their surroundings. In dynamic human environments, this requires both a persistent estimate of the current scene state and recognition of human-object interactions as they occur. Existing 3D scene graph methods typically emphasize persistent scene structure, while many 4D approaches focus on time-varying interactions; jointly modeling both remains underexplored. We formulate incremental global-temporal 4D scene graph generation, in which a system updates a persistent global scene graph while predicting frame-wise temporal human-object relations from streaming 3D observations. We introduce In4Graph, a dual-branch framework that models global and temporal relations in separate predicate spaces and exchanges information bidirectionally between the branches. Persistent scene context supports temporal reasoning, and temporally refined object features update global node representations. We also introduce Virtual4DSG, a benchmark with 3D observations, persistent object identities, human motion, and paired global and temporal relation annotations. On Virtual4DSG, In4Graph achieves global scan-level R@1000 of 92.3% and temporal scan-level R@3 of 61.2%, exceeding the strongest adapted baseline in the main comparison by 5.6 and 50.3 points, respectively. It also achieves the highest temporal recall at every level of target occlusion and higher global recall than both 3D baselines at intermediate scene states. Ablations show that the full In4Graph model achieves higher global and temporal recall than variants with a shared encoder or one-way exchange.",
+  "ARXIV": "https://arxiv.org/abs/2612.04994",
+  "FIRSTINSTITUTE": "GIST",
+  "KEYWORD": "SUN, Humans, Short-Term Dynamics, Incremental, Dataset, Indoor, RGB-D",
+  "SITE": "https://autocompsyslab.github.io/In4Graph/",
+  "CODE": "https://github.com/AutoCompSysLab/In4Graph",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{bae2026in4graph,\n  title = {In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments},\n  author = {Bae, Jaewon and Kim, Ue-Hwan},\n  booktitle = {AAAI Conf. on Artificial Intelligence (AAAI)},\n  year = {2027}\n}"
+}
