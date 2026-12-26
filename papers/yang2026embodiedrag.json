@@ -1,0 +1,14 @@
+{
+  "TITLE": "Embodied RAG++: Retrieval-Augmented Generation From What Exists to What Works in Embodied Scenes",
+  "VENUE": "SII27",
+  "DATE": "2026/11/05",
+  "AUTHOR": "Fan Yang, Tatsuya Kikuzuki, Jun Liang, Jun Liu, Wenkai Li, Ryosuke Kawamura, Ananya Hazarika, Prajit KrisshnaKumar, Shaunak Mehta, Yuushi Toyoda",
+  "ABSTRACT": "To serve a request in a human environment, a robot system must find an object that satisfies a functional requirement and a robot that can feasibly reach it. Scene graphs record which objects exist and where, but they often omit capabilities documented only in product manuals. Retrieval-augmented generation methods can read such manuals, yet they rarely reason jointly over object capabilities, physical instances, robot states, and dynamic connectivity. We introduce E2W-Bench, the Exists-to-Works Benchmark, which links dynamic hybrid scene graphs with real product manuals to evaluate capability-grounded robot--object assignment under availability, mobility, vertical-reach, and connector constraints. We also present Embodied RAG++, a spatially grounded retrieval framework that scopes retrieval to the manuals linked to candidate objects, caches extracted capabilities per product model, and resolves robot--object feasibility through deterministic spatial reasoning. On E2W-Bench, Embodied RAG++ reaches a pair accuracy of 0.90 with Qwen2.5-32B and 1.00 with Llama3.3-70B, compared with at most 0.30 and 0.55 for the baselines, while requiring the shortest preprocessing time among the retrieval-based methods and tying for the lowest total token count.",
+  "ARXIV": "https://arxiv.org/abs/2611.07517",
+  "FIRSTINSTITUTE": "Fujitsu",
+  "KEYWORD": "Application, Planning, LLM, Hierarchical, Dataset, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{yang2026embodiedrag,\n  title = {Embodied RAG++: Retrieval-Augmented Generation From What Exists to What Works in Embodied Scenes},\n  author = {Yang, Fan and Kikuzuki, Tatsuya and Liang, Jun and Liu, Jun and Li, Wenkai and Kawamura, Ryosuke and Hazarika, Ananya and KrisshnaKumar, Prajit and Mehta, Shaunak and Toyoda, Yuushi},\n  booktitle = {Intl. Symp. on System Integration (SII)},\n  year = {2027}\n}"
+}
