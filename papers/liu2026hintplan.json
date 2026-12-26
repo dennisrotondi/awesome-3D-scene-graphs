@@ -1,0 +1,14 @@
+{
+  "TITLE": "HINT-Plan: Human Intention-Aware Robot Task Planning in Context-Rich Environments using Vision Language Models",
+  "VENUE": "arXiv26",
+  "DATE": "2026/09/15",
+  "AUTHOR": "Yuchen Liu, Luigi Palmieri, Lujun Li, Radu State, Ilche Georgievski, Marco Aiello",
+  "ABSTRACT": "Approaches to incorporating human awareness into mobile robot decision-making mainly focus on collision avoidance in low-level motion planning, often overlooking the challenges posed by human presence and high-level behavior. To address this vacancy, we present HINT-Plan, a novel approach to integrate human intention prediction into robot task planning. HINT-Plan employs Vision Language Models (VLMs) to anticipate high-level human intentions from third-person image observations, convert them into goal states, and solve joint task-planning problems. To effectively enable scene awareness in context-rich environments, we use hierarchical Scene Graphs (SGs) as high-level representations of the environment, and translate environmental topology and actionable knowledge into formal planning language to ensure executable plans. Evaluated in a photorealistic simulation, HINT-Plan achieves an overall success rate of 69.71% in joint human-robot task planning, substantially outperforming the baselines by up to 35.29%, while also reducing functional conflicts. The results show the effectiveness of explicitly incorporating inferred human intentions into formal multi-agent task planning for proactive human-aware robot decision-making.",
+  "ARXIV": "https://arxiv.org/abs/2609.17771",
+  "FIRSTINSTITUTE": "UniStuttgart",
+  "KEYWORD": "Application, Planning, LLM, Humans, Hierarchical, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{liu2026hintplan,\n  title = {HINT-Plan: Human Intention-Aware Robot Task Planning in Context-Rich Environments using Vision Language Models},\n  author = {Liu, Yuchen and Palmieri, Luigi and Li, Lujun and State, Radu and Georgievski, Ilche and Aiello, Marco},\n  year = {2026},\n  eprint = {2609.17771},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}
