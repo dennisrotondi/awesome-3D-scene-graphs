@@ -1,0 +1,14 @@
+{
+  "TITLE": "Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models",
+  "VENUE": "arXiv26",
+  "DATE": "2026/12/06",
+  "AUTHOR": "Huy Hoang Nguyen, Truong Thanh Nguyen, Doanh Le Thien, Pham Tri Quang, Daniel Sonntag, Minh Nhat Vu, Duy Minh Ho Nguyen, Vien Anh Ngo, Ngan Le",
+  "ABSTRACT": "A vision-language-action model (VLA) that succeeds 99% of the time on LIBERO-Spatial can still fail to tell the correct object when visually identical objects are rearranged. Current benchmarks cannot expose this, because they score whether a task finished, and cannot distinguish between errors in selecting the intended object based on its spatial relation and errors in achieving the requested relation. We introduce Robo3DSG (Robot 3D Scene Graph), a dataset and benchmark that measures spatial understanding at the level of the relation. The dataset contains 38k demonstrations over 400 relation cells, of which 132 are held out, and spans a single arm and a bimanual humanoid. Four evaluation levels compose changes along four dimensions: visual, semantic, object-anchor distance, and spatial configuration. Every layout, demonstration step, and evaluated rollout carries a hierarchical 3D scene graph whose layers run from the task to the objects and the end effector, and whose edges store the measured value of every relation. We define spatial understanding as relational binding, metric acuity, and relational production, and measure each with its robustness under composition. Our experiments suggest that current VLAs remain limited in grounding spatial instructions in metric geometry and updating object selection when relations change.",
+  "ARXIV": "https://arxiv.org/abs/2612.09378",
+  "FIRSTINSTITUTE": "AIT",
+  "KEYWORD": "Application, Manipulation, Policy, Hierarchical, Dataset, Indoor",
+  "SITE": "https://robo3dsg.github.io/",
+  "CODE": "https://github.com/Robo3DSG/Robo3DSG",
+  "VIDEO": "",
+  "BIBTEX": "@misc{nguyen2026robo3dsg,\n  title = {Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models},\n  author = {Nguyen, Huy Hoang and Nguyen, Truong Thanh and Le Thien, Doanh and Pham, Tri Quang and Sonntag, Daniel and Vu, Minh Nhat and Nguyen, Duy Minh Ho and Ngo, Vien Anh and Le, Ngan},\n  year = {2026},\n  eprint = {2612.09378},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}
