@@ -1,0 +1,14 @@
+{
+  "TITLE": "FS-Nav: A Parallel Fast-Slow Dual-System Framework for Large-Model-Based Zero-Shot Object Navigation",
+  "VENUE": "PR27",
+  "DATE": "2026/11/17",
+  "AUTHOR": "Enze Zhu, Xiaoxuan Liu, Zhan Chen, Xuyang Li, Peirong Zhang, Yihao Zhao, Liheng Zhong, Lei Wang",
+  "ABSTRACT": "Zero-Shot Object Navigation (ZSON) requires embodied agents to locate goal objects in unfamiliar environments without task-specific training. Existing Large-Model-based (LM-based) ZSON methods can incorporate high-level understanding through commonsense reasoning, but their accuracy gains and practical utility are often offset by high latency. To reconcile this long-standing conflict, we propose FS-Nav, a Fast-Slow dual-system Navigation framework inspired by the dual-process theory of human cognition. This framework decouples the ZSON process into two parallel systems: a fast System 1 for LM-free task execution, and a slow System 2 for LM-based scene reasoning. Specifically, we design an Asynchronous and Efficient Scene Graph (AESG) construction approach that enables asynchronous scene context processing in System 2, thereby facilitating effective collaboration between the dual systems despite their different operating rhythms. We further devise a Mode-Adaptive Coordinator (MAC) to adaptively regulate the interaction mode between the dual systems, balancing navigation accuracy and execution efficiency. Extensive experiments across the MP3D, HM3D, and RoboTHOR benchmarks demonstrate that FS-Nav achieves the strongest ZSON performance while maintaining high practical efficiency.",
+  "ARXIV": "https://arxiv.org/abs/2612.34800",
+  "FIRSTINSTITUTE": "CAS",
+  "KEYWORD": "Navigation, LLM, Open-Vocabulary, Hierarchical, Incremental, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@article{zhu2026fsnav,\n  title = {FS-Nav: A Parallel Fast-Slow Dual-System Framework for Large-Model-Based Zero-Shot Object Navigation},\n  author = {Zhu, Enze and Liu, Xiaoxuan and Chen, Zhan and Li, Xuyang and Zhang, Peirong and Zhao, Yihao and Zhong, Liheng and Wang, Lei},\n  journal = {Pattern Recognition},\n  year = {2027}\n}"
+}
