@@ -1,0 +1,14 @@
+{
+  "TITLE": "SurgMap3D: A Modular Framework for Monocular 3D Reconstruction, Scene Graph Generation, and Risk Assessment in Laparoscopic Surgery",
+  "VENUE": "IDICAIHEI26",
+  "DATE": "2026/11/27",
+  "AUTHOR": "P. Honey Diana, Kunal Devidas Gaikwad, Sumana Gudivada, Gadicherla Abhilash",
+  "ABSTRACT": "SurgMap3D is a tool for surgical scene understanding and risk analysis based on monocular laparoscopic video which is built in a modular fashion. It combines DINOv2, a semantic feature extractor, SAM2, a surgical scene segmentation model, OmniVGGT, a 3D geometry estimation model, and MASt3R, a geometric correspondence analysis model. The semantic and spatial outputs are then combined into a Scene Graph and Knowledge Graph to model surgical entities and their relationships. A rule-based approach to the risk assessment module compares estimated spatial distances using semantic predefined interaction rules to detect potential hazard between surgical manipulative and anatomical structures. The framework employs their selected data of CholecSeg8k which is similar to Cholec80 videos. Experimental results demonstrate that the SAM2-based approach yields better results than the DINOv2-based approach on all of the aforementioned segmentation metrics, such as pixel accuracy, mean Intersection over Union (mIoU), Dice score, precision and recall. Graph generation and risk assessment is looked at qualitatively and structurally. The framework highlights the capability of integrating semantic information, geometric estimation, and graphical reasoning in understanding surgical scenes in a meaningful way. Further validation of 3D reconstruction and risk assessment is needed.",
+  "ARXIV": "https://doi.org/10.1109/idicaihei70421.2026.11820577",
+  "FIRSTINSTITUTE": "B V Raju Institute of Technology",
+  "KEYWORD": "Application, SUN",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{diana2026surgmap3d,\n  title = {SurgMap3D: A Modular Framework for Monocular 3D Reconstruction, Scene Graph Generation, and Risk Assessment in Laparoscopic Surgery},\n  author = {Diana, P. Honey and Gaikwad, Kunal Devidas and Gudivada, Sumana and Abhilash, Gadicherla},\n  booktitle = {DMIHER Intl. Conf. on Artificial Intelligence in Healthcare, Education and Industry (IDICAIHEI)},\n  year = {2026}\n}"
+}
