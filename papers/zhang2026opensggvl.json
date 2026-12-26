@@ -1,0 +1,14 @@
+{
+  "TITLE": "OpenSGG-VL: Open-Vocabulary 3DSGG with Orthogonal Residual Fusion and Iterative Relation Refinement",
+  "VENUE": "ICMR26",
+  "DATE": "2026/06/15",
+  "AUTHOR": "Binbin Zhang, Fang Zhou, Liang Xiao, Zhiyong Su, Weiqing Li",
+  "ABSTRACT": "Open-vocabulary 3D scene graph generation (3DSGG) aims to predict object categories and relation triplets from 3D scans while generalizing beyond a fixed label set. Prior open-vocabulary methods commonly rely on 2D features as an intermediate bridge to connect 3D representations with language, which can introduce misalignment and unstable multimodal fusion. In this work, we propose OpenSGG-VL, a framework that learns text-aligned 3D instance embeddings via large-scale 3D-Text contrastive learning, further enhanced by lightweight pose features to retain spatial cues. At inference, we extract 2D embeddings from RGB views and fuse them with 3D embeddings using Orthogonal Residual Fusion (ORF), which preserves the dominant semantic direction while injecting complementary geometric residuals. For open-set relation prediction, we employ an LLM and formulate relation inference as an iterative, scene-consistent refinement process with grouped relation decoding and multi-stage optimization. Experiments on 3DSSG demonstrate that our method achieves strong open-vocabulary performance and produces more coherent scene graphs than prior baselines.",
+  "ARXIV": "https://doi.org/10.1145/3805622.3810857",
+  "FIRSTINSTITUTE": "NJUST",
+  "KEYWORD": "Open-Vocabulary, LLM, Indoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{zhang2026opensggvl,\n  title = {OpenSGG-VL: Open-Vocabulary 3DSGG with Orthogonal Residual Fusion and Iterative Relation Refinement},\n  author = {Zhang, Binbin and Zhou, Fang and Xiao, Liang and Su, Zhiyong and Li, Weiqing},\n  booktitle = {ACM Intl. Conf. on Multimedia Retrieval (ICMR)},\n  year = {2026}\n}"
+}
