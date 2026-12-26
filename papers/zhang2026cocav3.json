@@ -1,0 +1,14 @@
+{
+  "TITLE": "3D CoCa v3: Contrastive Learners with Scene Graphs for Urban Scene Understanding",
+  "VENUE": "arXiv26",
+  "DATE": "2026/11/25",
+  "AUTHOR": "Nannan Zhang, Ting Huang, Zeyu Zhang, Haoyu Chen, Yanjie Zhu, Hao Tang",
+  "ABSTRACT": "Understanding large-scale 3D urban scenes requires representations that capture both multi-scale geometric structures and complex spatial relationships. However, existing 3D vision-language methods primarily emphasize global semantic alignment or object-level representations, leaving structured relational modeling underexplored within unified contrastive and generative frameworks. In this paper, we present 3D CoCa v3, a scene-graph-enhanced contrastive and generative framework for urban 3D scene understanding. Our framework features a Pyramid Vision Encoder for multi-scale geometric representation learning and a language-model-based decoder with question-guided caption retrieval and visual cross-attention. We further introduce MSG-based relational descriptions to enrich contrastive 3D-language alignment with structured spatial relationships. To support semantic and relational supervision, we construct City3D-9.6K, a multi-view urban vision-language dataset with aligned visual-geometric observations, scene captions, and scene graphs. Extensive experiments on City-3DQA demonstrate that 3D CoCa v3 achieves 88.35% and 64.79% overall top-1 accuracy on the sentence-wise and city-wise splits, surpassing 3D CoCa v2 by 20.88 and 3.57 percentage points, respectively. Furthermore, 3D CoCa v3 achieves the best performance on GeoEval3D, demonstrating its effectiveness in urban spatial reasoning and geometric understanding. Code is available at https://github.com/AIGeeksGroup/3DCoCav3.",
+  "ARXIV": "https://arxiv.org/abs/2611.33835",
+  "FIRSTINSTITUTE": "CAS",
+  "KEYWORD": "Application, SUN, LLM, Outdoor, Dataset, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "https://github.com/AIGeeksGroup/3DCoCav3",
+  "VIDEO": "",
+  "BIBTEX": "@misc{zhang2026cocav3,\n  title = {3D CoCa v3: Contrastive Learners with Scene Graphs for Urban Scene Understanding},\n  author = {Zhang, Nannan and Huang, Ting and Zhang, Zeyu and Chen, Haoyu and Zhu, Yanjie and Tang, Hao},\n  year = {2026},\n  eprint = {2611.33835},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CV}\n}"
+}
