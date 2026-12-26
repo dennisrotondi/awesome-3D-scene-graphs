@@ -1,0 +1,14 @@
+{
+  "TITLE": "3D scene graph prediction from point clouds",
+  "VENUE": "VRIH22",
+  "DATE": "2022/02/14",
+  "AUTHOR": "Fanfan Wu, Feihu Yan, Weimin Shi, Zhong Zhou",
+  "ABSTRACT": "Background: In this study, we propose a novel 3D scene graph prediction approach for scene understanding from point clouds. Methods: It can automatically organize the entities of a scene in a graph, where objects are nodes and their relationships are modeled as edges. More specifically, we employ the DGCNN to capture the features of objects and their relationships in the scene. A Graph Attention Network (GAT) is introduced to exploit latent features obtained from the initial estimation to further refine the object arrangement in the graph structure. A one loss function modified from cross entropy with a variable weight is proposed to solve the multi-category problem in the prediction of object and predicate. Results: Experiments reveal that the proposed approach performs favorably against the state-of-the-art methods in terms of predicate classification and relationship prediction and achieves comparable performance on object classification prediction. Conclusions: The 3D scene graph prediction approach can form an abstract description of the scene space from point clouds.",
+  "ARXIV": "https://doi.org/10.1016/j.vrih.2022.01.005",
+  "FIRSTINSTITUTE": "BUAA",
+  "KEYWORD": "Indoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@article{wu2022prediction,\n  title = {3D scene graph prediction from point clouds},\n  author = {Wu, Fanfan and Yan, Feihu and Shi, Weimin and Zhou, Zhong},\n  journal = {Virtual Reality and Intelligent Hardware},\n  year = {2022}\n}"
+}
