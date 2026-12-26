@@ -1,0 +1,14 @@
+{
+  "TITLE": "IncR-3DSGG: Incremental Posed RGB Image Based 3D Scene Graph Generation via Privileged Depth Supervision",
+  "VENUE": "WACV27",
+  "DATE": "2026/11/11",
+  "AUTHOR": "Mrunmai Phatak, Daniel Kienzle, Roman Küble, Jörg Hähner, Rainer Lienhart",
+  "ABSTRACT": "Scene graphs provide a compact, structured representation of environments by capturing objects and their spatial or semantic relationships in a form suitable for embodied agents. Existing 3D scene graph generation methods often rely on depth sensing at inference, either to associate object instances across views via point cloud overlap or to compute inter-object relations from geometric cues, limiting deployment to platforms with depth sensors. We propose IncR-3DSGG, which builds 3D scene graphs incrementally from posed RGB images, eliminating the use of depth sensors at inference. Our method leverages a Parametric Relation Predictor (PRP) that learns to estimate pairwise distances and relative angles between objects from 2D visual features and 2D geometric cues, using 3D geometric supervision available only during training. These learned pairwise measurements are fused across views through Pose Graph Optimization (PGO) to recover metrically grounded 3D object positions and build a globally consistent 3D scene graph incrementally. On the real-world 3RScan dataset, our method attains 52.2 mean object recall and 30.8 mean predicate recall under the 3DSSG evaluation protocol, against 27.0 and 17.6 for MonoSSG, while using no depth or reconstructed geometry at inference. This shows that relations and metrically grounded 3D object representations can be predicted from posed RGB images alone.",
+  "ARXIV": "https://arxiv.org/abs/2611.15429",
+  "FIRSTINSTITUTE": "Uni Augsburg",
+  "KEYWORD": "SUN, Incremental, Indoor",
+  "SITE": "https://mrunmaivp.github.io/IncR-3DSGG/",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{phatak2026incr3dsgg,\n  title = {IncR-3DSGG: Incremental Posed RGB Image Based 3D Scene Graph Generation via Privileged Depth Supervision},\n  author = {Phatak, Mrunmai and Kienzle, Daniel and K{\\\"u}ble, Roman and H{\\\"a}hner, J{\\\"o}rg and Lienhart, Rainer},\n  booktitle = {IEEE/CVF Winter Conf. on Applications of Computer Vision (WACV)},\n  year = {2027}\n}"
+}
