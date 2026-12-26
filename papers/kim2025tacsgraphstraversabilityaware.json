@@ -1,5 +1,5 @@
 {
-  "TITLE": "TACS-Graphs: Traversability-Aware Consistent Scene Graphs for Ground Robot Indoor Localization and Mapping",
+  "TITLE": "TACS-Graphs: Traversability-Aware Consistent Scene Graphs for Ground Robot Localization and Mapping",
   "VENUE": "IROS25",
   "DATE": "2025/06/17",
   "AUTHOR": "Jeewon Kim, Minho Oh, Hyun Myung",
@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "KAIST",
   "KEYWORD": "LiDAR, Hierarchical, SLAM, Incremental, Indoor",
   "SITE": "",
-  "CODE": "",
+  "CODE": "https://github.com/jeewon-kim1127/TACS-Graphs",
   "VIDEO": "",
-  "BIBTEX": "@inproceedings{kim2025tacsgraphstraversabilityaware,\n  title = {TACS-Graphs: Traversability-Aware Consistent Scene Graphs for Ground Robot Indoor Localization and Mapping},\n  author = {Kim, Jeewon and Oh, Minho and Myung, Hyun},\n  booktitle = {IEEE/RSJ Intl. Conf. on Intelligent Robots and Systems (IROS)},\n  year = {2025}\n}"
+  "BIBTEX": "@inproceedings{kim2025tacsgraphstraversabilityaware,\n  title = {TACS-Graphs: Traversability-Aware Consistent Scene Graphs for Ground Robot Localization and Mapping},\n  author = {Kim, Jeewon and Oh, Minho and Myung, Hyun},\n  booktitle = {IEEE/RSJ Intl. Conf. on Intelligent Robots and Systems (IROS)},\n  year = {2025}\n}"
 }

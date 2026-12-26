@@ -9,6 +9,6 @@
   "KEYWORD": "Application, LLM, Indoor, Navigation, Hierarchical, RGB-D, Incremental, Compression",
   "SITE": "https://bagh2178.github.io/SG-Nav/",
   "CODE": "https://github.com/bagh2178/SG-Nav",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=Br-yuB1Bxco",
   "BIBTEX": "@article{yin2024sg,\n  title = {SG-Nav: Online 3D Scene Graph Prompting for LLM-based Zero-shot Object Navigation},\n  author = {Yin, Hang and Xu, Xiuwei and Wu, Zhenyu and Zhou, Jie and Lu, Jiwen},\n  journal = {Advances in Neural Information Processing Systems (NeurIPS)},\n  year = {2024}\n}"
 }

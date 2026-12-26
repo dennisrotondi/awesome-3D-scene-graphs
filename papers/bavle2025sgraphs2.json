@@ -7,8 +7,8 @@
   "ARXIV": "https://arxiv.org/abs/2502.18044",
   "FIRSTINSTITUTE": "UniLu",
   "KEYWORD": "Application, Hierarchical, Real-Time, SLAM, Indoor, LiDAR, Navigation, Incremental",
-  "SITE": "",
-  "CODE": "",
-  "VIDEO": "",
+  "SITE": "https://snt-arg.github.io/lidar_situational_graphs/",
+  "CODE": "https://github.com/snt-arg/lidar_situational_graphs",
+  "VIDEO": "https://www.youtube.com/watch?v=wg0_VSo4iE8",
   "BIBTEX": "@article{bavle2025sgraphs2,\n  title = {S-Graphs 2.0 – A Hierarchical-Semantic Optimization and Loop Closure for SLAM},\n  author = {Bavle, Hriday and Sanchez-Lopez, Jose Luis and Shaheer, Muhammad and Civera, Javier and Voos, Holger},\n  journal = {IEEE Robotics and Automation Letters},\n  year = {2025}\n}"
 }

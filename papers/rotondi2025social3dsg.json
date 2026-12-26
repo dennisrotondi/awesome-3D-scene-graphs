@@ -7,8 +7,8 @@
   "ARXIV": "https://arxiv.org/abs/2509.24966",
   "FIRSTINSTITUTE": "KTH",
   "KEYWORD": "Application, Navigation, LLM, SUN, Indoor, Incremental, RGB-D, Open-Vocabulary, Humans",
-  "SITE": "",
-  "CODE": "",
+  "SITE": "https://social3dsg.github.io",
+  "CODE": "https://github.com/Ermanno-Bartoli/Social-3D-Scene-Graphs",
   "VIDEO": "",
   "BIBTEX": "@inproceedings{rotondi2025social3dsg,\n  title = {Social 3D Scene Graphs: Modeling Human Actions and Relations for Interactive Service Robots},\n  author = {Bartoli, Ermanno and Rotondi, Dennis and He, Buwei and Jensfelt, Patric and Arras, Kai O. and Leite, Iolanda},\n  booktitle = {IEEE/RSJ Intl. Conf. on Intelligent Robots and Systems (IROS)},\n  year = {2026}\n}"
 }

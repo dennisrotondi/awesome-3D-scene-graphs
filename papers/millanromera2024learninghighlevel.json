@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "UniLu",
   "KEYWORD": "Application, SLAM, LiDAR, Hierarchical, Navigation, Indoor",
   "SITE": "",
-  "CODE": "",
+  "CODE": "https://github.com/snt-arg/situational_graphs_reasoning",
   "VIDEO": "",
   "BIBTEX": "@inproceedings{millanromera2024learninghighlevel,\n  title = {Learning High-level Semantic-Relational Concepts for SLAM},\n  author = {Millan-Romera, Jose Andres and Bavle, Hriday and Shaheer, Muhammad and Oswald, Martin R. and Voos, Holger and Sanchez-Lopez, Jose Luis},\n  booktitle = {IEEE/RSJ Intl. Conf. on Intelligent Robots and Systems (IROS)},\n  year = {2024}\n}"
 }

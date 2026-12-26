@@ -7,7 +7,7 @@
   "ARXIV": "https://arxiv.org/abs/2609.19911",
   "FIRSTINSTITUTE": "HKUST",
   "KEYWORD": "Application, Outdoor, Open-Vocabulary, LLM, Pre-Built PCD",
-  "SITE": "",
+  "SITE": "https://shuaizhang69.github.io/CitySTAR_homepage/",
   "CODE": "",
   "VIDEO": "",
   "BIBTEX": "@inproceedings{zhang2026citystar,\n  title = {CitySTAR: Structured and Topology-Aware Reasoning for Open-Vocabulary Urban 3D Grounding},\n  author = {Zhang, Shuai and Hou, Hongye and Liu, Qinghe and Li, Zhuoxiao and Wu, Dongli and Ou, Jing and Liu, Yuan and Zhao, Wufan},\n  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},\n  year = {2026}\n}"

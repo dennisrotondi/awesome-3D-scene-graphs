@@ -9,6 +9,6 @@
   "KEYWORD": "Application, Hierarchical, Outdoor, LiDAR, SLAM, Navigation, Multi-Robot, Incremental",
   "SITE": "http://curb.cs.uni-freiburg.de/",
   "CODE": "https://github.com/robot-learning-freiburg/CURB-SG",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=qbzQNz7_i8c",
   "BIBTEX": "@inproceedings{greve2024collaborative,\n  title = {Collaborative Dynamic 3D Scene Graphs for Automated Driving},\n  author = {Greve, Elias and Büchner, Martin and Vödisch, Niclas and Burgard, Wolfram and Valada, Abhinav},\n  booktitle = {IEEE Intl. Conf. on Robotics and Automation (ICRA)},\n  year = {2024}\n}"
 }

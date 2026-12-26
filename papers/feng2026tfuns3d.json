@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "TU Delft",
   "KEYWORD": "Application, LLM, SUN, Indoor, Hierarchical, Pre-Built PCD, RGB-D, Open-Vocabulary",
   "SITE": "https://t-funs3d.github.io",
-  "CODE": "",
+  "CODE": "https://github.com/EdwardjkFeng/T-FunS3D",
   "VIDEO": "",
   "BIBTEX": "@inproceedings{feng2026tfuns3d,\n  title = {T-FunS3D: Task-Driven Hierarchical Open-Vocabulary 3D Functionality Segmentation},\n  author = {Feng, Jingkun and Sabzevari, Reza},\n  booktitle = {IEEE Intl. Conf. on Robotics and Automation (ICRA)},\n  year = {2026}\n}"
 }

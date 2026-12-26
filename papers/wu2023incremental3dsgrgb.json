@@ -7,8 +7,8 @@
   "ARXIV": "https://arxiv.org/abs/2305.02743",
   "FIRSTINSTITUTE": "TUM",
   "KEYWORD": "Incremental, Indoor",
-  "SITE": "",
-  "CODE": "",
-  "VIDEO": "",
+  "SITE": "https://shunchengwu.github.io/MonoSSG",
+  "CODE": "https://github.com/ShunChengWu/3DSSG",
+  "VIDEO": "https://www.youtube.com/watch?v=2uALwmw6WbU",
   "BIBTEX": "@inproceedings{wu2023incremental3dsgrgb,\n  title = {Incremental 3D Semantic Scene Graph Prediction from RGB Sequences},\n  author = {Wu, Shun-Cheng and Tateno, Keisuke and Navab, Nassir and Tombari, Federico},\n  booktitle = {IEEE Conf. on Computer Vision and Pattern Recognition (CVPR)},\n  year = {2023}\n}"
 }

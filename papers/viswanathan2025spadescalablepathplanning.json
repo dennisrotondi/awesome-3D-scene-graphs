@@ -7,8 +7,8 @@
   "ARXIV": "https://arxiv.org/abs/2505.19098",
   "FIRSTINSTITUTE": "LTU",
   "KEYWORD": "Application, Outdoor, Navigation, LiDAR, Hierarchical, Incremental, Short-Term Dynamics",
-  "SITE": "",
+  "SITE": "https://sites.google.com/view/spade-planner/home",
   "CODE": "",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=gpZ9in_rdxc",
   "BIBTEX": "@inproceedings{viswanathan2025spadescalablepathplanning,\n  title = {SPADE: Towards Scalable Path Planning Architecture on Actionable Multi-Domain 3D ScenE Graphs},\n  author = {Viswanathan, Vignesh Kottayam and Patel, Akash and Saucedo, Mario Alberto Valdes and Satpute, Sumeet and Kanellakis, Christoforos and Nikolakopoulos, George},\n  booktitle = {IEEE/RSJ Intl. Conf. on Intelligent Robots and Systems (IROS)},\n  year = {2025}\n}"
 }

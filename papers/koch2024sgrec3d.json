@@ -9,6 +9,6 @@
   "KEYWORD": "Indoor, Pre-Built PCD",
   "SITE": "https://kochsebastian.com/sgrec3d",
   "CODE": "",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=YB4n_vi0RoE",
   "BIBTEX": "@inproceedings{koch2024sgrec3d,\n  title = {SGRec3D: Self-Supervised 3D Scene Graph Learning via Object-Level Scene Reconstruction},\n  author = {Koch, Sebastian and Hermosilla, Pedro and Vaskevicius, Narunas and Colosi, Mirco and Ropinski, Timo},\n  booktitle = {IEEE/CVF Winter Conf. on Applications of Computer Vision (WACV)},\n  year = {2024}\n}"
 }

@@ -7,8 +7,8 @@
   "ARXIV": "https://arxiv.org/abs/2603.05642",
   "FIRSTINSTITUTE": "UniFreiburg",
   "KEYWORD": "Application, Navigation, LLM, Hierarchical, Indoor, RGB-D, Planning, Open-Vocabulary",
-  "SITE": "",
-  "CODE": "",
+  "SITE": "https://scout.cs.uni-freiburg.de/",
+  "CODE": "https://github.com/robot-learning-freiburg/scout",
   "VIDEO": "",
   "BIBTEX": "@misc{mahdi2026scout,\n  title = {Relational Semantic Reasoning on 3D Scene Graphs for Open World Interactive Object Search},\n  author = {Mahdi, Imen and Cassinelli, Matteo and Despinoy, Fabien and Welschehold, Tim and Valada, Abhinav},\n  archivePrefix = {arXiv preprint},\n  year = {2026}\n}"
 }
