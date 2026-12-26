@@ -1,0 +1,14 @@
+{
+  "TITLE": "IGV-RRT: Prior-Real-Time Observation Fusion for Active Object Search in Changing Environments",
+  "VENUE": "arXiv26",
+  "DATE": "2026/03/23",
+  "AUTHOR": "Wei Zhang, Ping Gong, Yujie Wang, Leilei Yao, Minghui Bai, Rongfeng Ye, Yinchuan Wang, Yachao Wang, Chen Sun, Chaoqun Wang",
+  "ABSTRACT": "Object Goal Navigation (ObjectNav) in temporally changing indoor environments is challenging because object relocation can invalidate historical scene knowledge. To address this issue, we propose a probabilistic planning framework that combines uncertainty-aware scene priors with online target relevance estimates derived from a Vision Language Model (VLM). The framework contains a dual-layer semantic mapping module and a real-time planner. The mapping module includes an Information Gain Map (IGM) built from a 3D scene graph (3DSG) during prior exploration to model object co-occurrence relations and provide global guidance on likely target regions. It also maintains a VLM score map (VLM-SM) that fuses confidence-weighted semantic observations into the map for local validation of the current scene. Based on these two cues, we develop a planner that jointly exploits information gain and semantic evidence for online decision making. The planner biases tree expansion toward semantically salient regions with high prior likelihood and strong online relevance (IGV-RRT), while preserving kinematic feasibility through gradient-based analysis. Simulation and real-world experiments demonstrate that the proposed method effectively mitigates the impact of object rearrangement, achieving higher search efficiency and success rates than representative baselines in complex indoor environments.",
+  "ARXIV": "https://arxiv.org/abs/2603.21887",
+  "FIRSTINSTITUTE": "Shandong University",
+  "KEYWORD": "Application, Navigation, Long-Term Dynamics, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{zhang2026igvrrt,\n  title = {IGV-RRT: Prior-Real-Time Observation Fusion for Active Object Search in Changing Environments},\n  author = {Zhang, Wei and Gong, Ping and Wang, Yujie and Yao, Leilei and Bai, Minghui and Ye, Rongfeng and Wang, Yinchuan and Wang, Yachao and Sun, Chen and Wang, Chaoqun},\n  year = {2026},\n  eprint = {2603.21887},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}
