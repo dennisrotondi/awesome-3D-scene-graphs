@@ -1,0 +1,14 @@
+{
+  "TITLE": "3D Scene Graph Alignment via Geometric-Consistent Correspondences",
+  "VENUE": "RAL26",
+  "DATE": "2026/07/09",
+  "AUTHOR": "Haobin Liang, Hailong Pei",
+  "ABSTRACT": "3D scene graphs provide a hierarchical representation of environments with rich semantic and geometric information. In this paper, we address the problem of aligning scene graphs based on overlapping observations. Given two independently constructed graphs, the goal is to identify corresponding nodes within overlapping regions and estimate a transformation for alignment. Inspired by the Maximum Common Subgraph (MCS) problem, we formulate alignment as the discovery of geometrically consistent node correspondences under a tolerance constraint. To this end, we propose a constraint-guided matching framework that leverages object-level attributes and geometric relationships. Triangle-based constraints are employed as minimal geometric structures to generate and verify matching hypotheses, which are incrementally expanded under geometric consistency. Experimental results on dataset, simulated and real-world data demonstrate accurate alignment and improved efficiency under partial overlap.",
+  "ARXIV": "https://doi.org/10.1109/lra.2026.3711831",
+  "FIRSTINSTITUTE": "SCUT",
+  "KEYWORD": "Application, SUN, Hierarchical, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@article{liang2026alignment,\n  title = {3D Scene Graph Alignment via Geometric-Consistent Correspondences},\n  author = {Liang, Haobin and Pei, Hailong},\n  journal = {IEEE Robotics and Automation Letters},\n  year = {2026}\n}"
+}
