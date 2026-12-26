@@ -1,0 +1,14 @@
+{
+  "TITLE": "ActiveStructure: Plane Scene Graph-Guided Active 3D Gaussian Splatting",
+  "VENUE": "ECCV26",
+  "DATE": "2026/09/11",
+  "AUTHOR": "Yingzhao Li, Yan Li, Yanjie Liu, Hanyu Zhou, Lijun Zhao, Gim Hee Lee",
+  "ABSTRACT": "Active 3D Gaussian Splatting methods select views using factorised per-pixel metrics, which cannot represent relationships between surfaces. Incompleteness that arises from unverified geometric relationships therefore goes undetected. We present ActiveStructure, which lifts information gain from pixels to scene-level relational topology through three innovations: (1) a Plane Scene Graph whose topological health, captured through node connectivity, edge completeness, and angular consistency, quantifies a form of structural completeness that no pixel-level criterion can reach; (2) a gain decomposition that splits the value of a viewpoint into a rendering-fidelity term and a structural-integrity term that can be optimised independently; (3) informational polarity reversal, which lets scaffold planes switch from exploration attractors to suppressors and provides state-driven phase control tied to structural objectives. Experiments on Replica and Matterport3D demonstrate state-of-the-art reconstruction accuracy and rendering quality.",
+  "ARXIV": "https://doi.org/10.1007/978-3-032-37393-9_24",
+  "FIRSTINSTITUTE": "HIT",
+  "KEYWORD": "Application, Active, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{li2026activestructure,\n  title = {ActiveStructure: Plane Scene Graph-Guided Active 3D Gaussian Splatting},\n  author = {Li, Yingzhao and Li, Yan and Liu, Yanjie and Zhou, Hanyu and Zhao, Lijun and Lee, Gim Hee},\n  booktitle = {European Conf. on Computer Vision (ECCV)},\n  year = {2026}\n}"
+}
