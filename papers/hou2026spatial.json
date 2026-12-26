@@ -1,0 +1,14 @@
+{
+  "TITLE": "Spatial Multimodal Knowledge-Driven 3D Scene Graph Prediction With Vision-Language Model",
+  "VENUE": "TCSVT26",
+  "DATE": "2026/02/12",
+  "AUTHOR": "Haoran Hou, Mingtao Feng, Zijie Wu, Yulan Guo, Yaonan Wang, Ajmal Mian",
+  "ABSTRACT": "In-depth understanding of 3D environments not only involves locating and recognizing individual objects but also requires inferring the relationships and interactions among them. However, most existing methods heavily rely on scene-specific contents, which leads to poor performance due to the noisy, cluttered, and partial nature of real-world 3D scenes. In this work, we find that the inherently hierarchical structures of 3D environments, derived from support relationships, aid in the automatic association of semantic and spatial arrangements of objects and provide rich geometric and topological information independent of specific scenarios. To this end, we propose a 3D scene graph generation model that leverages the hierarchical structures of 3D environments as spatial multimodal knowledge to enhance 3D scene graph generation. Specifically, we first devise a cross-modal tuning approach, where a visually-prompted vision language model is learned to infer the support relationships between objects in a low-resource way. Subsequently, we build a hierarchical visual graph and hierarchical symbolic knowledge graph using the fine-tuned vision language model to extract contextualized visual contents and relevant textual facts, respectively. Finally, we progressively accumulate 3D spatial multimodal knowledge about the hierarchical structures by correlating contextualized visual contents and textual facts using a novel graph reasoning network. In addition, to better evaluate the performance of 3D scene graph generation models, we propose a new benchmark 3DSSG-M by reorganizing the widely-used 3D scene graph generation dataset 3DSSG. This reorganization balances the predicate distribution of 3DSSG and reduces the influence of frequency bias. Extensive results and ablations attest to the effectiveness of the hierarchical structures in 3D environments and demonstrate the superiority of our proposed method over current state-of-the-art competitors.",
+  "ARXIV": "https://doi.org/10.1109/tcsvt.2026.3664122",
+  "FIRSTINSTITUTE": "Hunan University",
+  "KEYWORD": "SUN, LLM, Hierarchical, Dataset, Indoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@article{hou2026spatial,\n  title = {Spatial Multimodal Knowledge-Driven 3D Scene Graph Prediction With Vision-Language Model},\n  author = {Hou, Haoran and Feng, Mingtao and Wu, Zijie and Guo, Yulan and Wang, Yaonan and Mian, Ajmal},\n  journal = {IEEE Trans. on Circuits and Systems for Video Technology (TCSVT)},\n  year = {2026}\n}"
+}
