@@ -1,0 +1,14 @@
+{
+  "TITLE": "Pre-execution Feasibility Checking for Language-Guided Robotic Manipulation via 3D Scene Graph and Object Ontology",
+  "VENUE": "ICCAS26",
+  "DATE": "2026/10/27",
+  "AUTHOR": "Haryeong Kim, Taeyong Kuc",
+  "ABSTRACT": "Pre-execution reasoning about whether a robot can carry out a natural language command remains a central challenge in language-guided service robotics. Existing approaches predominantly rely on geometry-based grasp planning and overlook semantic object properties such as weight, fixedness, and spatial context, leading to repeated attempts at actions that the robot cannot physically perform. This paper presents a reasoning framework that combines 3D Scene Graph construction with Object Ontology Extraction to predict the affordance of each commanded action prior to execution. From RGB-D scans, per-object ontological representations are automatically constructed across three layers — Symbolic, Explicit, and Implicit — providing the semantic grounding required for affordance reasoning beyond geometric appearance. Lift feasibility is estimated by combining a category-level knowledge base with large language model commonsense inference; grasp feasibility is derived from point cloud geometry relative to gripper constraints; movability is obtained from an implicit ontological attribute; and reachability is verified through the manipulator's inverse kinematics. The extracted attributes and spatial relations are organized into a 3D Scene Graph that supports language-conditioned grounding of target objects, and a feasibility function F(o) jointly evaluates the four predicates to decide whether the commanded action should be executed. When any predicate is unmet, interpretable feedback is returned to the planning layer. Experiments in Isaac Sim using a wheeled mobile manipulator equipped with a UR5 arm show that the proposed reasoning layer reduces unnecessary execution attempts from 37.5% to 10.0% and improves task success rate from 60.0% to 85.0% over a geometry-only baseline.",
+  "ARXIV": "https://doi.org/10.23919/iccas71419.2026.11813649",
+  "FIRSTINSTITUTE": "SKKU",
+  "KEYWORD": "Application, Manipulation, Planning, LLM, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{kim2026preexecution,\n  title = {Pre-execution Feasibility Checking for Language-Guided Robotic Manipulation via 3D Scene Graph and Object Ontology},\n  author = {Kim, Haryeong and Kuc, Taeyong},\n  booktitle = {Intl. Conf. on Control, Automation and Systems (ICCAS)},\n  year = {2026}\n}"
+}
