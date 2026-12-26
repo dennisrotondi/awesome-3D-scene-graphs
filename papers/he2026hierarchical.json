@@ -1,0 +1,14 @@
+{
+  "TITLE": "Hierarchical Feature Alignment 3D Scene Graph for Dynamic Environment Navigation",
+  "VENUE": "ICME26",
+  "DATE": "2026/07/06",
+  "AUTHOR": "Songyang He, Shangqing Yang, Fuqing Duan, Ning An",
+  "ABSTRACT": "3D scene graph (3DSG) provides a lightweight and structured representation for robotic navigation. However, existing 3DSG methods encounter several challenges in dynamic environments, limiting their effectiveness for navigation. Insufficient robustness to motion interference causes dynamic objects to be misidentified as static nodes, affecting the construction of navigable space. Inadequate hierarchical scene representation results in a large search space, reducing the efficiency of large-scale navigation. Limited geometric–semantic consistency leads to unreliable language grounding and incorrect navigation target selection. To address these issues, we propose HFA-3DSG, a Hierarchical Feature Alignment 3D Scene Graph for dynamic environment navigation. First, Uncertainty Map Guided Dynamic Filtering is employed to remove dynamic objects and recover stable scenes. Second, Spatial Field-guided Scene Decomposition is introduced to enable reliable hierarchical partitioning. Finally, Pixel-ray Confidence Driven Feature Alignment achieves accurate object-level geometric-semantic consistency. By organizing multi-level scene elements into a hierarchical graph, HFA-3DSG enables robust navigation in dynamic environments. Experiments demonstrate state-of-the-art performance of our method in room segmentation, object-level semantics, and navigation tasks, along with strong robustness to dynamic environments.",
+  "ARXIV": "https://doi.org/10.1109/icme66108.2026.11790817",
+  "FIRSTINSTITUTE": "Beijing Normal University",
+  "KEYWORD": "Application, Navigation, Open-Vocabulary, Hierarchical, Short-Term Dynamics, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{he2026hierarchical,\n  title = {Hierarchical Feature Alignment 3D Scene Graph for Dynamic Environment Navigation},\n  author = {He, Songyang and Yang, Shangqing and Duan, Fuqing and An, Ning},\n  booktitle = {IEEE Intl. Conf. on Multimedia and Expo (ICME)},\n  year = {2026}\n}"
+}
