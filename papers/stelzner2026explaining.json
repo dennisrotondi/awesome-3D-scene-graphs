@@ -1,0 +1,14 @@
+{
+  "TITLE": "Explaining Knowledge Utilization in Heterogeneous GNNs for 3D Semantic Scene Graphs",
+  "VENUE": "ICTAI26",
+  "DATE": "2026/11/02",
+  "AUTHOR": "Tim Stelzner, Marian Renz, Felix Igelbrink, Martin Atzmueller",
+  "ABSTRACT": "3D Semantic Scene Graphs (3DSSGs) are an essential representation for embodied AI, effectively modeling environments by combining geometry, semantics, and relational information. Such 3DSSGs can be inferred using specialized heterogeneous Graph Neural Networks (Heterogeneous GNNs (H-GNNs)) by integrating complex, multi-modal sensory observations, which are increasingly augmented with external knowledge graphs (KGs) to improve relational reasoning. However, the black-box nature of these models obscures their internal decision-making processes, making it difficult to determine whether predictions genuinely rely on the integrated semantic priors or merely exploit sensor-data-based correlations. To address this transparency gap, we introduce a diagnostic evaluation framework for the systematic quantification of knowledge utilization in knowledge-augmented H-GNNs. We adapt existing Explainable AI (XAI) methods for heterogeneous graph structures and propose specialized metrics to quantify topological enrichment and semantic concept alignment. Our evaluation reveals a disconnect: without explicit architectural constraints, baseline models largely bypass the semantic structures of the Knowledge Graph (KG) in favor of learned, data-driven visual shortcuts. When we introduce architectural gating constraints to enforce semantic alignment, concept-level utilization drastically increases. Crucially, however, this enforcement triggers a substantial drop in relationship prediction performance. For the architecture and knowledge graph examined here, our findings question how effectively the integrated semantics are utilized, and they demonstrate that XAI can serve not only as a post-hoc descriptive tool but as a structural diagnostic instrument for examining symbolic knowledge integration in deep networks.",
+  "ARXIV": "https://arxiv.org/abs/2612.01472",
+  "FIRSTINSTITUTE": "Uni Osnabrück",
+  "KEYWORD": "SUN, Indoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "https://github.com/TimStelzner/xai-hgnn-3dssg",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{stelzner2026explaining,\n  title = {Explaining Knowledge Utilization in Heterogeneous GNNs for 3D Semantic Scene Graphs},\n  author = {Stelzner, Tim and Renz, Marian and Igelbrink, Felix and Atzmueller, Martin},\n  booktitle = {Intl. Conf. on Tools with Artificial Intelligence (ICTAI)},\n  year = {2026}\n}"
+}
