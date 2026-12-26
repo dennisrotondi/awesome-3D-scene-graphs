@@ -1,0 +1,14 @@
+{
+  "TITLE": "Interactive Open-Set Semantic Mapping with a 3D Scene Graph Backend",
+  "VENUE": "IJCAI26",
+  "DATE": "2026/08/15",
+  "AUTHOR": "Felix Igelbrink, Lennart Niecksch, Martin Günther, Marian Renz, Oscar Lima, Martin Atzmueller",
+  "ABSTRACT": "While Open-Set Semantic Mapping and 3D Semantic Scene Graphs (3DSSGs) have become established paradigms in robotic perception in recent years, most existing works are limited to small environments or sacrifice geometric detail and instance granularity for scalability. Deploying these systems at scale for large multi-room environments remains a major challenge due to the computational overhead of high-dimensional feature integration and the maintenance of the 3DSSG structure. In this paper, we demonstrate a modular mapping architecture that establishes 3D Semantic Scene Graphs (3DSSGs) as its foundational backend. Unlike approaches that generate scene graphs as a post-processing step, our system maintains the graph as the primary, incrementally updated knowledge representation. Our architecture is optimized for GPU-accelerated operations, enabling the dense representation of extensive environments containing thousands of unique object instances, supporting open-vocabulary queries via CLIP features without requiring any additional post-processing steps. In this live demonstration, we showcase our pipeline processing large-scale data from the Habitat Matterport 3D (HM3D) dataset as well as live data collected from a handheld device. Attendees will interact with the generated maps by performing real-time, open-set queries (e.g., “find the vintage wooden chair”) across complex, multi-story environments, highlights the system's capability to represent dynamic, human-aligned environmental understanding suitable for downstream robotic tasks.",
+  "ARXIV": "https://doi.org/10.24963/ijcai.2026/967",
+  "FIRSTINSTITUTE": "DFKI",
+  "KEYWORD": "SUN, Open-Vocabulary, Hierarchical, Incremental, Real-Time, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "https://www.youtube.com/watch?v=ZpUPamQJ18c",
+  "BIBTEX": "@inproceedings{igelbrink2026interactive,\n  title = {Interactive Open-Set Semantic Mapping with a 3D Scene Graph Backend},\n  author = {Igelbrink, Felix and Niecksch, Lennart and G{\\\"u}nther, Martin and Renz, Marian and Lima, Oscar and Atzmueller, Martin},\n  booktitle = {Intl. Joint Conf. on AI (IJCAI)},\n  year = {2026}\n}"
+}
