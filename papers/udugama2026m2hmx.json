@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "UT",
   "KEYWORD": "Indoor, Real-Time, SLAM",
   "SITE": "",
-  "CODE": "",
+  "CODE": "https://github.com/BavanthaU/m2h_mx",
   "VIDEO": "",
   "BIBTEX": "@misc{udugama2026m2hmx,\n  title = {M2H-MX: Multi-Task Semantic and Geometric Perception for Real-Time Monocular 3D Scene Graph Construction},\n  author = {Udugama, U. V. B. L. and Vosselman, George and Nex, Francesco},\n  year = {2026},\n  eprint = {2603.29236},\n  archivePrefix = {arXiv}\n}"
 }

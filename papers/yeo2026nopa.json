@@ -7,8 +7,8 @@
   "ARXIV": "https://arxiv.org/abs/2607.00529",
   "FIRSTINSTITUTE": "NUS",
   "KEYWORD": "Application, SUN, Indoor, Real-Time, Incremental, RGB-D",
-  "SITE": "",
-  "CODE": "",
-  "VIDEO": "",
+  "SITE": "https://qixun1.github.io/projects/nopa/",
+  "CODE": "https://github.com/qixun1/nopa",
+  "VIDEO": "https://www.youtube.com/watch?v=gNQIsWRMpWc",
   "BIBTEX": "@inproceedings{yeo2026nopa,\n  title = {NoPA: Non-Parametric Online 3D Scene Graph Generation},\n  author = {Yeo, Qi Xun and Lee, Seungjun and Li, Yan and Lee, Gim Hee},\n  booktitle = {European Conf. on Computer Vision (ECCV)},\n  year = {2026}\n}"
 }

@@ -9,6 +9,6 @@
   "KEYWORD": "LiDAR, Hierarchical, SLAM, Incremental, Real-Time, Indoor",
   "SITE": "https://snt-arg.github.io/s_graphs_docker/#v2",
   "CODE": "https://github.com/snt-arg/s_graphs_docker",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=p8vLZqaV_70",
   "BIBTEX": "@article{bavle2023sgraphs,\n  title = {S-Graphs+: Real-time Localization and Mapping leveraging Hierarchical Representations},\n  author = {Bavle, Hriday and Sanchez-Lopez, Jose Luis and Shaheer, Muhammad and Civera, Javier and Voos, Holger},\n  journal = {IEEE Robotics and Automation Letters},\n  year = {2023}\n}"
 }

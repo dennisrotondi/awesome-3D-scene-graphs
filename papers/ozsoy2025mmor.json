@@ -9,6 +9,6 @@
   "KEYWORD": "Application, Dataset, RGB-D, Indoor, Humans, SUN",
   "SITE": "https://egeozsoy.github.io/MM-OR/",
   "CODE": "https://github.com/egeozsoy/MM-OR",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=m9Xe2n7qz1k",
   "BIBTEX": "@inproceedings{ozsoy2025mmor,\n  title = {MM-OR: A Large Multimodal Operating Room Dataset for Semantic Understanding of High-Intensity Surgical Environments},\n  author = {{\\\"O}zsoy, Ege and Pellegrini, Chantal and Czempiel, Tobias and Tristram, Felix and Yuan, Kun and Bani-Harouni, David and Eck, Ulrich and Busam, Benjamin and Keicher, Matthias and Navab, Nassir},\n  booktitle = {IEEE Conf. on Computer Vision and Pattern Recognition (CVPR)},\n  pages = {19378--19389},\n  year = {2025}\n}"
 }

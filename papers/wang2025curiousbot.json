@@ -1,14 +1,14 @@
 {
   "TITLE": "CuriousBot: Interactive Mobile Exploration via Actionable 3D Relational Object Graph",
-  "VENUE": "RAL25",
+  "VENUE": "RAL26",
   "DATE": "2025/01/23",
   "AUTHOR": "Yixuan Wang, Leonor Fermoselle, Tarik Kelestemur, Jiuguang Wang, Yunzhu Li",
-  "ABSTRACT": "Mobile exploration is a longstanding challenge in robotics, yet current methods primarily focus on active perception instead of active interaction, limiting the robot's ability to interact with and fully explore its environment. Existing robotic exploration approaches via active interaction are often restricted to tabletop scenes, neglecting the unique challenges posed by mobile exploration, such as large exploration spaces, complex action spaces, and diverse object relations. In this work, we introduce a 3D relational object graph that encodes diverse object relations and enables exploration through active interaction. We develop a system based on this representation and evaluate it across diverse scenes. Our qualitative and quantitative results demonstrate the system's effectiveness and generalization capabilities, outperforming methods that rely solely on vision-language models (VLMs).",
+  "ABSTRACT": "Mobile exploration is a longstanding challenge in robotics, yet current methods primarily focus on active perception instead of active interaction, limiting the robot's ability to interact with and fully explore its environment. Existing robotic exploration approaches via active interaction are often restricted to tabletop scenes, neglecting the unique challenges posed by mobile exploration, such as large exploration spaces, complex action spaces, and diverse object relations. In this work, we introduce a 3D relational object graph that encodes diverse object relations and enables exploration through active interaction. We develop a system based on this representation and evaluate it across diverse scenes. Our qualitative and quantitative results demonstrate the system's effectiveness and generalization across object instances, relations, and scenes, outperforming methods solely relying on vision-language models (VLMs).",
   "ARXIV": "https://arxiv.org/abs/2501.13338",
   "FIRSTINSTITUTE": "Columbia",
   "KEYWORD": "Application, Active, RGB-D, Hierarchical, Manipulation, Incremental, Planning, Indoor",
   "SITE": "https://pages.rai-inst.com/curiousbot/",
   "CODE": "",
   "VIDEO": "https://youtube.com/watch?v=1fK9-OrSwpQ&feature=youtu.be",
-  "BIBTEX": "@article{wang2025curiousbot,\n  title = {CuriousBot: Interactive Mobile Exploration via Actionable 3D Relational Object Graph},\n  author = {Wang, Yixuan and Fermoselle, Leonor and Kelestemur, Tarik and Wang, Jiuguang and Li, Yunzhu},\n  journal = {IEEE Robotics and Automation Letters},\n  year = {2025}\n}"
+  "BIBTEX": "@article{wang2025curiousbot,\n  title = {CuriousBot: Interactive Mobile Exploration via Actionable 3D Relational Object Graph},\n  author = {Wang, Yixuan and Fermoselle, Leonor and Kelestemur, Tarik and Wang, Jiuguang and Li, Yunzhu},\n  journal = {IEEE Robotics and Automation Letters},\n  year = {2026}\n}"
 }

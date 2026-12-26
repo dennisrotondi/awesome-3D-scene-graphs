@@ -9,6 +9,6 @@
   "KEYWORD": "Application, Hierarchical, Indoor, SUN, Open-Vocabulary, RGB-D, Incremental, Real-Time",
   "SITE": "",
   "CODE": "https://github.com/MIT-SPARK/Clio",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=m-HJO10qhSQ",
   "BIBTEX": "@article{maggio2024clio,\n  title = {Clio: Real-time Task-Driven Open-Set 3D Scene Graphs},\n  author = {Maggio, Dominic and Chang, Yun and Hughes, Nathan and Trang, Matthew and Griffith, Dan and Dougherty, Carlyn and Cristofalo, Eric and Schmid, Lukas and Carlone, Luca},\n  journal = {IEEE Robotics and Automation Letters},\n  year = {2024}\n}"
 }

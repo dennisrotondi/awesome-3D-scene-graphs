@@ -9,6 +9,6 @@
   "KEYWORD": "Application, Compression, Indoor, Pre-Built PCD, SUN",
   "SITE": "https://scenegraphloc.github.io/",
   "CODE": "https://github.com/y9miao/VLSG",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=_7YPGsMrVcQ",
   "BIBTEX": "@inproceedings{miao2025scenegraphloc,\n  title = {SceneGraphLoc: Cross-Modal Coarse Visual Localization on 3D Scene Graphs},\n  author = {Miao, Yang and Engelmann, Francis and Vysotska, Olga and Tombari, Federico and Pollefeys, Marc and Baráth, Dániel Béla},\n  booktitle = {European Conf. on Computer Vision (ECCV)},\n  year = {2024}\n}"
 }

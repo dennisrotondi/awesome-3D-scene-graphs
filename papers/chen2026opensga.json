@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "TU Delft",
   "KEYWORD": "Application, SUN, Multi-Robot, Indoor, Dataset, Pre-Built PCD, Open-Vocabulary",
   "SITE": "https://autonomousrobots.nl/paper_websites/opensga",
-  "CODE": "",
-  "VIDEO": "",
+  "CODE": "https://github.com/tud-amr/ScanNet-SG",
+  "VIDEO": "https://www.youtube.com/watch?v=yG5Ln4kwh_M",
   "BIBTEX": "@misc{chen2026opensga,\n  title = {OpenSGA: Efficient 3D Scene Graph Alignment in the Open World},\n  author = {Chen, Gang and Barbas Laina, Sebasti{\\'a}n and Leutenegger, Stefan and Alonso-Mora, Javier},\n  year = {2026},\n  eprint = {2605.10484},\n  archivePrefix = {arXiv}\n}"
 }

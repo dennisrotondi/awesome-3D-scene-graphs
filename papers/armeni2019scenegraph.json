@@ -9,6 +9,6 @@
   "KEYWORD": "Indoor, Hierarchical, Dataset, RGB-D",
   "SITE": "https://3dscenegraph.stanford.edu/",
   "CODE": "https://github.com/StanfordVL/3DSceneGraph",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=qpke5F5T_Bk",
   "BIBTEX": "@inproceedings{armeni2019scenegraph,\n  title = {3D Scene Graph: A Structure for Unified Semantics, 3D Space, and Camera},\n  author = {Armeni, Iro and He, Zhi-Yang and Gwak, JunYoung and Zamir, Amir R. and Fischer, Martin and Malik, Jitendra and Savarese, Silvio},\n  booktitle = {Intl. Conf. on Computer Vision (ICCV)},\n  year = {2019}\n}"
 }

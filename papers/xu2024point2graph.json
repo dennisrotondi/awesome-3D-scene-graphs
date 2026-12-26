@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "UMich",
   "KEYWORD": "Application, Pre-Built PCD, Hierarchical, Indoor, Open-Vocabulary, Navigation",
   "SITE": "https://point2graph.github.io/",
-  "CODE": "",
-  "VIDEO": "",
+  "CODE": "https://github.com/zimingluo/Point2Graph",
+  "VIDEO": "https://www.youtube.com/watch?v=11tUbw0vaI0",
   "BIBTEX": "@inproceedings{xu2024point2graph,\n  title = {Point2Graph: An End-to-end Point Cloud-based 3D Open-Vocabulary Scene Graph for Robot Navigation},\n  author = {Xu, Yifan and Luo, Ziming and Wang, Qianwei and Kamat, Vineet and Menassa, Carol},\n  booktitle = {IEEE Intl. Conf. on Robotics and Automation (ICRA)},\n  year = {2025}\n}"
 }

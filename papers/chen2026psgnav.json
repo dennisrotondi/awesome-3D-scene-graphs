@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "HKUST",
   "KEYWORD": "Active, Application, Navigation, LLM, SUN, Indoor, Incremental, Open-Vocabulary, RGB-D",
   "SITE": "https://psg-nav.github.io/",
-  "CODE": "",
+  "CODE": "https://github.com/Chenrf1121/psg-nav",
   "VIDEO": "",
   "BIBTEX": "@inproceedings{chen2026psgnav,\n  title = {PSG-Nav: Probabilistic Scene Graph Navigation via Multiverse Decision Making},\n  author = {Chen, Rufeng and Chang, Yue and Tang, Xiaqiang and Chen, Hechang and Xie, Sihong},\n  booktitle = {Intl. Conf. on Machine Learning (ICML)},\n  year = {2026}\n}"
 }

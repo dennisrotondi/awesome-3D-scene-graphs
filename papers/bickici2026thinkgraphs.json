@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "UniStuttgart",
   "KEYWORD": "Application, SUN, Indoor, Open-Vocabulary, Incremental, LLM, RGB-D",
   "SITE": "https://denizbickici.github.io/thinkgraphs/",
-  "CODE": "",
+  "CODE": "https://github.com/denizbickici/ThinkGraphs",
   "VIDEO": "",
   "BIBTEX": "@inproceedings{bickici2026thinkgraphs,\n  title = {Think While You Map: Asynchronous Vision-Language Agents for Incremental 3D Scene Graphs},\n  author = {Bickici, Deniz and Pabst, Michael and Mori, Shohei and Schmalstieg, Dieter},\n  booktitle = {European Conf. on Computer Vision (ECCV)},\n  year = {2026}\n}"
 }

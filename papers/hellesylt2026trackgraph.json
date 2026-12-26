@@ -7,8 +7,8 @@
   "ARXIV": "https://arxiv.org/abs/2609.31005",
   "FIRSTINSTITUTE": "NTNU",
   "KEYWORD": "Application, Open-Vocabulary, SUN, Indoor, Hierarchical, Incremental, Real-Time, RGB-D",
-  "SITE": "",
-  "CODE": "",
-  "VIDEO": "",
+  "SITE": "https://ntnu-arl.github.io/trackgraph-site/",
+  "CODE": "https://github.com/ntnu-arl/trackgraph",
+  "VIDEO": "https://www.youtube.com/watch?v=cfQyDyOGiNU",
   "BIBTEX": "@misc{hellesylt2026trackgraph,\n  title = {TrackGraph: Online Open-Vocabulary 3D Scene Graphs via Image-Space Tracking},\n  author = {Hellesylt, Peder Borge and Gassol Puigjaner, Albert and Alexis, Kostas and Stahl, Annette},\n  year = {2026},\n  eprint = {2609.31005},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CV}\n}"
 }

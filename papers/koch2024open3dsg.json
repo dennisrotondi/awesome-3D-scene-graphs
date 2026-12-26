@@ -9,6 +9,6 @@
   "KEYWORD": "Application, Open-Vocabulary, Indoor, LLM, Pre-Built PCD",
   "SITE": "https://kochsebastian.com/open3dsg",
   "CODE": "https://github.com/boschresearch/Open3DSG",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=1DL8R_ZfpLw",
   "BIBTEX": "@inproceedings{koch2024open3dsg,\n  title = {Open3DSG: Open-Vocabulary 3D Scene Graphs from Point Clouds with Queryable Objects and Open-Set Relationships},\n  author = {Koch, Sebastian and Vaskevicius, Narunas and Colosi, Mirco and Hermosilla, Pedro and Ropinski, Timo},\n  booktitle = {IEEE Conf. on Computer Vision and Pattern Recognition (CVPR)},\n  year = {2024}\n}"
 }

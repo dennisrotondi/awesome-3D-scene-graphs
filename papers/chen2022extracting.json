@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "MIT",
   "KEYWORD": "Application, Indoor, LLM, SUN",
   "SITE": "",
-  "CODE": "",
+  "CODE": "https://github.com/MIT-SPARK/llm_scene_understanding",
   "VIDEO": "",
   "BIBTEX": "@misc{chen2022extracting,\n  title = {Extracting Zero-shot Common Sense from Large Language Models for Robot 3D Scene Understanding},\n  author = {Chen, William and Hu, Siyi and Talak, Rajat and Carlone, Luca},\n  archivePrefix = {arXiv preprint},\n  year = {2022}\n}"
 }

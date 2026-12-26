@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "Harvard",
   "KEYWORD": "Application, Manipulation, Policy, LLM, RGB-D, Indoor, Planning",
   "SITE": "https://computationalrobotics.seas.harvard.edu/SkillComposition/",
-  "CODE": "",
+  "CODE": "https://github.com/han20192019/skill-composition-code",
   "VIDEO": "",
   "BIBTEX": "@inproceedings{qi2025composebyfocus,\n  title = {Compose by Focus: Scene Graph-based Atomic Skills},\n  author = {Qi, Han and Chen, Changhe and Yang, Heng},\n  booktitle = {IEEE Intl. Conf. on Robotics and Automation (ICRA)},\n  year = {2026}\n}"
 }

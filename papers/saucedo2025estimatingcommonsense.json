@@ -9,6 +9,6 @@
   "KEYWORD": "Application, LLM, Dataset, Hierarchical, Indoor, SUN",
   "SITE": "",
   "CODE": "",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=f0tqtPVFZ2A",
   "BIBTEX": "@inproceedings{saucedo2025estimatingcommonsense,\n  title = {Estimating Commonsense Scene Composition on Belief Scene Graphs},\n  author = {Saucedo, Mario A.V. and Viswanathan, Vignesh Kottayam and Kanellakis, Christoforos and Nikolakopoulos, George},\n  booktitle = {IEEE Intl. Conf. on Robotics and Automation (ICRA)},\n  year = {2025}\n}"
 }

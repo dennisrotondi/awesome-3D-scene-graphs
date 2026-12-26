@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "Uni Bremen",
   "KEYWORD": "Application, Indoor, Planning",
   "SITE": "",
-  "CODE": "",
+  "CODE": "https://github.com/Multiverse-Framework/Multiverse-Docker/tree/IROS-2025",
   "VIDEO": "",
   "BIBTEX": "@inproceedings{nguyen2025generatingactionable,\n  title = {Generating Actionable Robot Knowledge Bases by Combining 3D Scene Graphs with Robot Ontologies},\n  author = {Nguyen, Giang and Pomarlan, Mihai and Jongebloed, Sascha and Leusmann, Nils and Vu, Minh Nhat and Beetz, Michael},\n  booktitle = {IEEE/RSJ Intl. Conf. on Intelligent Robots and Systems (IROS)},\n  year = {2025}\n}"
 }

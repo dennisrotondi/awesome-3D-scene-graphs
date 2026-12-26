@@ -9,6 +9,6 @@
   "KEYWORD": "LiDAR, RGB-D, Hierarchical, Compression, Incremental",
   "SITE": "",
   "CODE": "",
-  "VIDEO": "",
+  "VIDEO": "https://www.youtube.com/watch?v=8FPta-rKkY0",
   "BIBTEX": "@inproceedings{longo2025pixelstograph,\n  title = {Pixels-to-Graph: Real-time Integration of Building Information Models and Scene Graphs for Semantic-Geometric Human-Robot Understanding},\n  author = {Longo, Antonello and Chung, Chanyoung and Palieri, Matteo and Kim, Sung-Kyun and Agha, Ali and Guaragnella, Cataldo and Khattak, Shehryar},\n  booktitle = {Intl. Conf. on Automation Science and Engineering (CASE)},\n  year = {2025}\n}"
 }

@@ -8,7 +8,7 @@
   "FIRSTINSTITUTE": "GIST",
   "KEYWORD": "Application, Open-Vocabulary, SUN, LLM, Manipulation, Indoor, Dataset",
   "SITE": "https://k2room.github.io/OP3DSG/",
-  "CODE": "",
-  "VIDEO": "",
+  "CODE": "https://github.com/AutoCompSysLab/OP3DSG",
+  "VIDEO": "https://www.youtube.com/watch?v=f0K2ZkiqRgs",
   "BIBTEX": "@inproceedings{kim2026op3dsg,\n  title = {OP3DSG: Open-Vocabulary Part-Aware 3D Scene Graph Generation for Real-World Environments},\n  author = {Kim, Yirum and Kim, Ue-Hwan},\n  booktitle = {European Conf. on Computer Vision (ECCV)},\n  year = {2026}\n}"
 }
