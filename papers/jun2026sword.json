@@ -1,0 +1,14 @@
+{
+  "TITLE": "SWORD: Scene-Grounded Wasserstein Object-Relation Distance for 3D Scene Graph Prediction",
+  "VENUE": "CIKM26",
+  "DATE": "2026/10/13",
+  "AUTHOR": "U-Chae Jun, Jaeeun Ko, Yoonhyuk Choi, Jiwoo Kang",
+  "ABSTRACT": "3D scene graph prediction is commonly optimized with object-node and relation-edge classification losses. These objectives encourage exact object and relation label recovery, but they do not directly optimize semantic proximity to the ground-truth scene graph: two wrong graphs can receive comparable penalties even when one is much closer in object roles and relation contexts. A direct graph-distance loss is difficult in general, since graph matching and graph edit distance require correspondence search and edit-cost design. Our key observation is that prior supervised 3D scene graph prediction protocols are conducted on fixed object-node indices and supervised edge slots. This can turn a scene graph comparison into a well-defined aligned graph-distance problem. To this end, we propose SWORD, a Scene-Grounded Wasserstein Object-Relation Distance that builds block-normalized object and relation ground distance metrics from training scene graph annotations through a deterministic base-to-context order, without external semantic priors. SWORD lifts these metrics to Wasserstein distances over aligned node and null-augmented edge marginals, providing semantic graph-distance supervision beyond exact-label penalties while preserving the ground-truth graph as the unique zero-distance solution in aligned marginal probability space. We prove that SWORD is a strict metric on aligned marginal probabilistic scene graphs, preserves scene-graph-grounded substitution ordering, controls additive graph-grounded semantic observables, and yields a surrogate upper-bounding decoded semantic error.",
+  "ARXIV": "https://arxiv.org/abs/2610.17692",
+  "FIRSTINSTITUTE": "Sookmyung Women's University",
+  "KEYWORD": "SUN, Indoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{jun2026sword,\n  title = {SWORD: Scene-Grounded Wasserstein Object-Relation Distance for 3D Scene Graph Prediction},\n  author = {Jun, U-Chae and Ko, Jaeeun and Choi, Yoonhyuk and Kang, Jiwoo},\n  booktitle = {ACM Intl. Conf. on Information and Knowledge Management (CIKM)},\n  year = {2026}\n}"
+}
