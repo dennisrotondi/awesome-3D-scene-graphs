@@ -1,0 +1,14 @@
+{
+  "TITLE": "GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling",
+  "VENUE": "arXiv26",
+  "DATE": "2026/12/08",
+  "AUTHOR": "Xin Long, Yue Cao, Ziyue Zhang, Guanqiu Guo, Chuan Yan, Haojia Gao, Zhuo Zou, Xueqian Wang, Bokui Chen",
+  "ABSTRACT": "Many manipulation tasks depend on things the robot can no longer see, such as how many blocks are already inside an opaque bin, which cube was highlighted a moment ago, or whether an object was moved by the robot or by a person. Vision-language-action policies act on what is currently in view and fail once the view no longer tells the whole story, and existing memories kept as text, keyframes, or predicted images make it hard to tell whether the next step has actually been completed. We present GraphGit, a manipulation system that remembers the scene as a versioned scene graph, in which every change is recorded as a typed commit together with the agent that caused it. A world model reads this history and predicts the next change the task requires. The prediction is turned into a grounded subgoal for a vision-language-action executor, and because it is written in the same form as the graph's own records, the system confirms its completion by comparing it with later observations instead of training a separate verifier. In simulation on the memory tasks of the RoboMME benchmark and on a real Piper X arm, GraphGit clearly outperforms a memoryless π0.5 policy in counting, object permanence, and telling the robot's own actions from a person's, and the full history of changes proves far more useful than a snapshot of the current graph. These results suggest that recording what has changed, rather than only what currently is, gives robots a memory that is both useful for planning and directly checkable.",
+  "ARXIV": "https://arxiv.org/abs/2612.13192",
+  "FIRSTINSTITUTE": "THU",
+  "KEYWORD": "Application, Manipulation, Planning, Policy, Short-Term Dynamics, Incremental, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{long2026graphgit,\n  title = {GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling},\n  author = {Long, Xin and Cao, Yue and Zhang, Ziyue and Guo, Guanqiu and Yan, Chuan and Gao, Haojia and Zou, Zhuo and Wang, Xueqian and Chen, Bokui},\n  year = {2026},\n  eprint = {2612.13192},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}
