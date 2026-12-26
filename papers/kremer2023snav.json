@@ -1,0 +1,14 @@
+{
+  "TITLE": "S-Nav: Semantic-Geometric Planning for Mobile Robots",
+  "VENUE": "arXiv23",
+  "DATE": "2023/07/04",
+  "AUTHOR": "Paul Kremer, Hriday Bavle, Jose Luis Sanchez-Lopez, Holger Voos",
+  "ABSTRACT": "Path planning is a basic capability of autonomous mobile robots. Former approaches in path planning exploit only the given geometric information from the environment without leveraging the inherent semantics within the environment. The recently presented S-Graphs constructs 3D situational graphs incorporating geometric, semantic, and relational aspects between the elements to improve the overall scene understanding and the localization of the robot. But these works do not exploit the underlying semantic graphs for improving the path planning for mobile robots. To that aim, in this paper, we present S-Nav a novel semantic-geometric path planner for mobile robots. It leverages S-Graphs to enable fast and robust hierarchical high-level planning in complex indoor environments. The hierarchical architecture of S-Nav adds a novel semantic search on top of a traditional geometric planner as well as precise map reconstruction from S-Graphs to improve planning speed, robustness, and path quality. We demonstrate improved results of S-Nav in a synthetic environment.",
+  "ARXIV": "https://arxiv.org/abs/2307.01613",
+  "FIRSTINSTITUTE": "UniLu",
+  "KEYWORD": "Application, Navigation, Planning, Hierarchical, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{kremer2023snav,\n  title = {S-Nav: Semantic-Geometric Planning for Mobile Robots},\n  author = {Kremer, Paul and Bavle, Hriday and Sanchez-Lopez, Jose Luis and Voos, Holger},\n  year = {2023},\n  eprint = {2307.01613},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}
