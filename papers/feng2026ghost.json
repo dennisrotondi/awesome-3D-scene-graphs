@@ -1,0 +1,14 @@
+{
+  "TITLE": "GHOST: Geometry-Constrained Hybrid Diffusion for Open-Vocabulary 3D Scene Graph Generation",
+  "VENUE": "ACMMM26",
+  "DATE": "2026/10/12",
+  "AUTHOR": "Changqun Feng, Wangxiandi Yin, Xin Hu, Ruiting Dai, Feiyang Yang, Jielei Wang, Tao He",
+  "ABSTRACT": "3D scene graph generation requires understanding both object semantics and metric spatial relations. However, existing open-vocabulary methods often struggle with spatial predicates because language similarity reflects semantic co-occurrence rather than explicit geometry. We propose GHOST, a Geometry-constrained Hybrid diffusion framework for Open-vocabulary 3D Scene graph generaTion. GHOST jointly models continuous node geometry and discrete edge predicates, following a geometry-to-constraint-to-predicate denoising process to ensure geometrically consistent relation prediction. It introduces language-grounded constraint induction, which maps predicate embeddings to differentiable geometric constraints that guide both layout refinement and predicate reweighting. A Geometry-Topology Collaborative Denoiser further couples node and edge reasoning through noise-adaptive interaction and orientation-aware modeling. Experiments on 3DSSG demonstrate state-of-the-art performance in both closed-set and open-vocabulary settings, including over 17-point gains over RelationField on spatial predicates.",
+  "ARXIV": "https://arxiv.org/abs/2610.16455",
+  "FIRSTINSTITUTE": "UESTC",
+  "KEYWORD": "SUN, LLM, Open-Vocabulary, Indoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{feng2026ghost,\n  title = {GHOST: Geometry-Constrained Hybrid Diffusion for Open-Vocabulary 3D Scene Graph Generation},\n  author = {Feng, Changqun and Yin, Wangxiandi and Hu, Xin and Dai, Ruiting and Yang, Feiyang and Wang, Jielei and He, Tao},\n  booktitle = {ACM Intl. Conf. on Multimedia (ACM MM)},\n  year = {2026}\n}"
+}
