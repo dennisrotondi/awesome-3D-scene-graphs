@@ -1,0 +1,14 @@
+{
+  "TITLE": "VLSplat: Vision-Language Guided Object-Centric 3D Gaussian Splatting via Scene Graph",
+  "VENUE": "NeurIPS26",
+  "DATE": "2026/11/01",
+  "AUTHOR": "Yuntae Jeon, Younho Jeon, Sujin Jin, Sungho Jo, Seunghee Park",
+  "ABSTRACT": "Learning semantic representations for 3D Gaussian Splatting has recently emerged as a promising direction for 3D scene understanding. However, existing 2D-to-3D semantic lifting approaches rely primarily on 2D segmentation supervision and lack object-level priors, causing the learned representation to be driven by local mask evidence rather than holistic object structure. In this paper, we present VLSplat, a vision-language guided approach for object-centric semantic lifting in 3D Gaussian Splatting. Our method augments mask-based lifting with object-level semantic priors derived from vision-language models and refines Gaussian representations using an object-group scene graph. The refinement is performed through two language-guided modules: intra-group refinement suppresses semantic noise within object groups, while inter-group acquisition expands object support regions by incorporating structurally relevant candidates from neighboring groups. Extensive experiments on indoor scene datasets demonstrate that VLSplat improves the semantic consistency and structural completeness of object-level categories. Our code and models are available at https://vlsplat.github.io/.",
+  "ARXIV": "https://arxiv.org/abs/2611.01939",
+  "FIRSTINSTITUTE": "SKKU",
+  "KEYWORD": "SUN, LLM, Open-Vocabulary, Indoor",
+  "SITE": "https://vlsplat.github.io/",
+  "CODE": "https://github.com/yuntaeJ/VLSplat",
+  "VIDEO": "https://www.youtube.com/watch?v=nFQ1EWjfIZo",
+  "BIBTEX": "@inproceedings{jeon2026vlsplat,\n  title = {VLSplat: Vision-Language Guided Object-Centric 3D Gaussian Splatting via Scene Graph},\n  author = {Jeon, Yuntae and Jeon, Younho and Jin, Sujin and Jo, Sungho and Park, Seunghee},\n  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},\n  year = {2026}\n}"
+}
