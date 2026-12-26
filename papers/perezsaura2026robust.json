@@ -1,0 +1,14 @@
+{
+  "TITLE": "Robust Graph Matching through Semantic Relationship Generation for SLAM",
+  "VENUE": "arXiv26",
+  "DATE": "2026/04/28",
+  "AUTHOR": "David Perez-Saura, Jose Andres Millan-Romera, Miguel Fernandez-Cortizas, Holger Voos, Pascual Campoy, Jose Luis Sanchez-Lopez",
+  "ABSTRACT": "Graph-based representations such as Scene Graphs enable localization in structured indoor environments by matching a locally observed graph, constructed from sensor data, to a prior map. This process is particularly challenging in environments with repetitive or symmetric layouts, where structural cues alone are often insufficient to resolve ambiguities. We propose a semantic-enhanced graph matching approach that explicitly models relations between detected objects and structural elements, such as rooms and wall planes. Objects are detected from RGB-D data and integrated into the graph, and their relations to structural elements are exploited to filter candidate correspondences prior to geometric verification, significantly reducing ambiguity and search complexity. The proposed method is integrated within the iS-Graphs framework and evaluated in synthetic and simulated environments. Results show that semantic relations significantly reduce the number of candidate matches, improve computational efficiency, and enable faster convergence, particularly in symmetric scenarios where purely geometric approaches fail.",
+  "ARXIV": "https://arxiv.org/abs/2604.25404",
+  "FIRSTINSTITUTE": "UniLu",
+  "KEYWORD": "SLAM, Hierarchical, Indoor, RGB-D",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{perezsaura2026robust,\n  title = {Robust Graph Matching through Semantic Relationship Generation for SLAM},\n  author = {Perez-Saura, David and Millan-Romera, Jose Andres and Fernandez-Cortizas, Miguel and Voos, Holger and Campoy, Pascual and Sanchez-Lopez, Jose Luis},\n  year = {2026},\n  eprint = {2604.25404},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}
