@@ -1,0 +1,14 @@
+{
+  "TITLE": "3D Scene Graph Guided Vision-Language Pre-training",
+  "VENUE": "arXiv24",
+  "DATE": "2024/11/27",
+  "AUTHOR": "Hao Liu, Yanni Ma, Yan Liu, Haihong Xiao, Ying He",
+  "ABSTRACT": "3D vision-language (VL) reasoning has gained significant attention due to its potential to bridge the 3D physical world with natural language descriptions. Existing approaches typically follow task-specific, highly specialized paradigms. Therefore, these methods focus on a limited range of reasoning sub-tasks and rely heavily on the hand-crafted modules and auxiliary losses. This highlights the need for a simpler, unified and general-purpose model. In this paper, we leverage the inherent connection between 3D scene graphs and natural language, proposing a 3D scene graph-guided vision-language pre-training (VLP) framework. Our approach utilizes modality encoders, graph convolutional layers and cross-attention layers to learn universal representations that adapt to a variety of 3D VL reasoning tasks, thereby eliminating the need for task-specific designs. The pre-training objectives include: 1) Scene graph-guided contrastive learning, which leverages the strong correlation between 3D scene graphs and natural language to align 3D objects with textual features at various fine-grained levels; and 2) Masked modality learning, which uses cross-modality information to reconstruct masked words and 3D objects. Instead of directly reconstructing the 3D point clouds of masked objects, we use position clues to predict their semantic categories. Extensive experiments demonstrate that our pre-training model, when fine-tuned on several downstream tasks, achieves performance comparable to or better than existing methods in tasks such as 3D visual grounding, 3D dense captioning, and 3D question answering.",
+  "ARXIV": "https://arxiv.org/abs/2411.18666",
+  "FIRSTINSTITUTE": "NTU",
+  "KEYWORD": "Application, SUN, Indoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{liu2024sceneguided,\n  title = {3D Scene Graph Guided Vision-Language Pre-training},\n  author = {Liu, Hao and Ma, Yanni and Liu, Yan and Xiao, Haihong and He, Ying},\n  year = {2024},\n  eprint = {2411.18666},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CV}\n}"
+}
