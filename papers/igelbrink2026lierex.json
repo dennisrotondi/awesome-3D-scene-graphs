@@ -1,0 +1,14 @@
+{
+  "TITLE": "LIEREx: Language-Image Embeddings for Robotic Exploration",
+  "VENUE": "KI26",
+  "DATE": "2026/01/30",
+  "AUTHOR": "Felix Igelbrink, Lennart Niecksch, Marian Renz, Martin Günther, Martin Atzmueller",
+  "ABSTRACT": "Semantic maps allow a robot to reason about its surroundings to fulfill tasks such as navigating known environments, finding specific objects, and exploring unmapped areas. Traditional mapping approaches provide accurate geometric representations but are often constrained by pre-designed symbolic vocabularies. The reliance on fixed object classes makes it impractical to handle out-of-distribution knowledge not defined at design time. Recent advances in Vision-Language Foundation Models, such as CLIP, enable open-set mapping, where objects are encoded as high-dimensional embeddings rather than fixed labels. In LIEREx, we integrate these VLFMs with established 3D Semantic Scene Graphs to enable target-directed exploration by an autonomous agent in partially unknown environments.",
+  "ARXIV": "https://arxiv.org/abs/2602.01930",
+  "FIRSTINSTITUTE": "DFKI",
+  "KEYWORD": "Application, Navigation, Active, Open-Vocabulary, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@article{igelbrink2026lierex,\n  title = {LIEREx: Language-Image Embeddings for Robotic Exploration},\n  author = {Igelbrink, Felix and Niecksch, Lennart and Renz, Marian and G{\\\"u}nther, Martin and Atzmueller, Martin},\n  journal = {KI - Kuenstliche Intelligenz},\n  year = {2026}\n}"
+}
