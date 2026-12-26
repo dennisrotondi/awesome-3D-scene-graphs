@@ -1,0 +1,14 @@
+{
+  "TITLE": "Learning-Based Hierarchical Scene Graph Matching for Robot Localization Leveraging Prior Maps",
+  "VENUE": "arXiv26",
+  "DATE": "2026/04/30",
+  "AUTHOR": "Nimrod Millenium Ndulue, Jose Andres Millan-Romera, Matteo Giorgi, Holger Voos, Jose Luis Sanchez-Lopez",
+  "ABSTRACT": "Accurate localization is a fundamental requirement for autonomous robots operating in indoor environments. Scene graphs encode the spatial structure of an environment as a hierarchy of semantic entities and their relationships, and can be constructed both online from robot sensor data and offline from architectural priors such as Building Information Models (BIM). Matching these two complementary representations enables drift correction in SLAM by grounding robot observations against a known structural prior. However, establishing reliable node-to-node correspondences between them remains an open challenge: existing combinatorial methods are prohibitively expensive at scale, and prior learned approaches address only flat graph matching, ignoring the multi-level semantic structure present in both representations. Here we present a learned, end-to-end differentiable pipeline that augments both graphs with semantically motivated edge types encoding intra- and inter- level relationships, explicitly exploiting this hierarchy to enable simultaneous matching from high-level room concepts down to low-level wall surfaces. Trained exclusively on floor plans, the proposed method outperforms the combinatorial baseline in F1 on real LiDAR environments while running an order of magnitude faster, demonstrating viable zero-shot generalization for BIM-assisted robot localization.",
+  "ARXIV": "https://arxiv.org/abs/2604.27821",
+  "FIRSTINSTITUTE": "UniLu",
+  "KEYWORD": "SLAM, Hierarchical, Indoor, LiDAR",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{ndulue2026hierarchical,\n  title = {Learning-Based Hierarchical Scene Graph Matching for Robot Localization Leveraging Prior Maps},\n  author = {Ndulue, Nimrod Millenium and Millan-Romera, Jose Andres and Giorgi, Matteo and Voos, Holger and Sanchez-Lopez, Jose Luis},\n  year = {2026},\n  eprint = {2604.27821},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}
