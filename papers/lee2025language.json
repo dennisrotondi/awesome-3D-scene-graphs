@@ -1,0 +1,14 @@
+{
+  "TITLE": "Language-Guided Semantic Alignment for Point Cloud-Based 3D Scene Graph Generation",
+  "VENUE": "ICEIC25",
+  "DATE": "2025/01/19",
+  "AUTHOR": "Suhyeon Lee, Jinwoo Jeong, Taehyun Jeong, Sungjei Kim",
+  "ABSTRACT": "In this paper, we propose a novel model called LAP, Language-guided semantic Alignment for Point cloud-based 3D semantic scene graph generation. Point cloud-based 3D scene graph generation is the task of predicting the category of each instance present in a 3D point cloud scene and the relationships between them. Our model leverages text embeddings for objects, predicates, and triplets during network training, enabling the network to generate reliable semantic scene graphs. To this end, we introduce three loss functions that leverage text embeddings to semantically align the features for scene graph prediction. Comparative experiments with previous methods on the 3DSSG dataset demonstrate the effectiveness of the LAP model.",
+  "ARXIV": "https://doi.org/10.1109/iceic64972.2025.10879649",
+  "FIRSTINSTITUTE": "KETI",
+  "KEYWORD": "Indoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{lee2025language,\n  title = {Language-Guided Semantic Alignment for Point Cloud-Based 3D Scene Graph Generation},\n  author = {Lee, Suhyeon and Jeong, Jinwoo and Jeong, Taehyun and Kim, Sungjei},\n  booktitle = {Intl. Conf. on Electronics, Information, and Communication (ICEIC)},\n  year = {2025}\n}"
+}
