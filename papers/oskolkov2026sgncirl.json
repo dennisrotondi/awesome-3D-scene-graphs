@@ -1,0 +1,14 @@
+{
+  "TITLE": "SGN-CIRL: Scene Graph-Based Navigation with Curriculum, Imitation, and Reinforcement Learning",
+  "VENUE": "OMNN26",
+  "DATE": "2025/06/04",
+  "AUTHOR": "Nikita Oskolkov, Huzhenyu Zhang, Dmitry Makarov, Dmitry Yudin, Aleksandr Panov",
+  "ABSTRACT": "The 3D scene graph models spatial relationships between objects, enabling the agent to efficiently navigate in a partially observable environment and predict the location of the target object. This paper proposes an original framework named SGN-CIRL (3D Scene Graph-Based Reinforcement Learning Navigation) for mapless reinforcement learning-based robot navigation with learnable representation of open-vocabulary 3D scene graph. To accelerate and stabilize the training of reinforcement learning-based algorithms, the framework also employs imitation learning and curriculum learning. The first one enables the agent to learn from demonstrations, while the second one structures the training process by gradually increasing task complexity from simple to more advanced scenarios. Numerical experiments conducted in the Isaac Sim environment showed that using a 3D scene graph for reinforcement learning significantly increased the success rate in difficult navigation cases. The code is open-sourced and available at: https://github.com/Xisonik/Aloha_graph.",
+  "ARXIV": "https://arxiv.org/abs/2506.04505",
+  "FIRSTINSTITUTE": "MIPT",
+  "KEYWORD": "Application, Navigation, Policy, Open-Vocabulary, Indoor",
+  "SITE": "",
+  "CODE": "https://github.com/Xisonik/Aloha_graph",
+  "VIDEO": "",
+  "BIBTEX": "@article{oskolkov2026sgncirl,\n  title = {SGN-CIRL: Scene Graph-Based Navigation with Curriculum, Imitation, and Reinforcement Learning},\n  author = {Oskolkov, Nikita and Zhang, Huzhenyu and Makarov, Dmitry and Yudin, Dmitry and Panov, Aleksandr},\n  journal = {Optical Memory and Neural Networks},\n  year = {2026}\n}"
+}
