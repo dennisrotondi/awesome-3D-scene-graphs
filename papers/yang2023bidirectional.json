@@ -1,0 +1,14 @@
+{
+  "TITLE": "Bidirectional Edge-Based 3D Scene Graph Generation from Point Clouds",
+  "VENUE": "ICUS23",
+  "DATE": "2023/10/13",
+  "AUTHOR": "Shan Yang, Ruofan Wang, Lijin Fang, Chule Yang, Yi Yang, Yufeng Yue",
+  "ABSTRACT": "The study of 3D scene understanding is a crucial area in computer vision and has received much attention. While ignoring the relationships between objects, current research on 3D scene understanding mostly focuses on object-level knowledge. In recent years, 3D scene graph has become an effective tool for attaining greater comprehension and perception of the surroundings. However, the long-tailed distribution of the training data causes existing 3D scene graph prediction models to yield sub-optimal scene graphs. In this paper, we provide a straightforward but effective 3D scene graph prediction model. Experiments on the 3DSSG dataset demonstrate that the model described in this research when compared to the baseline model, can increase relationship prediction's effectiveness and accuracy while successfully reducing the long-tailed distribution impact brought on by dataset labeling.",
+  "ARXIV": "https://doi.org/10.1109/icus58632.2023.10318268",
+  "FIRSTINSTITUTE": "BIT",
+  "KEYWORD": "Indoor, Pre-Built PCD",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{yang2023bidirectional,\n  title = {Bidirectional Edge-Based 3D Scene Graph Generation from Point Clouds},\n  author = {Yang, Shan and Wang, Ruofan and Fang, Lijin and Yang, Chule and Yang, Yi and Yue, Yufeng},\n  booktitle = {IEEE Intl. Conf. on Unmanned Systems (ICUS)},\n  year = {2023}\n}"
+}
