@@ -1,0 +1,14 @@
+{
+  "TITLE": "Memory–Environment Dual-Grounding for Embodied Agents: Active Information Seeking Beyond Passive Observation",
+  "VENUE": "EMNLPF26",
+  "DATE": "2026/10/24",
+  "AUTHOR": "Jae-Woo Choi, Sehoon Oh, Ue-Hwan Kim",
+  "ABSTRACT": "Recent LLM-based embodied agents have advanced in high-level task planning. Yet, they frequently suffer from hallucinations and brittle reasoning due to passive observation—either omitting fine-grained attributes or overwhelming the planner with irrelevant information. We propose SceneQueryPlanner, a memory-environment dual-grounded agent that integrates active information seeking into the planning loop by decomposing instructions and selectively executing environmental interactions or structured queries over a dynamic 3D scene graph to retrieve task-relevant information on demand. By treating information acquisition as a first-class planning action, our approach enables explicit verification and supports reliable long-horizon reasoning over object attributes. For rigorous evaluation, we introduce AttPlan-Bench, a benchmark of multi-room, long-horizon household tasks requiring attribute-aware reasoning. Experiments demonstrate that our dual-grounding strategy outperforms passive baselines, yielding more stable and scalable reasoning across diverse tasks.",
+  "ARXIV": "https://aclanthology.org/2026.findings-emnlp.16/",
+  "FIRSTINSTITUTE": "ETRI",
+  "KEYWORD": "Application, Planning, LLM, Active, Dataset, Indoor",
+  "SITE": "",
+  "CODE": "https://github.com/Choi-JaeWoo/SceneQueryPlanner",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{choi2026memoryenvironment,\n  title = {Memory--Environment Dual-Grounding for Embodied Agents: Active Information Seeking Beyond Passive Observation},\n  author = {Choi, Jae-Woo and Oh, Sehoon and Kim, Ue-Hwan},\n  booktitle = {Findings of the Association for Computational Linguistics: EMNLP},\n  year = {2026}\n}"
+}
