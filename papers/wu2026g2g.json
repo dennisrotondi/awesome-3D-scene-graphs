@@ -1,0 +1,14 @@
+{
+  "TITLE": "From Gaussians to Graphs: Open-Vocabulary 3D Scene Graph Generation for Scene Understanding",
+  "VENUE": "ACMMM26",
+  "DATE": "2026/11/09",
+  "AUTHOR": "Jinyuan Wu, Weiyu Zhao, Qinglin Liu, Ru Li",
+  "ABSTRACT": "3D scene graph generation aims to construct structured scene representations composed of object nodes and spatial relation edges, forming a core component for scene understanding. Although 3D Gaussian Splatting (3DGS) has emerged as a dominant paradigm for 3D scene representation, existing 3DGS-based methods primarily focus on isolated object retrieval, leaving a gap in relation modeling and compatibility with Gaussian primitives. In this paper, we propose G2G in bridging Gaussian representations and Graph-structured scene understanding, which operates in two stages. In the hierarchical open-vocabulary clustering stage, we mitigate multi-view semantic collapse by introducing adaptive neighborhood consistency, which reduces boundary feature contamination. To further structure the representation, Gaussians are organized using a two-level Gaussian codebook encoding. Then, a view bank module is adopted to preserve the full multi-view CLIP semantic distributions. In the relation graph generation stage, we introduce the relation modeling mechanism that predicts embeddings for object cluster pairs, while capturing their spatial relationships. To model relation directionality, the mechanism employs a gated module with dual-path cross-attention, forming a discriminative embedding space that enables end-to-end inference from Gaussian-based objects to structured scene graphs. Extensive experiments demonstrate that G2G surpasses state-of-the-art methods, improving the mIoU of open-vocabulary 3D semantic segmentation by 21.2% and relationship prediction by 17.6%. Project page.",
+  "ARXIV": "https://doi.org/10.1145/3767308.3835298",
+  "FIRSTINSTITUTE": "HIT",
+  "KEYWORD": "SUN, Open-Vocabulary, Hierarchical, Indoor",
+  "SITE": "",
+  "CODE": "https://github.com/Tomswjy/G2G",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{wu2026g2g,\n  title = {From Gaussians to Graphs: Open-Vocabulary 3D Scene Graph Generation for Scene Understanding},\n  author = {Wu, Jinyuan and Zhao, Weiyu and Liu, Qinglin and Li, Ru},\n  booktitle = {ACM Intl. Conf. on Multimedia (ACM MM)},\n  year = {2026}\n}"
+}
