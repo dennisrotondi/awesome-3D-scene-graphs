@@ -1,0 +1,14 @@
+{
+  "TITLE": "An Open-Vocabulary 3D Scene Graph Framework for LLM-Based Robot Task Planning",
+  "VENUE": "ISRIMT25",
+  "DATE": "2025/12/12",
+  "AUTHOR": "Hao Li",
+  "ABSTRACT": "Large Language Models (LLMs) have demonstrated significant potential in robotic task planning, but they rely heavily on structured and semantically rich 3D environmental representations. Existing 3D scene graph (3DSG) frameworks often struggle with limited adaptability to real-world environments, sparse semantic information, and excessively large graph structures, making them less suitable for direct LLM inference. To address these limitations, we propose a deployable open-vocabulary 3DSG construction framework that fuses multi-modal sensor inputs and incorporates a task-driven subgraph extraction mechanism. The system integrates RGB imagery and point cloud data for robust 3D mapping, and leverages vision-language models (VLMs) together with LLM reasoning to generate detailed object descriptions and infer fine-grained semantic relationships. A language-guided subgraph extraction module filters the full scene graph based on task instructions, significantly reducing graph complexity while preserving essential task-relevant information. Experiments in indoor robotic scenarios show that the proposed method outperforms existing 3DSG baselines in object recognition and relational prediction accuracy, while also improving planning efficiency and task success rates. These results validate the effectiveness of our approach in enabling LLM-driven reasoning in complex, real-world environments.",
+  "ARXIV": "https://doi.org/10.1109/isrimt67769.2025.11413222",
+  "FIRSTINSTITUTE": "USTC",
+  "KEYWORD": "Application, Planning, LLM, Open-Vocabulary, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{li2025openvocabulary,\n  title = {An Open-Vocabulary 3D Scene Graph Framework for LLM-Based Robot Task Planning},\n  author = {Li, Hao},\n  booktitle = {Intl. Symp. on Robotics and Intelligent Manufacturing Technology (ISRIMT)},\n  year = {2025}\n}"
+}
