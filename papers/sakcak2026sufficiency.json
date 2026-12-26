@@ -1,0 +1,14 @@
+{
+  "TITLE": "An Information-Space Perspective to Scene Graph Sufficiency for Robotic Task Planning",
+  "VENUE": "arXiv26",
+  "DATE": "2026/09/14",
+  "AUTHOR": "Başak Sakçak, Francesco Verdoja",
+  "ABSTRACT": "Planning in complex environments requires task specifications grounded in representations that capture objects, relations, and affordances; scene graphs meet this need, but their size in large environments hinders efficient planning. While task-aware pruning and hierarchical abstractions have been explored, a general, task-centric formalization of what constitutes a sufficient scene graph for planning remains open. This paper provides such a formalization by modeling planning over scene graphs within an information-spaces framework through the definition of scene graph transition systems and relevant action semantics for navigation and manipulation. We then introduce derived scene graphs via information mappings that merge and prune nodes and induce quotient transition systems augmented with motion primitives to capture higher-level actions over merged graph nodes. Sufficiency is characterized by two conditions: (i) the information mapping yields a deterministic quotient, and (ii) the task is well-posed over derived traces, ensuring plans found on the derived model are feasible on the maximal system. We illustrate the framework using a task over an example environment, showing both sufficient and insufficient reduced scene graphs.",
+  "ARXIV": "https://arxiv.org/abs/2609.15587",
+  "FIRSTINSTITUTE": "Maastricht University",
+  "KEYWORD": "Application, Planning, Compression, Indoor",
+  "SITE": "",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@misc{sakcak2026sufficiency,\n  title = {An Information-Space Perspective to Scene Graph Sufficiency for Robotic Task Planning},\n  author = {Sak{\\c{c}}ak, Ba{\\c{s}}ak and Verdoja, Francesco},\n  year = {2026},\n  eprint = {2609.15587},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO}\n}"
+}
