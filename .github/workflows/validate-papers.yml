@@ -57,7 +57,9 @@ jobs:
         with:
           python-version: '3.12'
 
+      # The validator accepts one paper per PR and rejects more.
       - name: Validate changed paper files
+        if: ${{ !contains(github.event.pull_request.labels.*.name, 'allow-infra') }}
         run: |
           FILES=$(grep -E '^papers/.*\.json$' changed_acmr.txt || true)
           if [ -z "$FILES" ]; then
@@ -66,3 +68,10 @@ jobs:
           fi
           echo "Validating:"; echo "$FILES"
           python scripts/validate_papers.py $FILES
+
+      # With the maintainer label, the whole inventory is validated instead. This
+      # lets a maintainer land edits to several papers in one PR, and it shows
+      # whether a change to the scripts or vocabularies still fits every entry.
+      - name: Validate the whole inventory
+        if: ${{ contains(github.event.pull_request.labels.*.name, 'allow-infra') }}
+        run: python scripts/validate_papers.py
