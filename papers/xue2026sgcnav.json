@@ -1,0 +1,14 @@
+{
+  "TITLE": "SGC-Nav: Scene Graph Conditioned Multi-LLM Consensus for Mapless Zero-Shot Object Navigation",
+  "VENUE": "IROS26",
+  "DATE": "2026/09/27",
+  "AUTHOR": "Yikai Xue, Yachao Wang, Yuanqi Qiu, Yinchuan Wang, Yiming Wu, Yue Wang, Chaoqun Wang",
+  "ABSTRACT": "Without a prior metric map, zero-shot open-vocabulary object navigation using only RGB observations remains highly challenging. Existing methods often over-rely on the current observation or encode history as text sequences. This makes topological connectivity, revisit traces, and target-absence cues hard to query and exploit. As a result, robots can suffer from local deadlocks, repeated revisits, and unreliable stopping. To address this, we propose SGC-Nav, a navigation framework that combines structured memory with consensus-based decision-making. SGC-Nav builds scene graphs from RGB observations. It maintains an online scene graph memory that merges revisits, records connectivity, revisit frequency, and absence cues. Building on this structured context, SGC-Nav performs loop-aware multi-LLM consensus with a goal-conditioned stop judge and feasibility correction to stabilize direction selection and termination. On the public navigation benchmark, SGC-Nav achieves higher success rates and greater path efficiency than prior RGB-only, mapless methods. Its effectiveness is further validated through real-robot indoor experiments.",
+  "ARXIV": "https://doi.org/10.1109/iros61738.2026.11777131",
+  "FIRSTINSTITUTE": "Shandong University",
+  "KEYWORD": "Application, Navigation, LLM, Open-Vocabulary, Incremental, Indoor",
+  "SITE": "https://yeksakura.github.io/SGC-Nav/",
+  "CODE": "",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{xue2026sgcnav,\n  title = {SGC-Nav: Scene Graph Conditioned Multi-LLM Consensus for Mapless Zero-Shot Object Navigation},\n  author = {Xue, Yikai and Wang, Yachao and Qiu, Yuanqi and Wang, Yinchuan and Wu, Yiming and Wang, Yue and Wang, Chaoqun},\n  booktitle = {IEEE/RSJ Intl. Conf. on Intelligent Robots and Systems (IROS)},\n  year = {2026}\n}"
+}
