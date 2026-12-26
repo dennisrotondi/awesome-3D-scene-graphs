@@ -1,0 +1,14 @@
+{
+  "TITLE": "FOGMACHINE - Leveraging Discrete-Event Simulation and Scene Graphs for Modeling Hierarchical, Interconnected Environments under Partial Observations from Mobile Agents",
+  "VENUE": "ETFA26",
+  "DATE": "2025/10/10",
+  "AUTHOR": "Lars Ohnemus, Nils Hantke, Max Weißer, Kai Furmans",
+  "ABSTRACT": "Dynamic Scene Graphs (DSGs) provide a structured representation of hierarchical, interconnected environments, but current approaches struggle to capture stochastic dynamics, partial observability, and multi-agent activity. These aspects are critical for embodied AI, where agents must act under uncertainty and delayed perception. We introduce FOGMACHINE, an open-source framework that fuses DSGs with discrete-event simulation to model object dynamics, agent observations, and interactions at scale. This setup enables the study of uncertainty propagation, planning under limited perception, and emergent multi-agent behavior. Experiments in urban scenarios illustrate realistic temporal and spatial patterns while revealing the challenges of belief estimation under sparse observations. By combining structured representations with efficient simulation, FOGMACHINE establishes an effective tool for benchmarking, model training, and advancing embodied AI in complex, uncertain environments.",
+  "ARXIV": "https://arxiv.org/abs/2510.09483",
+  "FIRSTINSTITUTE": "KIT",
+  "KEYWORD": "Application, Multi-Robot, Long-Term Dynamics, Hierarchical, Outdoor",
+  "SITE": "",
+  "CODE": "https://github.com/nilshantke/FOGMACHINE",
+  "VIDEO": "",
+  "BIBTEX": "@inproceedings{ohnemus2026fogmachine,\n  title = {FOGMACHINE - Leveraging Discrete-Event Simulation and Scene Graphs for Modeling Hierarchical, Interconnected Environments under Partial Observations from Mobile Agents},\n  author = {Ohnemus, Lars and Hantke, Nils and Weißer, Max and Furmans, Kai},\n  booktitle = {IEEE Intl. Conf. on Emerging Technologies Factory Automation (ETFA)},\n  year = {2026}\n}"
+}
